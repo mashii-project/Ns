@@ -11,13 +11,22 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Download and extract Adobe AIR SDK
+      - name: Download AIR SDK 51
         shell: pwsh
         run: |
           $sdk = "${{ github.workspace }}\AIRSDK"
           $zip = "${{ github.workspace }}\AIRSDK.zip"
-          Invoke-WebRequest -Uri "https://airsdk.wxlift.com/api/versions/51.1.1.3/download-window" -OutFile $zip
+
+          Invoke-WebRequest `
+            -Uri "https://github.com/mashii-project/Ns/releases/download/airsdk/AIRSDK_51.1.2.zip" `
+            -OutFile $zip
+
           Expand-Archive -Path $zip -DestinationPath $sdk -Force
+
+          if (!(Test-Path "$sdk\bin\adt.bat")) {
+            Write-Error "AIR SDK tidak valid: adt.bat tidak ditemukan."
+          }
+
           echo "AIR_SDK=$sdk" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
 
       - name: Prepare Android client files
@@ -25,11 +34,28 @@ jobs:
         run: |
           $src = "${{ github.workspace }}\extracted\Ninja-Saga-Private-Server-main\Custom Client\NS Custom Client V1"
           $dst = "${{ github.workspace }}\staging"
+
           New-Item -ItemType Directory -Force -Path $dst | Out-Null
+
+          if (!(Test-Path "$src\NinjaSage.swf")) {
+            Write-Error "NinjaSage.swf tidak ditemukan di: $src"
+          }
 
           Copy-Item -Path "$src\NinjaSage.swf" -Destination $dst -Force
 
-          foreach ($folder in @("consumables", "enemy", "essentials", "items", "materials", "mission", "npcs", "pets", "skills", "sounds", "swfpanels")) {
+          foreach ($folder in @(
+            "consumables",
+            "enemy",
+            "essentials",
+            "items",
+            "materials",
+            "mission",
+            "npcs",
+            "pets",
+            "skills",
+            "sounds",
+            "swfpanels"
+          )) {
             if (Test-Path "$src\$folder") {
               Copy-Item -Path "$src\$folder" -Destination "$dst\$folder" -Recurse -Force
             }
@@ -44,16 +70,26 @@ jobs:
             $graphics = [System.Drawing.Graphics]::FromImage($bitmap)
             $graphics.Clear([System.Drawing.Color]::FromArgb(255, 20, 20, 30))
 
-            $font = New-Object System.Drawing.Font("Arial", ([int]($size * 0.45)), [System.Drawing.FontStyle]::Bold)
+            $font = New-Object System.Drawing.Font(
+              "Arial",
+              ([int]($size * 0.45)),
+              [System.Drawing.FontStyle]::Bold
+            )
+
             $brush = [System.Drawing.Brushes]::White
+
             $format = New-Object System.Drawing.StringFormat
             $format.Alignment = [System.Drawing.StringAlignment]::Center
             $format.LineAlignment = [System.Drawing.StringAlignment]::Center
 
             $rect = New-Object System.Drawing.RectangleF(0, 0, $size, $size)
+
             $graphics.DrawString("NS", $font, $brush, $rect, $format)
 
-            $bitmap.Save("$dst\icons\$size.png", [System.Drawing.Imaging.ImageFormat]::Png)
+            $bitmap.Save(
+              "$dst\icons\$size.png",
+              [System.Drawing.Imaging.ImageFormat]::Png
+            )
 
             $graphics.Dispose()
             $bitmap.Dispose()
