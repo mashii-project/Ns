@@ -21,13 +21,15 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y wget unzip
-          wget -O ffdec.zip https://github.com/jindrapetrik/jpexs-decompiler/releases/latest/download/ffdec.zip
+          wget -O ffdec.zip https://github.com/jindrapetrik/jpexs-decompiler/releases/download/version26.6.0/ffdec_26.6.0.zip
           unzip ffdec.zip -d ffdec
 
       - name: Decompile NinjaSage.swf
         run: |
           mkdir -p decompiled
-          java -jar ffdec/ffdec.jar \
+          FFDEC_JAR=$(find ffdec -name 'ffdec.jar' | head -n 1)
+          echo "Using FFDec JAR: $FFDEC_JAR"
+          java -jar "$FFDEC_JAR" \
             -export script decompiled \
             "extracted/Ninja-Saga-Private-Server-main/Custom Client/NS Custom Client V1/NinjaSage.swf"
 
