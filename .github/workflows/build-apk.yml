@@ -1,0 +1,91 @@
+name: Build Android APK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download and extract Adobe AIR SDK
+        shell: pwsh
+        run: |
+          $sdk = "${{ github.workspace }}\AIRSDK"
+          $zip = "${{ github.workspace }}\AIRSDK.zip"
+          Invoke-WebRequest -Uri "https://airdownload.adobe.com/air/win/download/32.0/AIRSDK_Compiler.zip" -OutFile $zip
+          Expand-Archive -Path $zip -DestinationPath $sdk -Force
+          echo "AIR_SDK=$sdk" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Prepare Android client files
+        shell: pwsh
+        run: |
+          $src = "${{ github.workspace }}\extracted\Ninja-Saga-Private-Server-main\Custom Client\NS Custom Client V1"
+          $dst = "${{ github.workspace }}\staging"
+          New-Item -ItemType Directory -Force -Path $dst | Out-Null
+
+          Copy-Item -Path "$src\NinjaSage.swf" -Destination $dst -Force
+
+          foreach ($folder in @("consumables", "enemy", "essentials", "items", "materials", "mission", "npcs", "pets", "skills", "sounds", "swfpanels")) {
+            if (Test-Path "$src\$folder") {
+              Copy-Item -Path "$src\$folder" -Destination "$dst\$folder" -Recurse -Force
+            }
+          }
+
+          New-Item -ItemType Directory -Force -Path "$dst\icons" | Out-Null
+
+          Add-Type -AssemblyName System.Drawing
+
+          foreach ($size in @(36, 48, 72, 96, 144, 192)) {
+            $bitmap = New-Object System.Drawing.Bitmap($size, $size)
+            $graphics = [System.Drawing.Graphics]::FromImage($bitmap)
+            $graphics.Clear([System.Drawing.Color]::FromArgb(255, 20, 20, 30))
+
+            $font = New-Object System.Drawing.Font("Arial", ([int]($size * 0.45)), [System.Drawing.FontStyle]::Bold)
+            $brush = [System.Drawing.Brushes]::White
+            $format = New-Object System.Drawing.StringFormat
+            $format.Alignment = [System.Drawing.StringAlignment]::Center
+            $format.LineAlignment = [System.Drawing.StringAlignment]::Center
+
+            $rect = New-Object System.Drawing.RectangleF(0, 0, $size, $size)
+            $graphics.DrawString("NS", $font, $brush, $rect, $format)
+
+            $bitmap.Save("$dst\icons\$size.png", [System.Drawing.Imaging.ImageFormat]::Png)
+
+            $graphics.Dispose()
+            $bitmap.Dispose()
+          }
+
+      - name: Create signing certificate
+        shell: pwsh
+        run: |
+          & "$env:AIR_SDK\bin\adt.bat" -certificate `
+            -cn "NinjaSage" `
+            -ou "Personal" `
+            -o "Mash99" `
+            -c "ID" `
+            -validityPeriod 25 `
+            2048-RSA `
+            ninja.p12 `
+            ninja123
+
+      - name: Build APK
+        shell: pwsh
+        run: |
+          & "$env:AIR_SDK\bin\adt.bat" -package `
+            -target apk `
+            -storetype pkcs12 `
+            -keystore ninja.p12 `
+            -storepass ninja123 `
+            NinjaSage.apk `
+            android\NinjaSage-app.xml `
+            -C staging .
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: NinjaSage-apk
+          path: NinjaSage.apk
