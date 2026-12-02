@@ -1,0 +1,42 @@
+name: Decompile NinjaSage SWF
+
+on:
+  workflow_dispatch:
+
+jobs:
+  decompile:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Download FFDec
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y wget unzip
+          wget -O ffdec.zip https://github.com/jindrapetrik/jpexs-decompiler/releases/latest/download/ffdec.zip
+          unzip ffdec.zip -d ffdec
+
+      - name: Decompile NinjaSage.swf
+        run: |
+          mkdir -p decompiled
+          java -jar ffdec/ffdec.jar \
+            -export script decompiled \
+            "extracted/Ninja-Saga-Private-Server-main/Custom Client/NS Custom Client V1/NinjaSage.swf"
+
+      - name: Search for server IP or URL
+        run: |
+          grep -RInE '([0-9]{1,3}\.){3}[0-9]{1,3}|https?://|XMLSocket|Socket|connect\(|serverIP|serverHost|gateway' decompiled || true
+
+      - name: Upload decompiled scripts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ninjasage-decompiled
+          path: decompiled
