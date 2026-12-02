@@ -23,11 +23,19 @@ jobs:
 
           Expand-Archive -Path $zip -DestinationPath $sdk -Force
 
-          if (!(Test-Path "$sdk\bin\adt.bat")) {
+          $adt = Get-ChildItem -Path $sdk -Recurse -Filter "adt.bat" |
+            Select-Object -First 1
+
+          if (!$adt) {
             Write-Error "AIR SDK tidak valid: adt.bat tidak ditemukan."
           }
 
-          echo "AIR_SDK=$sdk" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          $sdkRoot = Split-Path -Parent (Split-Path -Parent $adt.FullName)
+
+          Write-Host "AIR SDK root: $sdkRoot"
+          Write-Host "adt.bat: $($adt.FullName)"
+
+          echo "AIR_SDK=$sdkRoot" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
 
       - name: Prepare Android client files
         shell: pwsh
