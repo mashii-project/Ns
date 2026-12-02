@@ -67,7 +67,7 @@ jobs:
             -ou "Personal" `
             -o "Mash99" `
             -c "ID" `
-            -validityPeriod 25 `
+            -validityPeriod 20 `
             2048-RSA `
             ninja.p12 `
             ninja123
