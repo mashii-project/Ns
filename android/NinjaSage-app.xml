@@ -15,7 +15,7 @@
     <fullScreen>false</fullScreen>
   </initialWindow>
 
-  <supportedProfiles>extendedMobileDevice</supportedProfiles>
+  <supportedProfiles>mobileDevice</supportedProfiles>
 
   <android>
     <manifestAdditions><![CDATA[
