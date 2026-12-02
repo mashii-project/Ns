@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<application xmlns="http://ns.adobe.com/air/application/33.0">
+  <id>id.ninjasage.mobile</id>
+  <versionNumber>1.0.0</versionNumber>
+  <filename>NinjaSage</filename>
+  <name>Ninja Sage</name>
+
+  <initialWindow>
+    <content>NinjaSage.swf</content>
+    <visible>true</visible>
+    <width>800</width>
+    <height>480</height>
+    <aspectRatio>landscape</aspectRatio>
+    <autoOrients>true</autoOrients>
+    <fullScreen>false</fullScreen>
+  </initialWindow>
+
+  <supportedProfiles>extendedMobileDevice</supportedProfiles>
+
+  <android>
+    <manifestAdditions><![CDATA[
+      <manifest android:installLocation="auto">
+        <uses-permission android:name="android.permission.INTERNET" />
+      </manifest>
+    ]]></manifestAdditions>
+  </android>
+
+  <icon>
+    <image36x36>icons/36.png</image36x36>
+    <image48x48>icons/48.png</image48x48>
+    <image72x72>icons/72.png</image72x72>
+    <image96x96>icons/96.png</image96x96>
+    <image144x144>icons/144.png</image144x144>
+    <image192x192>icons/192.png</image192x192>
+  </icon>
+</application>
