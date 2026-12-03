@@ -1,0 +1,184 @@
+name: Build Android APK 64-bit with Virtual Host
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download AIR SDK 51
+        shell: pwsh
+        run: |
+          $sdk = "${{ github.workspace }}\AIRSDK"
+          $zip = "${{ github.workspace }}\AIRSDK.zip"
+
+          Invoke-WebRequest `
+            -Uri "https://github.com/mashii-project/Ns/releases/download/airsdk/AIRSDK_51.1.2.zip" `
+            -OutFile $zip
+
+          Expand-Archive -Path $zip -DestinationPath $sdk -Force
+
+          $adt = Get-ChildItem -Path $sdk -Recurse -Filter "adt.bat" |
+            Select-Object -First 1
+
+          if (!$adt) {
+            Write-Error "AIR SDK tidak valid: adt.bat tidak ditemukan."
+          }
+
+          $sdkRoot = Split-Path -Parent (Split-Path -Parent $adt.FullName)
+
+          Write-Host "AIR SDK root: $sdkRoot"
+          Write-Host "adt.bat: $($adt.FullName)"
+
+          echo "AIR_SDK=$sdkRoot" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Download virtualhost release asset
+        shell: pwsh
+        run: |
+          $zip = "${{ github.workspace }}\Virtual-Hosts-main.zip"
+          Invoke-WebRequest `
+            -Uri "https://github.com/mashii-project/Ns/releases/download/virtualhost/Virtual-Hosts-main.zip" `
+            -OutFile $zip
+
+      - name: Extract virtualhost zip
+        shell: pwsh
+        run: |
+          $dst = "${{ github.workspace }}\virtualhost"
+          Expand-Archive -Path "${{ github.workspace }}\Virtual-Hosts-main.zip" -DestinationPath $dst -Force
+
+      - name: Patch virtualhost hosts mapping
+        shell: pwsh
+        run: |
+          $root = "${{ github.workspace }}\virtualhost"
+          $files = Get-ChildItem -Path $root -Recurse -File
+
+          foreach ($file in $files) {
+            $content = Get-Content $file.FullName -Raw -ErrorAction SilentlyContinue
+            if ($content -match "ninjasage\.test") {
+              Write-Host "Patching file: $($file.FullName)"
+
+              $lines = @(
+                "10.20.10.18 ninjasage.test",
+                "10.20.10.18 www.ninjasage.test"
+              )
+
+              foreach ($line in $lines) {
+                if ($content -notmatch [regex]::Escape($line)) {
+                  Add-Content -Path $file.FullName -Value $line
+                }
+              }
+            }
+          }
+
+      - name: Prepare Android client files
+        shell: pwsh
+        run: |
+          $src = "${{ github.workspace }}\extracted\Ninja-Saga-Private-Server-main\Custom Client\NS Custom Client V1"
+          $dst = "${{ github.workspace }}\staging"
+
+          New-Item -ItemType Directory -Force -Path $dst | Out-Null
+
+          if (!(Test-Path "$src\NinjaSage.swf")) {
+            Write-Error "NinjaSage.swf tidak ditemukan di: $src"
+          }
+
+          Copy-Item -Path "$src\NinjaSage.swf" -Destination $dst -Force
+
+          foreach ($folder in @(
+            "consumables",
+            "enemy",
+            "essentials",
+            "items",
+            "materials",
+            "mission",
+            "npcs",
+            "pets",
+            "skills",
+            "sounds",
+            "swfpanels"
+          )) {
+            if (Test-Path "$src\$folder") {
+              Copy-Item -Path "$src\$folder" -Destination "$dst\$folder" -Recurse -Force
+            }
+          }
+
+          New-Item -ItemType Directory -Force -Path "$dst\icons" | Out-Null
+
+          Add-Type -AssemblyName System.Drawing
+
+          foreach ($size in @(36, 48, 72, 96, 144, 192)) {
+            $bitmap = New-Object System.Drawing.Bitmap($size, $size)
+            $graphics = [System.Drawing.Graphics]::FromImage($bitmap)
+            $graphics.Clear([System.Drawing.Color]::FromArgb(255, 20, 20, 30))
+
+            $font = New-Object System.Drawing.Font(
+              "Arial",
+              ([int]($size * 0.45)),
+              [System.Drawing.FontStyle]::Bold
+            )
+
+            $brush = [System.Drawing.Brushes]::White
+
+            $format = New-Object System.Drawing.StringFormat
+            $format.Alignment = [System.Drawing.StringAlignment]::Center
+            $format.LineAlignment = [System.Drawing.StringAlignment]::Center
+
+            $rect = New-Object System.Drawing.RectangleF(0, 0, $size, $size)
+            $bitmap.Save(
+              "$dst\icons\$size.png",
+              [System.Drawing.Imaging.ImageFormat]::Png
+            )
+
+            $graphics.Dispose()
+            $bitmap.Dispose()
+          }
+
+      - name: Include virtualhost config in APK
+        shell: pwsh
+        run: |
+          $src = "${{ github.workspace }}\virtualhost"
+          $dst = "${{ github.workspace }}\staging\virtualhost"
+
+          if (Test-Path $src) {
+            Copy-Item -Path $src -Destination $dst -Recurse -Force
+          }
+
+      - name: Create signing certificate
+        shell: pwsh
+        run: |
+          & "$env:AIR_SDK\bin\adt.bat" -certificate `
+            -cn "NinjaSage" `
+            -ou "Personal" `
+            -o "Mash99" `
+            -c "ID" `
+            -validityPeriod 20 `
+            2048-RSA `
+            ninja.p12 `
+            ninja123
+
+      - name: Build 64-bit APK
+        shell: pwsh
+        run: |
+          & "$env:AIR_SDK\bin\adt.bat" -package `
+            -target apk `
+            -arch armv8 `
+            -storetype pkcs12 `
+            -keystore ninja.p12 `
+            -storepass ninja123 `
+            NinjaSage-64bit-virtualhost.apk `
+            android\NinjaSage-app.xml `
+            -C staging .
+
+      - name: Upload 64-bit APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: NinjaSage-apk-64bit-virtualhost
+          path: NinjaSage-64bit-virtualhost.apk
