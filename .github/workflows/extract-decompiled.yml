@@ -1,0 +1,34 @@
+name: Extract NinjaSage Decompiled Scripts
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: Extract decompiled archive
+        run: |
+          mkdir -p decompiled-scripts
+          unzip -o ninjasage-decompiled.zip -d decompiled-scripts
+
+      - name: Search for server IP or URL
+        run: |
+          grep -RInE '([0-9]{1,3}\.){3}[0-9]{1,3}|https?://|XMLSocket|Socket|connect\(|serverIP|serverHost|gateway' decompiled-scripts || true
+
+      - name: Commit extracted scripts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add decompiled-scripts
+          git commit -m "Extract decompiled NinjaSage scripts" || echo "No changes to commit"
+          git push origin main
