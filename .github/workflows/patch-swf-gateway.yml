@@ -49,17 +49,18 @@ jobs:
 
           java -jar "$FFDEC_JAR" \
             -replace \
-            -swf patched/NinjaSage.swf \
-            -selectscript "scripts/amf/amfConnect.as" \
-            -script "$SCRIPT"
+            patched/NinjaSage.swf \
+            patched/NinjaSage-patched.swf \
+            "scripts/amf/amfConnect.as" \
+            "$SCRIPT"
 
       - name: Verify patched SWF
         run: |
-          test -s patched/NinjaSage.swf || { echo "ERROR: SWF hasil patch kosong"; exit 1; }
-          ls -lh patched/NinjaSage.swf
+          test -s patched/NinjaSage-patched.swf || { echo "ERROR: SWF hasil patch kosong"; exit 1; }
+          ls -lh patched/NinjaSage-patched.swf
 
       - name: Upload patched SWF
         uses: actions/upload-artifact@v4
         with:
           name: NinjaSage-patched-swf
-          path: patched/NinjaSage.swf
+          path: patched/NinjaSage-patched.swf
