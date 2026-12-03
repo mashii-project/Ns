@@ -24,9 +24,24 @@ jobs:
           wget -O ffdec.zip https://github.com/jindrapetrik/jpexs-decompiler/releases/download/version26.6.0/ffdec_26.6.0.zip
           unzip ffdec.zip -d ffdec
 
+      - name: Verify files
+        run: |
+          SWF="extracted/Ninja-Saga-Private-Server-main/Custom Client/NS Custom Client V1/NinjaSage.swf"
+          SCRIPT="decompiled-scripts/scripts/amf/amfConnect.as"
+          FFDEC_JAR=$(find ffdec -name 'ffdec.jar' | head -n 1)
+
+          echo "SWF=$SWF"
+          echo "SCRIPT=$SCRIPT"
+          echo "FFDEC_JAR=$FFDEC_JAR"
+
+          test -f "$SWF" || { echo "ERROR: NinjaSage.swf tidak ditemukan"; exit 1; }
+          test -f "$SCRIPT" || { echo "ERROR: amfConnect.as tidak ditemukan"; exit 1; }
+          test -f "$FFDEC_JAR" || { echo "ERROR: ffdec.jar tidak ditemukan"; exit 1; }
+
       - name: Patch AMF gateway
         run: |
           SWF="extracted/Ninja-Saga-Private-Server-main/Custom Client/NS Custom Client V1/NinjaSage.swf"
+          SCRIPT="decompiled-scripts/scripts/amf/amfConnect.as"
           FFDEC_JAR=$(find ffdec -name 'ffdec.jar' | head -n 1)
 
           mkdir -p patched
@@ -35,8 +50,13 @@ jobs:
           java -jar "$FFDEC_JAR" \
             -replace \
             -swf patched/NinjaSage.swf \
-            -selectclass amf.amfConnect \
-            -script decompiled-scripts/scripts/amf/amfConnect.as
+            -selectscript "scripts/amf/amfConnect.as" \
+            -script "$SCRIPT"
+
+      - name: Verify patched SWF
+        run: |
+          test -s patched/NinjaSage.swf || { echo "ERROR: SWF hasil patch kosong"; exit 1; }
+          ls -lh patched/NinjaSage.swf
 
       - name: Upload patched SWF
         uses: actions/upload-artifact@v4
