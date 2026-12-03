@@ -51,7 +51,7 @@ jobs:
             -replace \
             patched/NinjaSage.swf \
             patched/NinjaSage-patched.swf \
-            "scripts/amf/amfConnect.as" \
+            "amf.amfConnect" \
             "$SCRIPT"
 
       - name: Verify patched SWF
