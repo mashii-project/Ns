@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <application xmlns="http://ns.adobe.com/air/application/51.0">
-  <id>id.ninjasage.mobile</id>
+  <id>mash.ninjasaga</id>
   <versionNumber>1.0.0</versionNumber>
   <filename>NinjaSage</filename>
-  <name>Ninja Sage</name>
+  <name>Ninja Saga</name>
 
   <initialWindow>
     <content>NinjaSage.swf</content>

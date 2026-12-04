@@ -73,24 +73,23 @@ jobs:
 
           Add-Type -AssemblyName System.Drawing
 
+          $iconSrc = "${{ github.workspace }}\android\Icon.png"
+
+          if (!(Test-Path $iconSrc)) {
+            Write-Error "Icon tidak ditemukan: $iconSrc"
+          }
+
+          $source = [System.Drawing.Image]::FromFile($iconSrc)
+
           foreach ($size in @(36, 48, 72, 96, 144, 192)) {
             $bitmap = New-Object System.Drawing.Bitmap($size, $size)
             $graphics = [System.Drawing.Graphics]::FromImage($bitmap)
-            $graphics.Clear([System.Drawing.Color]::FromArgb(255, 20, 20, 30))
 
-            $font = New-Object System.Drawing.Font(
-              "Arial",
-              ([int]($size * 0.45)),
-              [System.Drawing.FontStyle]::Bold
-            )
-
-            $brush = [System.Drawing.Brushes]::White
-
-            $format = New-Object System.Drawing.StringFormat
-            $format.Alignment = [System.Drawing.StringAlignment]::Center
-            $format.LineAlignment = [System.Drawing.StringAlignment]::Center
-
-            $rect = New-Object System.Drawing.RectangleF(0, 0, $size, $size)
+            $graphics.InterpolationMode = [System.Drawing.Drawing2D.InterpolationMode]::HighQualityBicubic
+            $graphics.SmoothingMode = [System.Drawing.Drawing2D.SmoothingMode]::HighQuality
+            $graphics.PixelOffsetMode = [System.Drawing.Drawing2D.PixelOffsetMode]::HighQuality
+            $graphics.Clear([System.Drawing.Color]::Transparent)
+            $graphics.DrawImage($source, 0, 0, $size, $size)
 
             $bitmap.Save(
               "$dst\icons\$size.png",
@@ -100,6 +99,8 @@ jobs:
             $graphics.Dispose()
             $bitmap.Dispose()
           }
+
+          $source.Dispose()
 
       - name: Create signing certificate
         shell: pwsh
