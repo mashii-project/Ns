@@ -84,6 +84,7 @@ package Storage
          AccessoryBuffs.constructData(this.unpackAsset("accessory-effect"));
          ArenaBuffs.constructData(this.unpackAsset("arena-effect"));
          AnimationLibrary.constructData(this.unpackAsset("animation"));
+         StorageLoader.initialized = true;
          this.complete();
          this.cleanup();
       }
@@ -108,7 +109,6 @@ package Storage
          this.loader.addEventListener(Event.COMPLETE,this.onLoadedStats);
          this.loader.addEventListener(BulkLoader.ERROR,this.onError);
          this.loader.start();
-         StorageLoader.initialized = true;
       }
       
       private function unpackAsset(param1:*) : *
@@ -127,6 +127,7 @@ package Storage
       private function onError(param1:*) : *
       {
          Log.error(this,"Error occured:",param1);
+         StorageLoader.initialized = false;
          dispatchEvent(new TaskEvent(TaskEvent.ERROR,param1));
          this.cleanup();
       }

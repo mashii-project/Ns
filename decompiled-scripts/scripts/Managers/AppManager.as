@@ -123,7 +123,10 @@ package Managers
       {
          var _loc2_:* = param1.target;
          this.clearTaskListener(_loc2_);
-         this.nextTask();
+         if(this.splashScreen)
+         {
+            this.splashScreen.status("Failed to download game data. Check your connection and restart.");
+         }
       }
       
       private function clearTaskListener(param1:*) : *
@@ -133,4 +136,3 @@ package Managers
       }
    }
 }
-
