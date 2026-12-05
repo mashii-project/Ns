@@ -8,7 +8,7 @@ package id.ninjasage
       
       public static var _instance:Crew;
       
-      private var baseUrl:* = "https://ninjasage.test/crew";
+      private var baseUrl:* = "https://game-ninjasage.mash99.my.id/crew";
       
       private var headers:Array;
       
