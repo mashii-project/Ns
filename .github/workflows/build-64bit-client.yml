@@ -1,0 +1,153 @@
+name: Build Android APK 64-bit from Client
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download AIR SDK 51
+        shell: pwsh
+        run: |
+          $sdk = "${{ github.workspace }}\AIRSDK"
+          $zip = "${{ github.workspace }}\AIRSDK.zip"
+
+          Invoke-WebRequest `
+            -Uri "https://github.com/mashii-project/Ns/releases/download/airsdk/AIRSDK_51.1.2.zip" `
+            -OutFile $zip
+
+          Expand-Archive -Path $zip -DestinationPath $sdk -Force
+
+          $adt = Get-ChildItem -Path $sdk -Recurse -Filter "adt.bat" |
+            Select-Object -First 1
+
+          if (!$adt) {
+            Write-Error "AIR SDK tidak valid: adt.bat tidak ditemukan."
+          }
+
+          $sdkRoot = Split-Path -Parent (Split-Path -Parent $adt.FullName)
+
+          Write-Host "AIR SDK root: $sdkRoot"
+          Write-Host "adt.bat: $($adt.FullName)"
+
+          echo "AIR_SDK=$sdkRoot" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Prepare Android client files
+        shell: pwsh
+        run: |
+          $src = "${{ github.workspace }}\client"
+          $dst = "${{ github.workspace }}\staging"
+
+          New-Item -ItemType Directory -Force -Path $dst | Out-Null
+
+          if (!(Test-Path "$src\NinjaSage.swf")) {
+            Write-Error "NinjaSage.swf tidak ditemukan di: $src"
+          }
+
+          Copy-Item -Path "$src\NinjaSage.swf" -Destination $dst -Force
+
+          foreach ($folder in @(
+            "consumables",
+            "enemy",
+            "essentials",
+            "items",
+            "materials",
+            "mission",
+            "npcs",
+            "pets",
+            "skills",
+            "sounds",
+            "swfpanels",
+            "game_data"
+          )) {
+            if (Test-Path "$src\$folder") {
+              Copy-Item -Path "$src\$folder" -Destination "$dst\$folder" -Recurse -Force
+            } else {
+              Write-Error "Folder tidak ditemukan: $src\$folder"
+            }
+          }
+
+          New-Item -ItemType Directory -Force -Path "$dst\icons" | Out-Null
+
+          Add-Type -AssemblyName System.Drawing
+
+          $iconSrc = "${{ github.workspace }}\android\Icon.png"
+
+          if (!(Test-Path $iconSrc)) {
+            Write-Error "Icon tidak ditemukan: $iconSrc"
+          }
+
+          $source = [System.Drawing.Image]::FromFile($iconSrc)
+
+          foreach ($size in @(36, 48, 72, 96, 144, 192)) {
+            $bitmap = New-Object System.Drawing.Bitmap($size, $size)
+            $graphics = [System.Drawing.Graphics]::FromImage($bitmap)
+
+            $graphics.InterpolationMode = [System.Drawing.Drawing2D.InterpolationMode]::HighQualityBicubic
+            $graphics.SmoothingMode = [System.Drawing.Drawing2D.SmoothingMode]::HighQuality
+            $graphics.PixelOffsetMode = [System.Drawing.Drawing2D.PixelOffsetMode]::HighQuality
+            $graphics.Clear([System.Drawing.Color]::Transparent)
+            $graphics.DrawImage($source, 0, 0, $size, $size)
+
+            $bitmap.Save(
+              "$dst\icons\$size.png",
+              [System.Drawing.Imaging.ImageFormat]::Png
+            )
+
+            $graphics.Dispose()
+            $bitmap.Dispose()
+          }
+
+          $source.Dispose()
+
+      - name: Create signing certificate
+        shell: pwsh
+        run: |
+          & "$env:AIR_SDK\bin\adt.bat" -certificate `
+            -cn "NinjaSage" `
+            -ou "Personal" `
+            -o "Mash99" `
+            -c "ID" `
+            -validityPeriod 20 `
+            2048-RSA `
+            ninja.p12 `
+            ninja123
+
+      - name: Build 64-bit APK
+        shell: pwsh
+        run: |
+          & "$env:AIR_SDK\bin\adt.bat" -package `
+            -target apk `
+            -arch armv8 `
+            -storetype pkcs12 `
+            -keystore ninja.p12 `
+            -storepass ninja123 `
+            NinjaSage-client-64bit.apk `
+            android\NinjaSage-app.xml `
+            -C staging .
+
+      - name: Inspect APK architectures
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path apk-inspect | Out-Null
+          Copy-Item NinjaSage-client-64bit.apk apk-inspect\NinjaSage-client-64bit.zip -Force
+          Expand-Archive -Path apk-inspect\NinjaSage-client-64bit.zip -DestinationPath apk-inspect\extracted -Force
+
+          Write-Host "=== Native library folders ==="
+          Get-ChildItem -Path apk-inspect\extracted\lib -Directory -ErrorAction SilentlyContinue |
+            Select-Object -ExpandProperty Name
+
+          Write-Host "=== Native libraries ==="
+          Get-ChildItem -Path apk-inspect\extracted\lib -Recurse -Filter "*.so" -ErrorAction SilentlyContinue |
+            Select-Object -ExpandProperty FullName
+
+      - name: Upload 64-bit APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: NinjaSage-client-apk-64bit
+          path: NinjaSage-client-64bit.apk
