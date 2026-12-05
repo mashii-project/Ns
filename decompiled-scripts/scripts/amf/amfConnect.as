@@ -41,7 +41,7 @@ package amf
       public function amfConnect()
       {
          super();
-         this.remotingGateway = "https://ninjasage.mash99.my.id/amf";
+         this.remotingGateway = "https://ninjasage.test/amf";
          this.netConnect = new NetConnection();
       }
       
