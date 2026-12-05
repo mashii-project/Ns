@@ -72,7 +72,7 @@ package Panels
       
       override protected function getSocketAddress() : *
       {
-         var _loc1_:* = Character.chat_socket && Character.chat_socket.length > 0 ? Character.chat_socket : this.scheme + "://ws.ninjasage.id";
+         var _loc1_:* = Character.chat_socket && Character.chat_socket.length > 0 ? Character.chat_socket : "wss://chat-ninjasage.mash99.my.id";
          if(_loc1_.lastIndexOf("/") != _loc1_.length - 1)
          {
             _loc1_ += "/";
@@ -82,4 +82,3 @@ package Panels
       }
    }
 }
-
