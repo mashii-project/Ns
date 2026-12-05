@@ -6,6 +6,7 @@ package Storage
    import com.brokenfunction.json.decodeJson;
    import flash.events.Event;
    import flash.events.EventDispatcher;
+   import flash.filesystem.File;
    import id.ninjasage.Log;
    import id.ninjasage.Zlib;
    import id.ninjasage.tasks.ITask;
@@ -58,8 +59,7 @@ package Storage
       
       private function assetPath(param1:*) : *
       {
-         var _loc2_:* = "";
-         return "https://ninjasage.mash99.my.id/game_data/" + param1 + _loc2_;
+         return File.applicationDirectory.resolvePath("game_data/" + param1).url;
       }
       
       private function onLoadedStats(param1:*) : *
