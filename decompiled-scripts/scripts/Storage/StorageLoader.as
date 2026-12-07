@@ -59,7 +59,7 @@ package Storage
       private function assetPath(param1:*) : *
       {
          var _loc2_:* = "";
-         return "https://ninjasage.test/game_data/" + param1 + _loc2_;
+         return "http://10.20.10.18/game_data/" + param1 + _loc2_;
       }
       
       private function onLoadedStats(param1:*) : *
@@ -163,4 +163,3 @@ package Storage
       }
    }
 }
-

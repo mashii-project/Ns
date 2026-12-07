@@ -41,7 +41,7 @@ package amf
       public function amfConnect()
       {
          super();
-         this.remotingGateway = "https://ninjasage.test/amf";
+         this.remotingGateway = "http://10.20.10.18/amf";
          this.netConnect = new NetConnection();
       }
       
@@ -111,7 +111,7 @@ package amf
          AppManager.getInstance().main.loader.addChild(this.popupNotice);
       }
       
-      private function reconnect(param1:MouseEvent) : void
+      private function reconnect(param1:MouseEvent) : *
       {
          this.connectAmf();
          this.closeReconnectNotice();
@@ -168,4 +168,3 @@ package amf
       }
    }
 }
-
