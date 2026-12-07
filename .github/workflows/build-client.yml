@@ -1,0 +1,49 @@
+name: Build client
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: extracted/NinjaSaga-Community-Release/source
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          architecture: x64
+
+      - name: Install Python packages
+        run: python -m pip install pillow numpy scipy
+
+      - name: Install FFDec
+        shell: pwsh
+        run: |
+          $rel = Invoke-RestMethod https://api.github.com/repos/jindrapetrik/jpexs-decompiler/releases/latest
+          $asset = $rel.assets | Where-Object { $_.name -match '^ffdec.*\.zip$' } | Select-Object -First 1
+          Invoke-WebRequest $asset.browser_download_url -OutFile ffdec.zip
+          Expand-Archive ffdec.zip -DestinationPath $env:RUNNER_TEMP\ffdec
+          $cli = Get-ChildItem $env:RUNNER_TEMP\ffdec -Recurse -Filter ffdec-cli.exe | Select-Object -First 1
+          "FFDEC=$($cli.FullName -replace '\\','/')" >> $env:GITHUB_ENV
+
+      - name: Build client
+        run: node tools/client-build/build.mjs --base http://genjutsu.test --links off
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: client-cdn
+          path: extracted/NinjaSaga-Community-Release/source/client/build/cdn
+          compression-level: 9
