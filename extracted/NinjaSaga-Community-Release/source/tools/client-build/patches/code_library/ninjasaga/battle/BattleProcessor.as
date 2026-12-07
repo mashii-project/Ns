@@ -2869,7 +2869,8 @@ package ninjasaga.battle
             _loc1_.dodge = false;
          }
          this.attacker.setBattleAction(_loc1_);
-      }
+      return;
+}
       
       public function checkCritical() : void
       {
