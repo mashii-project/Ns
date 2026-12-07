@@ -11,7 +11,7 @@ package id.ninjasage.pvp
       
       private static var _instance:PvPSocket;
       
-      private static const SOCKET_URI:String = "http://127.0.0.1:3000/pvp";
+      private static const SOCKET_URI:String = "http://10.20.10.18:3000/pvp";
       
       private var _socket:Socket;
       
