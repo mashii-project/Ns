@@ -67,67 +67,16 @@ jobs:
           if (-not (Test-Path $out)) { throw 'wrapper build failed' }
           "FFDEC=$($out -replace '\\','/')" >> $env:GITHUB_ENV
 
-      - name: Patch checkDodge return
+      - name: Skip BattleProcessor class patch
         shell: bash
         run: |
-          python - <<'PY'
-          from pathlib import Path
-          p = Path("tools/client-build/patches/code_library/ninjasaga/battle/BattleProcessor.as")
-          s = p.read_text(encoding="utf-8")
-          i = s.find("function checkDodge")
-          if i < 0:
-              raise SystemExit("checkDodge not found")
-          j = s.find("{", i)
-          if j < 0:
-              raise SystemExit("opening brace not found")
-          depth = 0
-          k = j
-          while k < len(s):
-              if s[k] == "{":
-                  depth += 1
-              elif s[k] == "}":
-                  depth -= 1
-                  if depth == 0:
-                      break
-              k += 1
-          if depth != 0:
-              raise SystemExit("closing brace not found")
-          body = s[j + 1:k].rstrip()
-          if not body.endswith("return;"):
-              s = s[:k] + "return;\n" + s[k:]
-              p.write_text(s, encoding="utf-8")
-              print("added return; to checkDodge")
-          else:
-              print("return; already present")
-          PY
-
-      - name: Commit checkDodge fix
-        shell: bash
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tools/client-build/patches/code_library/ninjasaga/battle/BattleProcessor.as
-          git diff --cached --quiet || git commit -m "Add return to BattleProcessor.checkDodge"
-          git push
-
-      - name: Add checkDodge returnvoid hook
-        shell: bash
-        run: |
-          python - <<'PY'
-          from pathlib import Path
-          p = Path("tools/client-build/build.mjs")
-          s = p.read_text(encoding="utf-8")
-          needle = "const abcHooks = {\n  'swf/library/code_library.swf': [\n"
-          hook = "    { class: 'ninjasaga.battle.BattleProcessor', method: 'checkDodge', isStatic: false, maxStack: 1, code: [['returnvoid']] },\n"
-          if "method: 'checkDodge'" in s:
-              print("checkDodge hook already present")
-          else:
-              if needle not in s:
-                  raise SystemExit("abcHooks block not found")
-              s = s.replace(needle, needle + hook, 1)
-              p.write_text(s, encoding="utf-8")
-              print("added checkDodge returnvoid hook")
-          PY
+          f=tools/client-build/patches/code_library/ninjasaga/battle/BattleProcessor.as
+          if [ -f "$f" ]; then
+            mv "$f" "$f.bak"
+            echo "skipped $f"
+          else
+            echo "BattleProcessor patch not found; nothing to skip"
+          fi
 
       - name: Build client
         run: node tools/client-build/build.mjs --base http://genjutsu.test --links off
