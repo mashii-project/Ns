@@ -32,11 +32,11 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Download ninjasaga.zip
+      - name: Download NinjaSaga.zip
         run: |
           rm -rf download
           mkdir -p download
-          gh release download "${{ steps.release.outputs.tag }}" --repo "$GITHUB_REPOSITORY" --pattern "ninjasaga.zip" --dir download
+          gh release download "${{ steps.release.outputs.tag }}" --repo "$GITHUB_REPOSITORY" --pattern "NinjaSaga.zip" --dir download
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -44,14 +44,14 @@ jobs:
         run: |
           rm -rf extracted
           mkdir -p extracted
-          unzip -o download/ninjasaga.zip -d extracted
+          unzip -o download/NinjaSaga.zip -d extracted
 
       - name: Commit extracted files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A extracted
-          git commit -m "Extract ninjasaga.zip from ${{ steps.release.outputs.tag }}" || echo "No changes"
+          git commit -m "Extract NinjaSaga.zip from ${{ steps.release.outputs.tag }}" || echo "No changes"
           git push
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
