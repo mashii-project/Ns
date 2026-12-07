@@ -1,0 +1,3023 @@
+{
+ "ev_summer": {
+  "ns": "",
+  "bosses": [
+   {
+    "name": "Black Shark",
+    "desc": "",
+    "enemies": [
+     "enemy20056"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": ""
+   },
+   {
+    "name": "Big Red Squid",
+    "desc": "",
+    "enemies": [
+     "enemy20059"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": ""
+   },
+   {
+    "name": "King Kappa",
+    "desc": "",
+    "enemies": [
+     "enemy20074"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": ""
+   },
+   {
+    "name": "Ancient Sea Serpent",
+    "desc": "",
+    "enemies": [
+     "enemy20012"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": ""
+   },
+   {
+    "name": "Poseidon",
+    "desc": "",
+    "enemies": [
+     "enemy20071"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": ""
+   }
+  ],
+  "milestones": [],
+  "preview": {},
+  "training": []
+ },
+ "ev_newyear": {
+  "ns": "",
+  "bosses": [
+   {
+    "name": "Firecracker Kid",
+    "desc": "",
+    "enemies": [
+     "enemy20048"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": ""
+   },
+   {
+    "name": "Hotei",
+    "desc": "",
+    "enemies": [
+     "enemy20123"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": ""
+   },
+   {
+    "name": "Ebisu",
+    "desc": "",
+    "enemies": [
+     "enemy20119"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": ""
+   },
+   {
+    "name": "Wood Dragon",
+    "desc": "",
+    "enemies": [
+     "enemy20043"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": ""
+   },
+   {
+    "name": "Bishamonten",
+    "desc": "",
+    "enemies": [
+     "enemy20124"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": ""
+   }
+  ],
+  "milestones": [],
+  "preview": {},
+  "training": []
+ },
+ "ev_halloween": {
+  "ns": "halloween2025",
+  "bosses": [
+   {
+    "name": "Pumpkin Minion",
+    "desc": "None.",
+    "enemies": [
+     "enemy20103"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1057"
+   },
+   {
+    "name": "Skeleton Ninja",
+    "desc": "None.",
+    "enemies": [
+     "enemy20104"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1057"
+   },
+   {
+    "name": "Zombie Samurai",
+    "desc": "None.",
+    "enemies": [
+     "enemy20105"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1057"
+   },
+   {
+    "name": "Headless Pumpkin Horseman",
+    "desc": "None.",
+    "enemies": [
+     "enemy20102"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1057"
+   },
+   {
+    "name": "Cursed Pumpkin King",
+    "desc": "None.",
+    "enemies": [
+     "enemy20101"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1057"
+   }
+  ],
+  "milestones": [
+   {
+    "req": 10,
+    "rewards": [
+     "gold100000"
+    ]
+   },
+   {
+    "req": 50,
+    "rewards": [
+     "item500_10"
+    ]
+   },
+   {
+    "req": 100,
+    "rewards": [
+     "hair24684"
+    ]
+   },
+   {
+    "req": 200,
+    "rewards": [
+     "item500_5"
+    ]
+   },
+   {
+    "req": 300,
+    "rewards": [
+     "set24764"
+    ]
+   },
+   {
+    "req": 400,
+    "rewards": [
+     "token150"
+    ]
+   },
+   {
+    "req": 600,
+    "rewards": [
+     "back22376"
+    ]
+   },
+   {
+    "req": 750,
+    "rewards": [
+     "wpn22378"
+    ]
+   }
+  ],
+  "preview": {
+   "hair": [
+    "hair24678",
+    "hair24680",
+    "hair24682"
+   ],
+   "set": [
+    "set24758",
+    "set24760",
+    "set24762"
+   ],
+   "back": [
+    "back22372",
+    "back22373",
+    "back22374",
+    "back22375"
+   ],
+   "weapon": [
+    "wpn22374",
+    "wpn22375",
+    "wpn22376",
+    "wpn22377"
+   ],
+   "skill": [
+    "skill22304",
+    "skill22305",
+    "skill22306",
+    "skill22307"
+   ]
+  },
+  "training": [
+   {
+    "id": "skill22303",
+    "name": "Kinjutsu: Phantom Harvest",
+    "price": [
+     4999,
+     3999
+    ]
+   }
+  ],
+  "gacha": {
+   "top": [
+    "skill22308",
+    "token2000"
+   ],
+   "mid": [
+    "skill22309",
+    "skill22310",
+    "skill22214",
+    "skill22215",
+    "skill22216",
+    "wpn22380",
+    "wpn22381",
+    "wpn22382",
+    "wpn22383",
+    "wpn22275",
+    "wpn22276",
+    "wpn22277",
+    "back22378",
+    "back22379",
+    "back22380",
+    "back22381",
+    "back22382",
+    "back22262",
+    "back22263",
+    "back22264",
+    "item500",
+    "item500",
+    "item500",
+    "item500"
+   ],
+   "common": [
+    "hair24688",
+    "hair24690",
+    "hair24692",
+    "hair24694",
+    "hair24438",
+    "hair24440",
+    "hair24442",
+    "hair24444",
+    "set24768",
+    "set24770",
+    "set24772",
+    "set24774",
+    "set24516",
+    "set24518",
+    "set24520",
+    "set24522",
+    "item500",
+    "item500",
+    "item500",
+    "item500",
+    "item500",
+    "item500"
+   ],
+   "milestone": [
+    {
+     "req": 10,
+     "rewards": [
+      "item500_5"
+     ]
+    },
+    {
+     "req": 50,
+     "rewards": [
+      "hair24686"
+     ]
+    },
+    {
+     "req": 100,
+     "rewards": [
+      "item500_5"
+     ]
+    },
+    {
+     "req": 200,
+     "rewards": [
+      "set24766"
+     ]
+    },
+    {
+     "req": 300,
+     "rewards": [
+      "item500_10"
+     ]
+    },
+    {
+     "req": 400,
+     "rewards": [
+      "token200"
+     ]
+    },
+    {
+     "req": 600,
+     "rewards": [
+      "back22377"
+     ]
+    },
+    {
+     "req": 750,
+     "rewards": [
+      "wpn22379"
+     ]
+    }
+   ]
+  }
+ },
+ "ev_christmas": {
+  "ns": "christmas2025",
+  "bosses": [
+   {
+    "name": "Yuki Onna Warrior",
+    "desc": "Yuki Onna Warrior is a warrior that is known for its ability to use shuriken to attack its enemies.",
+    "enemies": [
+     "enemy20116"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1065"
+   },
+   {
+    "name": "Snow Spirit",
+    "desc": "Snow Spirit is a spirit that is known for its ability to use snow to attack its enemies.",
+    "enemies": [
+     "enemy20117"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1065"
+   },
+   {
+    "name": "Yuki Onna",
+    "desc": "Yuki Onna is a spirit that is known for its ability to use snow to attack its enemies.",
+    "enemies": [
+     "enemy20118"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1065"
+   }
+  ],
+  "milestones": [
+   {
+    "req": 10,
+    "rewards": [
+     "gold100000"
+    ]
+   },
+   {
+    "req": 50,
+    "rewards": [
+     "item500_10"
+    ]
+   },
+   {
+    "req": 100,
+    "rewards": [
+     "hair24724"
+    ]
+   },
+   {
+    "req": 200,
+    "rewards": [
+     "item500_5"
+    ]
+   },
+   {
+    "req": 300,
+    "rewards": [
+     "set24806"
+    ]
+   },
+   {
+    "req": 400,
+    "rewards": [
+     "token150"
+    ]
+   },
+   {
+    "req": 600,
+    "rewards": [
+     "back22397"
+    ]
+   },
+   {
+    "req": 750,
+    "rewards": [
+     "wpn22400"
+    ]
+   }
+  ],
+  "preview": {
+   "hair": [
+    "hair24730",
+    "hair24732"
+   ],
+   "set": [
+    "set24812",
+    "set24814"
+   ],
+   "back": [
+    "back22400",
+    "back22401",
+    "back22399"
+   ],
+   "weapon": [
+    "wpn22403",
+    "wpn22404"
+   ],
+   "skill": [
+    "skill22327",
+    "skill22328",
+    "skill22329"
+   ]
+  },
+  "training": [],
+  "gacha": {
+   "top": [
+    "skill22332",
+    "token2000"
+   ],
+   "mid": [
+    "skill22331",
+    "skill22330",
+    "skill20521",
+    "skill20552",
+    "skill756",
+    "wpn22405",
+    "wpn22406",
+    "wpn22407",
+    "wpn22408",
+    "wpn1029",
+    "wpn902",
+    "wpn22197",
+    "back22402",
+    "back22403",
+    "back22404",
+    "back22405",
+    "back22406",
+    "back386",
+    "back22188",
+    "back22189",
+    "item500",
+    "item500",
+    "item500",
+    "item500"
+   ],
+   "common": [
+    "hair24734",
+    "hair24736",
+    "hair24738",
+    "hair24740",
+    "hair24742",
+    "hair24744",
+    "hair24746",
+    "hair24748",
+    "set24816",
+    "set24818",
+    "set24820",
+    "set24822",
+    "set24824",
+    "set24826",
+    "set24828",
+    "set24830",
+    "item500",
+    "item500",
+    "item500",
+    "item500"
+   ],
+   "milestone": [
+    {
+     "req": 10,
+     "rewards": [
+      "item500_5"
+     ]
+    },
+    {
+     "req": 50,
+     "rewards": [
+      "hair24726"
+     ]
+    },
+    {
+     "req": 100,
+     "rewards": [
+      "item500_5"
+     ]
+    },
+    {
+     "req": 200,
+     "rewards": [
+      "set24808"
+     ]
+    },
+    {
+     "req": 300,
+     "rewards": [
+      "item500_10"
+     ]
+    },
+    {
+     "req": 400,
+     "rewards": [
+      "token200"
+     ]
+    },
+    {
+     "req": 600,
+     "rewards": [
+      "back22398"
+     ]
+    },
+    {
+     "req": 750,
+     "rewards": [
+      "wpn22401"
+     ]
+    }
+   ]
+  },
+  "new_year": [
+   "hair24728",
+   "set24810"
+  ],
+  "minigame": true
+ },
+ "ev_underworld": {
+  "ns": "confrontingdeath2025",
+  "bosses": [
+   {
+    "name": "Lord of the Underworld - Hades (1)",
+    "desc": "Lord of the Underworld is the ruler of the underworld. He is the one who controls the dead and the living. He is the one who controls the fate of the world.",
+    "enemies": [
+     "enemy20106",
+     "enemy20107",
+     "enemy20108"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": [
+     "mission_1061",
+     "mission_1062"
+    ]
+   },
+   {
+    "name": "Lord of the Underworld - Hades (2)",
+    "desc": "Lord of the Underworld is the ruler of the underworld. He is the one who controls the dead and the living. He is the one who controls the fate of the world.",
+    "enemies": [
+     "enemy20111",
+     "enemy20109",
+     "enemy20110"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": [
+     "mission_1061",
+     "mission_1062"
+    ]
+   }
+  ],
+  "milestones": [
+   {
+    "req": 10,
+    "rewards": [
+     "gold100000"
+    ]
+   },
+   {
+    "req": 50,
+    "rewards": [
+     "item500_10"
+    ]
+   },
+   {
+    "req": 100,
+    "rewards": [
+     "hair24700"
+    ]
+   },
+   {
+    "req": 200,
+    "rewards": [
+     "item500_5"
+    ]
+   },
+   {
+    "req": 300,
+    "rewards": [
+     "set24780"
+    ]
+   },
+   {
+    "req": 400,
+    "rewards": [
+     "token150"
+    ]
+   },
+   {
+    "req": 600,
+    "rewards": [
+     "back22383"
+    ]
+   },
+   {
+    "req": 750,
+    "rewards": [
+     "wpn22386"
+    ]
+   }
+  ],
+  "preview": {
+   "hair": [
+    "hair24702",
+    "hair24704"
+   ],
+   "set": [
+    "set24782",
+    "set24784"
+   ],
+   "back": [
+    "back22384",
+    "back22385",
+    "back22386"
+   ],
+   "weapon": [
+    "wpn22387",
+    "wpn22388",
+    "wpn22389"
+   ],
+   "skill": [
+    "skill22311",
+    "skill22312"
+   ]
+  },
+  "training": [
+   {
+    "id": "skill22313",
+    "name": "Erebos Beam",
+    "price": [
+     3999,
+     2999
+    ]
+   },
+   {
+    "id": "skill22314",
+    "name": "Advance Erebos Beam",
+    "price": [
+     1999,
+     1999
+    ]
+   }
+  ]
+ },
+ "ev_thanksgiving": {
+  "ns": "thanksgiving2025",
+  "bosses": [
+   {
+    "name": "Cornfield Bandit",
+    "desc": "Cornfield Bandit is a bandit that lives in the cornfields. It is known for its ability to use corn to attack its enemies.",
+    "enemies": [
+     "enemy20112"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1063"
+   },
+   {
+    "name": "Cranberry Mage",
+    "desc": "Cranberry Mage is a mage that lives in the cranberry fields. It is known for its ability to use cranberries to attack its enemies.",
+    "enemies": [
+     "enemy20113"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1064"
+   },
+   {
+    "name": "Grateful Farmer",
+    "desc": "Grateful Farmer is a farmer that is grateful for the food he grows. It is known for its ability to use food to attack its enemies.",
+    "enemies": [
+     "enemy20114"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1063"
+   },
+   {
+    "name": "Turkey Champ",
+    "desc": "Turkey Champ is a champion that is known for its ability to use turkeys to attack its enemies.",
+    "enemies": [
+     "enemy20115"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1064"
+   }
+  ],
+  "milestones": [
+   {
+    "req": 10,
+    "rewards": [
+     "gold100000"
+    ]
+   },
+   {
+    "req": 50,
+    "rewards": [
+     "item500_10"
+    ]
+   },
+   {
+    "req": 100,
+    "rewards": [
+     "hair24710"
+    ]
+   },
+   {
+    "req": 200,
+    "rewards": [
+     "item500_5"
+    ]
+   },
+   {
+    "req": 300,
+    "rewards": [
+     "set24790"
+    ]
+   },
+   {
+    "req": 400,
+    "rewards": [
+     "token150"
+    ]
+   },
+   {
+    "req": 600,
+    "rewards": [
+     "back539"
+    ]
+   },
+   {
+    "req": 750,
+    "rewards": [
+     "wpn22392"
+    ]
+   }
+  ],
+  "preview": {
+   "hair": [
+    "hair24712",
+    "hair24714",
+    "hair24716",
+    "hair24718"
+   ],
+   "set": [
+    "set24792",
+    "set24794",
+    "set24796",
+    "set24798"
+   ],
+   "back": [
+    "back22390",
+    "back22391",
+    "back22392",
+    "back22393"
+   ],
+   "weapon": [
+    "wpn22393",
+    "wpn22394",
+    "wpn22395",
+    "wpn22396"
+   ],
+   "skill": [
+    "skill22318",
+    "skill22319",
+    "skill22320",
+    "skill22321"
+   ]
+  },
+  "training": [],
+  "package": {
+   "name": "Thanksgiving Package",
+   "price": [
+    6499,
+    4999
+   ],
+   "rewards": [
+    "hair24720",
+    "set24800",
+    "back22395",
+    "wpn22398",
+    "skill22322"
+   ]
+  }
+ },
+ "ev_kaiju": {
+  "ns": "summer2025",
+  "bosses": [
+   {
+    "name": "Rodan",
+    "desc": "Rodan is a giant flying reptile monster that is known for its destructive power and ability to breathe fire.",
+    "enemies": [
+     "enemy20091"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1056"
+   },
+   {
+    "name": "Mothra",
+    "desc": "Mothra is a giant moth-like monster that is known for its destructive power with powerful wind gusts from her wings and can summon energy blasts.",
+    "enemies": [
+     "enemy20092"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1056"
+   },
+   {
+    "name": "Godzilla",
+    "desc": "Godzilla is a giant monster that is known for its giant size by absorbing energies. Capable of doing devastating atomic breath and immense physical power.",
+    "enemies": [
+     "enemy20093"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1056"
+   }
+  ],
+  "milestones": [
+   {
+    "req": 10,
+    "rewards": [
+     "gold100000"
+    ]
+   },
+   {
+    "req": 50,
+    "rewards": [
+     "item500_10"
+    ]
+   },
+   {
+    "req": 100,
+    "rewards": [
+     "hair24610"
+    ]
+   },
+   {
+    "req": 200,
+    "rewards": [
+     "item500_5"
+    ]
+   },
+   {
+    "req": 300,
+    "rewards": [
+     "set24690"
+    ]
+   },
+   {
+    "req": 400,
+    "rewards": [
+     "token150"
+    ]
+   },
+   {
+    "req": 600,
+    "rewards": [
+     "back22340"
+    ]
+   },
+   {
+    "req": 750,
+    "rewards": [
+     "wpn22345"
+    ]
+   }
+  ],
+  "preview": {
+   "hair": [
+    "hair24630"
+   ],
+   "set": [
+    "set24710"
+   ],
+   "back": [
+    "back22347",
+    "back22348"
+   ],
+   "weapon": [
+    "wpn22351",
+    "wpn22352"
+   ],
+   "skill": [
+    "skill22278",
+    "skill22279"
+   ]
+  },
+  "training": [
+   {
+    "id": "skill22280",
+    "name": "Kinjutsu: Aqua Reign",
+    "price": [
+     3000,
+     3000
+    ]
+   },
+   {
+    "id": "skill22281",
+    "name": "Kinjutsu: Aqua Dragon Reign",
+    "price": [
+     1500,
+     1000
+    ]
+   }
+  ],
+  "gacha": {
+   "top": [
+    "skill22275",
+    "token2000"
+   ],
+   "mid": [
+    "skill22276",
+    "skill22277",
+    "skill22196",
+    "skill22197",
+    "skill22198",
+    "wpn22347",
+    "wpn22348",
+    "wpn22349",
+    "wpn22350",
+    "wpn22247",
+    "wpn22248",
+    "wpn22249",
+    "back22342",
+    "back22343",
+    "back22344",
+    "back22345",
+    "back22346",
+    "back22233",
+    "back22234",
+    "back22235",
+    "item500",
+    "item500",
+    "item500",
+    "item500"
+   ],
+   "common": [
+    "hair24614",
+    "hair24616",
+    "hair24618",
+    "hair24620",
+    "hair24622",
+    "hair24624",
+    "hair24626",
+    "hair24628",
+    "set24694",
+    "set24696",
+    "set24698",
+    "set24700",
+    "set24702",
+    "set24704",
+    "set24706",
+    "set24708",
+    "item500",
+    "item500",
+    "item500",
+    "item500"
+   ],
+   "milestone": [
+    {
+     "req": 10,
+     "rewards": [
+      "item500_5"
+     ]
+    },
+    {
+     "req": 50,
+     "rewards": [
+      "hair24612"
+     ]
+    },
+    {
+     "req": 100,
+     "rewards": [
+      "item500_5"
+     ]
+    },
+    {
+     "req": 200,
+     "rewards": [
+      "set24692"
+     ]
+    },
+    {
+     "req": 300,
+     "rewards": [
+      "item500_10"
+     ]
+    },
+    {
+     "req": 400,
+     "rewards": [
+      "token200"
+     ]
+    },
+    {
+     "req": 600,
+     "rewards": [
+      "back22341"
+     ]
+    },
+    {
+     "req": 750,
+     "rewards": [
+      "wpn22346"
+     ]
+    }
+   ]
+  }
+ },
+ "ev_yinyang": {
+  "ns": "yinyang2025",
+  "bosses": [
+   {
+    "name": "White Dragon Yang",
+    "desc": "",
+    "enemies": [
+     "enemy20099"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1058"
+   },
+   {
+    "name": "Black Tiger Yin",
+    "desc": "",
+    "enemies": [
+     "enemy20100"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1059"
+   }
+  ],
+  "milestones": [
+   {
+    "req": 10,
+    "rewards": [
+     "gold100000"
+    ]
+   },
+   {
+    "req": 50,
+    "rewards": [
+     "item500_10"
+    ]
+   },
+   {
+    "req": 100,
+    "rewards": [
+     "hair24664"
+    ]
+   },
+   {
+    "req": 200,
+    "rewards": [
+     "item500_5"
+    ]
+   },
+   {
+    "req": 300,
+    "rewards": [
+     "set24744"
+    ]
+   },
+   {
+    "req": 400,
+    "rewards": [
+     "token150"
+    ]
+   },
+   {
+    "req": 600,
+    "rewards": [
+     "back22363"
+    ]
+   },
+   {
+    "req": 750,
+    "rewards": [
+     "wpn22367"
+    ]
+   }
+  ],
+  "preview": {
+   "hair": [
+    "hair24668",
+    "hair24670"
+   ],
+   "set": [
+    "set24748",
+    "set24750"
+   ],
+   "back": [
+    "back22365",
+    "back22366"
+   ],
+   "weapon": [
+    "wpn22369",
+    "wpn22370"
+   ],
+   "skill": [
+    "skill22296",
+    "skill22297"
+   ]
+  },
+  "training": [
+   {
+    "id": "skill22292",
+    "name": "Kinjutsu: Sentinel Sense",
+    "price": [
+     5999,
+     4999
+    ]
+   },
+   {
+    "id": "skill22293",
+    "name": "Kinjutsu: Sentinel Soul Sense",
+    "price": [
+     3499,
+     1999
+    ]
+   }
+  ]
+ },
+ "ev_independence": {
+  "ns": "independence2025",
+  "bosses": [
+   {
+    "name": "Ahool",
+    "desc": "Ahool is a fierce, bat-like creature. It has a large, leathery body, wide wings, and a gaping mouth with sharp teeth.",
+    "enemies": [
+     "enemy20097"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1057"
+   },
+   {
+    "name": "Sembrani",
+    "desc": "Sembrani is a fiery, horse-like creature. Its body is covered in sleek, white fur, but flames erupt from its mane.",
+    "enemies": [
+     "enemy20098"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1057"
+   },
+   {
+    "name": "Lembuswana",
+    "desc": "Lembuswana is a Horned beast-warrior with black feather and a golden-trimmed trident.",
+    "enemies": [
+     "enemy20094"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1057"
+   },
+   {
+    "name": "Besukih",
+    "desc": "A majestic green dragon with golden ornaments and flowing azure clouds along its body.",
+    "enemies": [
+     "enemy20095"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1057"
+   },
+   {
+    "name": "Leak",
+    "desc": "A floating demonic head with tusks, a crown of red jewels, and wild hair. It is feared as a harbinger of misfortune.",
+    "enemies": [
+     "enemy20096"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1057"
+   }
+  ],
+  "milestones": [
+   {
+    "req": 10,
+    "rewards": [
+     "gold100000"
+    ]
+   },
+   {
+    "req": 50,
+    "rewards": [
+     "item500_10"
+    ]
+   },
+   {
+    "req": 100,
+    "rewards": [
+     "hair24632"
+    ]
+   },
+   {
+    "req": 200,
+    "rewards": [
+     "item500_5"
+    ]
+   },
+   {
+    "req": 300,
+    "rewards": [
+     "set24712"
+    ]
+   },
+   {
+    "req": 400,
+    "rewards": [
+     "token150"
+    ]
+   },
+   {
+    "req": 600,
+    "rewards": [
+     "back22350"
+    ]
+   },
+   {
+    "req": 750,
+    "rewards": [
+     "wpn22354"
+    ]
+   }
+  ],
+  "preview": {
+   "hair": [
+    "hair24634",
+    "hair24636"
+   ],
+   "set": [
+    "set24714",
+    "set24716"
+   ],
+   "back": [
+    "back22351",
+    "back22352"
+   ],
+   "weapon": [
+    "wpn22355",
+    "wpn22356"
+   ],
+   "skill": [
+    "skill22282",
+    "skill22283"
+   ]
+  },
+  "training": [],
+  "gacha": {
+   "top": [
+    "skill22286",
+    "token2000"
+   ],
+   "mid": [
+    "skill22287",
+    "skill22288",
+    "skill22206",
+    "skill22207",
+    "skill22208",
+    "wpn22360",
+    "wpn22361",
+    "wpn22362",
+    "wpn22363",
+    "wpn22258",
+    "wpn22259",
+    "wpn22261",
+    "back22355",
+    "back22356",
+    "back22357",
+    "back22358",
+    "back22359",
+    "back22245",
+    "back22246",
+    "back22247",
+    "item500",
+    "item500",
+    "item500",
+    "item500"
+   ],
+   "common": [
+    "hair24642",
+    "hair24644",
+    "hair24646",
+    "hair24648",
+    "hair24650",
+    "hair24652",
+    "hair24654",
+    "hair24656",
+    "set24722",
+    "set24724",
+    "set24726",
+    "set24728",
+    "set24730",
+    "set24732",
+    "set24734",
+    "set24736",
+    "item500",
+    "item500",
+    "item500",
+    "item500",
+    "item500"
+   ],
+   "milestone": [
+    {
+     "req": 10,
+     "rewards": [
+      "item500_5"
+     ]
+    },
+    {
+     "req": 50,
+     "rewards": [
+      "hair24640"
+     ]
+    },
+    {
+     "req": 100,
+     "rewards": [
+      "item500_5"
+     ]
+    },
+    {
+     "req": 200,
+     "rewards": [
+      "set24720"
+     ]
+    },
+    {
+     "req": 300,
+     "rewards": [
+      "item500_10"
+     ]
+    },
+    {
+     "req": 400,
+     "rewards": [
+      "token200"
+     ]
+    },
+    {
+     "req": 600,
+     "rewards": [
+      "back22354"
+     ]
+    },
+    {
+     "req": 750,
+     "rewards": [
+      "wpn22358"
+     ]
+    }
+   ]
+  },
+  "spending": [
+   {
+    "req": 10,
+    "rewards": [
+     "item500_3"
+    ]
+   },
+   {
+    "req": 25,
+    "rewards": [
+     "tp200"
+    ]
+   },
+   {
+    "req": 50,
+    "rewards": [
+     "item500"
+    ]
+   },
+   {
+    "req": 100,
+    "rewards": [
+     "item500_25"
+    ]
+   },
+   {
+    "req": 250,
+    "rewards": [
+     "tp250"
+    ]
+   },
+   {
+    "req": 500,
+    "rewards": [
+     "sp500"
+    ]
+   },
+   {
+    "req": 1000,
+    "rewards": [
+     "hair24638"
+    ]
+   },
+   {
+    "req": 2500,
+    "rewards": [
+     "set24718"
+    ]
+   },
+   {
+    "req": 5000,
+    "rewards": [
+     "pet20023"
+    ]
+   },
+   {
+    "req": 10000,
+    "rewards": [
+     "back22353"
+    ]
+   },
+   {
+    "req": 20000,
+    "rewards": [
+     "acsy22120"
+    ]
+   },
+   {
+    "req": 30000,
+    "rewards": [
+     "wpn22357"
+    ]
+   },
+   {
+    "req": 50000,
+    "rewards": [
+     "skill22284"
+    ]
+   }
+  ]
+ },
+ "ev_valentine": {
+  "ns": "valentine2025",
+  "bosses": [
+   {
+    "name": "Spade Knight",
+    "desc": "",
+    "enemies": [
+     "enemy20081"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1046"
+   },
+   {
+    "name": "Club Knight",
+    "desc": "",
+    "enemies": [
+     "enemy20082"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1046"
+   },
+   {
+    "name": "Heart Knight",
+    "desc": "",
+    "enemies": [
+     "enemy20083"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1046"
+   },
+   {
+    "name": "Diamond Knight",
+    "desc": "",
+    "enemies": [
+     "enemy20084"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1046"
+   },
+   {
+    "name": "Queen of Hearts",
+    "desc": "The Queen of Heart is ruthless and controlling, ruling through fear and manipulation.",
+    "enemies": [
+     "enemy20085"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1046"
+   }
+  ],
+  "milestones": [
+   {
+    "req": 10,
+    "rewards": [
+     "gold100000"
+    ]
+   },
+   {
+    "req": 50,
+    "rewards": [
+     "item500_10"
+    ]
+   },
+   {
+    "req": 100,
+    "rewards": [
+     "hair24506"
+    ]
+   },
+   {
+    "req": 200,
+    "rewards": [
+     "item500_5"
+    ]
+   },
+   {
+    "req": 300,
+    "rewards": [
+     "set24586"
+    ]
+   },
+   {
+    "req": 400,
+    "rewards": [
+     "token150"
+    ]
+   },
+   {
+    "req": 600,
+    "rewards": [
+     "back22291"
+    ]
+   },
+   {
+    "req": 750,
+    "rewards": [
+     "wpn22303"
+    ]
+   }
+  ],
+  "preview": {
+   "hair": [
+    "hair24510",
+    "hair24512"
+   ],
+   "set": [
+    "set24590",
+    "set24592"
+   ],
+   "back": [
+    "back22293",
+    "back22294"
+   ],
+   "weapon": [
+    "wpn22305",
+    "wpn22306"
+   ],
+   "skill": [
+    "skill22237",
+    "skill22238"
+   ]
+  },
+  "training": [
+   {
+    "id": "skill20566",
+    "name": "Kinjutsu: Golden Woven Clew",
+    "price": [
+     2499,
+     1999
+    ]
+   }
+  ],
+  "gacha": {
+   "top": [
+    "skill22239",
+    "token2000"
+   ],
+   "mid": [
+    "skill22240",
+    "skill22241",
+    "skill621",
+    "skill767",
+    "skill492",
+    "skill22071",
+    "wpn22307",
+    "wpn22308",
+    "wpn22309",
+    "wpn22310",
+    "wpn22087",
+    "wpn22088",
+    "wpn22089",
+    "back22296",
+    "back22297",
+    "back22298",
+    "back22299",
+    "back22300",
+    "back22085",
+    "back22084",
+    "back485",
+    "item500",
+    "item500",
+    "item500",
+    "item500",
+    "item500"
+   ],
+   "common": [
+    "hair24514",
+    "hair24516",
+    "hair24518",
+    "hair24520",
+    "hair24522",
+    "hair24524",
+    "hair24526",
+    "hair24528",
+    "set24594",
+    "set24596",
+    "set24598",
+    "set24600",
+    "set24602",
+    "set24604",
+    "set24606",
+    "set24608",
+    "item500",
+    "item500",
+    "item500",
+    "item500",
+    "item500",
+    "item500",
+    "item500",
+    "item500"
+   ],
+   "milestone": [
+    {
+     "req": 10,
+     "rewards": [
+      "item500_5"
+     ]
+    },
+    {
+     "req": 50,
+     "rewards": [
+      "hair24508"
+     ]
+    },
+    {
+     "req": 100,
+     "rewards": [
+      "item500_5"
+     ]
+    },
+    {
+     "req": 200,
+     "rewards": [
+      "set24588"
+     ]
+    },
+    {
+     "req": 300,
+     "rewards": [
+      "item500_10"
+     ]
+    },
+    {
+     "req": 400,
+     "rewards": [
+      "token200"
+     ]
+    },
+    {
+     "req": 600,
+     "rewards": [
+      "back22292"
+     ]
+    },
+    {
+     "req": 750,
+     "rewards": [
+      "wpn22304"
+     ]
+    }
+   ]
+  }
+ },
+ "ev_kyunoki": {
+  "ns": "phantomkyunoki2026",
+  "bosses": [
+   {
+    "name": "Phantom Kyunoki",
+    "desc": "Phantom Kyunoki is a ghost that is known for its ability to use phantom energy to attack its enemies.",
+    "enemies": [
+     "enemy258",
+     "enemy256",
+     "enemy257"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1066"
+   }
+  ],
+  "milestones": [
+   {
+    "req": 50,
+    "rewards": [
+     "token150"
+    ]
+   },
+   {
+    "req": 100,
+    "rewards": [
+     "set1312"
+    ]
+   },
+   {
+    "req": 200,
+    "rewards": [
+     "skill484"
+    ]
+   },
+   {
+    "req": 300,
+    "rewards": [
+     "item500"
+    ]
+   }
+  ],
+  "preview": {
+   "hair": [
+    "hair24750"
+   ],
+   "set": [
+    "set24832"
+   ],
+   "back": [
+    "back22407"
+   ],
+   "weapon": [
+    "wpn22409"
+   ],
+   "skill": []
+  },
+  "training": [
+   {
+    "id": "skill22333",
+    "name": "Kinjutsu: Kyunoki's Falling Omen",
+    "price": [
+     6499,
+     4999
+    ]
+   }
+  ]
+ },
+ "ev_easter": {
+  "ns": "easter2025",
+  "bosses": [
+   {
+    "name": "Black Turtle",
+    "desc": "",
+    "enemies": [
+     "enemy517"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1052"
+   },
+   {
+    "name": "Azure Dragon",
+    "desc": "",
+    "enemies": [
+     "enemy514"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1050"
+   },
+   {
+    "name": "White Tiger",
+    "desc": "",
+    "enemies": [
+     "enemy516"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1053"
+   },
+   {
+    "name": "Vermillion Bird",
+    "desc": "",
+    "enemies": [
+     "enemy515"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1051"
+   },
+   {
+    "name": "Kirin",
+    "desc": "",
+    "enemies": [
+     "enemy518"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1054"
+   }
+  ],
+  "milestones": [
+   {
+    "req": 10,
+    "rewards": [
+     "gold100000"
+    ]
+   },
+   {
+    "req": 50,
+    "rewards": [
+     "item500_10"
+    ]
+   },
+   {
+    "req": 100,
+    "rewards": [
+     "hair24568"
+    ]
+   },
+   {
+    "req": 200,
+    "rewards": [
+     "item500_5"
+    ]
+   },
+   {
+    "req": 300,
+    "rewards": [
+     "set24648"
+    ]
+   },
+   {
+    "req": 400,
+    "rewards": [
+     "token150"
+    ]
+   },
+   {
+    "req": 600,
+    "rewards": [
+     "back22321"
+    ]
+   },
+   {
+    "req": 750,
+    "rewards": [
+     "wpn22328"
+    ]
+   }
+  ],
+  "preview": {
+   "hair": [
+    "hair24570",
+    "hair24572",
+    "hair24576",
+    "hair24578"
+   ],
+   "set": [
+    "set24650",
+    "set24652",
+    "set24656",
+    "set24658"
+   ],
+   "back": [
+    "back22322",
+    "back22323",
+    "back22325",
+    "back22326"
+   ],
+   "weapon": [
+    "wpn22329",
+    "wpn22330",
+    "wpn22332",
+    "wpn22333"
+   ],
+   "skill": [
+    "skill22255",
+    "skill22256",
+    "skill22257",
+    "skill22258"
+   ]
+  },
+  "training": [
+   {
+    "id": "skill22259",
+    "name": "Kinjutsu: Kirin Dash",
+    "price": [
+     1999,
+     1499
+    ]
+   },
+   {
+    "id": "skill22260",
+    "name": "Kinjutsu: Twin Kirin Dash",
+    "price": [
+     1499,
+     999
+    ]
+   },
+   {
+    "id": "skill385",
+    "name": "Kinjutsu: Bewitching Eyes Illusion",
+    "price": [
+     1999,
+     1499
+    ]
+   },
+   {
+    "id": "skill386",
+    "name": "Kinjutsu: Dark Demonic Illusion Bewitching Eyes",
+    "price": [
+     1499,
+     999
+    ]
+   }
+  ],
+  "gacha": {
+   "top": [
+    "skill22261",
+    "token2000"
+   ],
+   "mid": [
+    "skill22262",
+    "skill22263",
+    "skill22179",
+    "skill22180",
+    "skill22181",
+    "wpn22334",
+    "wpn22335",
+    "wpn22336",
+    "wpn22337",
+    "wpn22231",
+    "wpn22232",
+    "wpn22233",
+    "back22327",
+    "back22328",
+    "back22329",
+    "back22330",
+    "back22331",
+    "back22216",
+    "back22217",
+    "back22218",
+    "item500",
+    "item500",
+    "item500",
+    "item500",
+    "item500"
+   ],
+   "common": [
+    "hair24580",
+    "hair24582",
+    "hair24584",
+    "hair24586",
+    "hair24588",
+    "hair24590",
+    "hair24592",
+    "hair24594",
+    "set24660",
+    "set24662",
+    "set24664",
+    "set24666",
+    "set24668",
+    "set24670",
+    "set24672",
+    "set24674",
+    "item500",
+    "item500",
+    "item500",
+    "item500",
+    "item500",
+    "item500",
+    "item500"
+   ],
+   "milestone": [
+    {
+     "req": 10,
+     "rewards": [
+      "item500_5"
+     ]
+    },
+    {
+     "req": 50,
+     "rewards": [
+      "hair24574"
+     ]
+    },
+    {
+     "req": 100,
+     "rewards": [
+      "item500_5"
+     ]
+    },
+    {
+     "req": 200,
+     "rewards": [
+      "set24654"
+     ]
+    },
+    {
+     "req": 300,
+     "rewards": [
+      "item500_10"
+     ]
+    },
+    {
+     "req": 400,
+     "rewards": [
+      "token200"
+     ]
+    },
+    {
+     "req": 600,
+     "rewards": [
+      "back22324"
+     ]
+    },
+    {
+     "req": 750,
+     "rewards": [
+      "wpn22331"
+     ]
+    }
+   ]
+  }
+ },
+ "ev_anniversary": {
+  "ns": "anniv2025",
+  "bosses": [
+   {
+    "name": "Ebisu",
+    "desc": "",
+    "enemies": [
+     "enemy20119"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1047",
+    "drops": [
+     "item22166"
+    ]
+   },
+   {
+    "name": "Daikokuten",
+    "desc": "",
+    "enemies": [
+     "enemy20120"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1047",
+    "drops": [
+     "item22169"
+    ]
+   },
+   {
+    "name": "Fukurokuju",
+    "desc": "",
+    "enemies": [
+     "enemy20121"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1047",
+    "drops": [
+     "item22172"
+    ]
+   },
+   {
+    "name": "Jurojin",
+    "desc": "",
+    "enemies": [
+     "enemy20122"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1047",
+    "drops": [
+     "item22171"
+    ]
+   },
+   {
+    "name": "Hotei",
+    "desc": "",
+    "enemies": [
+     "enemy20123"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1047",
+    "drops": [
+     "item22167"
+    ]
+   },
+   {
+    "name": "Bishamonten",
+    "desc": "",
+    "enemies": [
+     "enemy20124"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1047",
+    "drops": [
+     "item22168"
+    ]
+   },
+   {
+    "name": "Benzaiten",
+    "desc": "",
+    "enemies": [
+     "enemy20125"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1047",
+    "drops": [
+     "item22170"
+    ]
+   },
+   {
+    "name": "Taikoman",
+    "desc": "",
+    "enemies": [
+     "enemy431"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1048"
+   }
+  ],
+  "milestones": [
+   {
+    "req": 10,
+    "rewards": [
+     "gold100000"
+    ]
+   },
+   {
+    "req": 50,
+    "rewards": [
+     "item500_10"
+    ]
+   },
+   {
+    "req": 100,
+    "rewards": [
+     "hair24560"
+    ]
+   },
+   {
+    "req": 200,
+    "rewards": [
+     "item500_5"
+    ]
+   },
+   {
+    "req": 300,
+    "rewards": [
+     "set24636"
+    ]
+   },
+   {
+    "req": 400,
+    "rewards": [
+     "token150"
+    ]
+   },
+   {
+    "req": 600,
+    "rewards": [
+     "back22313"
+    ]
+   },
+   {
+    "req": 750,
+    "rewards": [
+     "wpn22320"
+    ]
+   }
+  ],
+  "preview": {
+   "hair": [
+    "hair24552",
+    "hair24554"
+   ],
+   "set": [
+    "set24632",
+    "set24634"
+   ],
+   "back": [
+    "back22310",
+    "back22311"
+   ],
+   "weapon": [
+    "wpn22317",
+    "wpn22318"
+   ],
+   "skill": [
+    "skill22248",
+    "skill22245"
+   ]
+  },
+  "training": [
+   {
+    "id": "skill690",
+    "name": "Kinjutsu: Throwing Shield",
+    "price": [
+     9999,
+     8999
+    ]
+   },
+   {
+    "id": "skill691",
+    "name": "Kinjutsu: Throwing Shield Plus",
+    "price": [
+     7499,
+     5999
+    ]
+   }
+  ],
+  "gacha": {
+   "top": [
+    "skill22249",
+    "token2000"
+   ],
+   "mid": [
+    "skill22246",
+    "skill22247",
+    "skill22166",
+    "skill22167",
+    "skill22168",
+    "wpn22313",
+    "wpn22314",
+    "wpn22315",
+    "wpn1185",
+    "wpn22212",
+    "wpn22213",
+    "wpn22214",
+    "back22305",
+    "back22306",
+    "back22307",
+    "back22308",
+    "back22309",
+    "back22199",
+    "back22200",
+    "back22201",
+    "item500",
+    "item500",
+    "item500",
+    "item500",
+    "item500"
+   ],
+   "common": [
+    "hair24536",
+    "hair24538",
+    "hair24540",
+    "hair24542",
+    "hair24544",
+    "hair24546",
+    "hair24548",
+    "hair24550",
+    "set24616",
+    "set24618",
+    "set24620",
+    "set24622",
+    "set24624",
+    "set24626",
+    "set24628",
+    "set24630",
+    "item500",
+    "item500",
+    "item500",
+    "item500",
+    "item500",
+    "item500",
+    "item500",
+    "item500"
+   ],
+   "milestone": [
+    {
+     "req": 10,
+     "rewards": [
+      "item500_5"
+     ]
+    },
+    {
+     "req": 50,
+     "rewards": [
+      "hair24534"
+     ]
+    },
+    {
+     "req": 100,
+     "rewards": [
+      "item500_5"
+     ]
+    },
+    {
+     "req": 200,
+     "rewards": [
+      "set24614"
+     ]
+    },
+    {
+     "req": 300,
+     "rewards": [
+      "item500_10"
+     ]
+    },
+    {
+     "req": 400,
+     "rewards": [
+      "token200"
+     ]
+    },
+    {
+     "req": 600,
+     "rewards": [
+      "back22304"
+     ]
+    },
+    {
+     "req": 750,
+     "rewards": [
+      "wpn22312"
+     ]
+    }
+   ]
+  },
+  "minigame": true,
+  "fukubukuro": {
+   "materials": [
+    "item22166",
+    "item22167",
+    "item22168",
+    "item22169",
+    "item22170",
+    "item22171",
+    "item22172"
+   ],
+   "bags": [
+    {
+     "color": "red",
+     "rewards": [
+      "gold100000",
+      "token10",
+      "tp50",
+      "hair24532"
+     ],
+     "need": {
+      "item22166": 1,
+      "item22167": 1,
+      "item22168": 1
+     }
+    },
+    {
+     "color": "red",
+     "rewards": [
+      "gold100000",
+      "token10",
+      "tp50",
+      "item500_3"
+     ],
+     "need": {
+      "item22168": 2,
+      "item22169": 1,
+      "item22170": 2,
+      "item22171": 1
+     }
+    },
+    {
+     "color": "red",
+     "rewards": [
+      "gold100000",
+      "token50",
+      "tp100",
+      "set24612"
+     ],
+     "need": {
+      "item22167": 1,
+      "item22168": 3,
+      "item22169": 3
+     }
+    },
+    {
+     "color": "red",
+     "rewards": [
+      "gold100000",
+      "token10",
+      "tp50",
+      "item500_5"
+     ],
+     "need": {
+      "item22167": 3,
+      "item22168": 3,
+      "item22170": 1,
+      "item22171": 2
+     }
+    },
+    {
+     "color": "brown",
+     "rewards": [
+      "gold200000",
+      "token20",
+      "tp100",
+      "back22302"
+     ],
+     "need": {
+      "item22166": 2,
+      "item22169": 2,
+      "item22170": 2
+     }
+    },
+    {
+     "color": "brown",
+     "rewards": [
+      "gold200000",
+      "token20",
+      "tp100",
+      "item500_10"
+     ],
+     "need": {
+      "item22166": 2,
+      "item22168": 1,
+      "item22169": 3,
+      "item22171": 3,
+      "item22172": 3
+     }
+    },
+    {
+     "color": "brown",
+     "rewards": [
+      "gold200000",
+      "token20",
+      "tp100",
+      "wpn1098"
+     ],
+     "need": {
+      "item22166": 5,
+      "item22167": 2,
+      "item22170": 3,
+      "item22171": 1,
+      "item22172": 3
+     }
+    },
+    {
+     "color": "grey",
+     "rewards": [
+      "gold500000",
+      "token50",
+      "tp150",
+      "back22303"
+     ],
+     "need": {
+      "item22167": 2,
+      "item22169": 1,
+      "item22170": 5,
+      "item22171": 3,
+      "item22172": 5
+     }
+    },
+    {
+     "color": "grey",
+     "rewards": [
+      "gold500000",
+      "token50",
+      "tp150",
+      "wpn1097"
+     ],
+     "need": {
+      "item22166": 3,
+      "item22167": 5,
+      "item22168": 5,
+      "item22169": 5,
+      "item22170": 2,
+      "item22171": 2,
+      "item22172": 2
+     }
+    },
+    {
+     "color": "gold",
+     "rewards": [
+      "gold1000000",
+      "token100",
+      "tp200",
+      "skill22243"
+     ],
+     "need": {
+      "item22166": 5,
+      "item22167": 7,
+      "item22168": 5,
+      "item22169": 7,
+      "item22170": 5,
+      "item22171": 7,
+      "item22172": 5
+     }
+    },
+    {
+     "color": "rainbow",
+     "rewards": [
+      "gold3000000",
+      "token150",
+      "tp250",
+      "wpn22316"
+     ],
+     "need": {
+      "item22166": 20,
+      "item22167": 20,
+      "item22168": 20,
+      "item22169": 20,
+      "item22170": 20,
+      "item22171": 20,
+      "item22172": 20
+     }
+    }
+   ]
+  },
+  "spending": [
+   {
+    "req": 10,
+    "rewards": [
+     "item500_3"
+    ]
+   },
+   {
+    "req": 25,
+    "rewards": [
+     "tp200"
+    ]
+   },
+   {
+    "req": 50,
+    "rewards": [
+     "item500"
+    ]
+   },
+   {
+    "req": 100,
+    "rewards": [
+     "item500_25"
+    ]
+   },
+   {
+    "req": 250,
+    "rewards": [
+     "tp250"
+    ]
+   },
+   {
+    "req": 500,
+    "rewards": [
+     "sp500"
+    ]
+   },
+   {
+    "req": 1000,
+    "rewards": [
+     "hair24530"
+    ]
+   },
+   {
+    "req": 2500,
+    "rewards": [
+     "set24610"
+    ]
+   },
+   {
+    "req": 5000,
+    "rewards": [
+     "pet20044"
+    ]
+   },
+   {
+    "req": 10000,
+    "rewards": [
+     "acsy22117"
+    ]
+   },
+   {
+    "req": 20000,
+    "rewards": [
+     "back22301"
+    ]
+   },
+   {
+    "req": 30000,
+    "rewards": [
+     "wpn22311"
+    ]
+   },
+   {
+    "req": 50000,
+    "rewards": [
+     "skill22242"
+    ]
+   }
+  ]
+ },
+ "ev_wmg": {
+  "ns": "wmg2025",
+  "bosses": [
+   {
+    "name": "Grand Master Titan",
+    "desc": "",
+    "enemies": [
+     "enemy20089"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1055"
+   },
+   {
+    "name": "Abbys Leviathan",
+    "desc": "",
+    "enemies": [
+     "enemy20087"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1055"
+   },
+   {
+    "name": "Wrestling Gorilla",
+    "desc": "",
+    "enemies": [
+     "enemy20088"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1055"
+   }
+  ],
+  "milestones": [
+   {
+    "req": 10,
+    "rewards": [
+     "gold100000"
+    ]
+   },
+   {
+    "req": 50,
+    "rewards": [
+     "item500_2"
+    ]
+   },
+   {
+    "req": 100,
+    "rewards": [
+     "hair24602"
+    ]
+   },
+   {
+    "req": 200,
+    "rewards": [
+     "set24682"
+    ]
+   },
+   {
+    "req": 300,
+    "rewards": [
+     "token150"
+    ]
+   },
+   {
+    "req": 400,
+    "rewards": [
+     "back22335"
+    ]
+   },
+   {
+    "req": 600,
+    "rewards": [
+     "wpn22341"
+    ]
+   },
+   {
+    "req": 750,
+    "rewards": [
+     "skill22269"
+    ]
+   }
+  ],
+  "preview": {
+   "skill": [
+    "skill22274",
+    "skill22267",
+    "skill22268"
+   ],
+   "weapon": [
+    "wpn22339",
+    "wpn22340"
+   ],
+   "back": [
+    "back22333",
+    "back22334"
+   ],
+   "hair": [
+    "hair24598",
+    "hair24600"
+   ],
+   "set": [
+    "set24678",
+    "set24680"
+   ]
+  },
+  "training": [],
+  "minigame": true
+ },
+ "ev_ramadhan": {
+  "ns": "ramadhan2025",
+  "bosses": [
+   {
+    "name": "Ghost Spectre",
+    "desc": "",
+    "enemies": [
+     "enemy20134"
+    ],
+    "levels": [
+     0,
+     5
+    ],
+    "bg": "mission_1049"
+   }
+  ],
+  "milestones": [
+   {
+    "req": 10,
+    "rewards": [
+     "gold100000"
+    ]
+   },
+   {
+    "req": 50,
+    "rewards": [
+     "item500_2"
+    ]
+   },
+   {
+    "req": 100,
+    "rewards": [
+     "hair24566"
+    ]
+   },
+   {
+    "req": 200,
+    "rewards": [
+     "item500_5"
+    ]
+   },
+   {
+    "req": 300,
+    "rewards": [
+     "set24644"
+    ]
+   },
+   {
+    "req": 400,
+    "rewards": [
+     "token150"
+    ]
+   },
+   {
+    "req": 600,
+    "rewards": [
+     "back22318"
+    ]
+   },
+   {
+    "req": 750,
+    "rewards": [
+     "wpn22325"
+    ]
+   }
+  ],
+  "preview": {
+   "hair": [
+    "hair24564",
+    "hair24558"
+   ],
+   "set": [
+    "set24642",
+    "set24638"
+   ],
+   "back": [
+    "back22317",
+    "back22319",
+    "back22316"
+   ],
+   "weapon": [
+    "wpn22324",
+    "wpn22323",
+    "wpn22326"
+   ],
+   "skill": [
+    "skill22252",
+    "skill22253"
+   ]
+  },
+  "training": [
+   {
+    "id": "skill22250",
+    "name": "Kinjutsu: Dragon Kareem",
+    "price": [
+     3999,
+     2499
+    ]
+   },
+   {
+    "id": "skill22251",
+    "name": "Kinjutsu: Advanced Dragon Kareem",
+    "price": [
+     4999,
+     3499
+    ]
+   }
+  ],
+  "damage": {
+   "turns": 7,
+   "tiers": [
+    4000,
+    8000,
+    12000
+   ]
+  },
+  "gift": [
+   "hair24562",
+   "set24640",
+   "pet20010"
+  ]
+ }
+}

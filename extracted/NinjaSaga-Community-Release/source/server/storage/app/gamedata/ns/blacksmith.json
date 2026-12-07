@@ -1,0 +1,739 @@
+{
+ "magatama": [
+  "item904",
+  "item905",
+  "item906",
+  "item907",
+  "item908",
+  "item909"
+ ],
+ "recipes": [
+  {
+   "weapon": "wpn609",
+   "req": "wpn3",
+   "mats": {
+    "item904": 1
+   },
+   "gold": 1000,
+   "tokens": 100
+  },
+  {
+   "weapon": "wpn119",
+   "req": "wpn24",
+   "mats": {
+    "item904": 5
+   },
+   "gold": 10000,
+   "tokens": 100
+  },
+  {
+   "weapon": "wpn179",
+   "req": "wpn119",
+   "mats": {
+    "item904": 2
+   },
+   "gold": 10000,
+   "tokens": 400
+  },
+  {
+   "weapon": "wpn164",
+   "req": "wpn1",
+   "mats": {
+    "item904": 3
+   },
+   "gold": 10000,
+   "tokens": 400
+  },
+  {
+   "weapon": "wpn293",
+   "req": "wpn23",
+   "mats": {
+    "item904": 3,
+    "item905": 1
+   },
+   "gold": 11000,
+   "tokens": 500
+  },
+  {
+   "weapon": "wpn137",
+   "req": "wpn12",
+   "mats": {
+    "item904": 5,
+    "item905": 1
+   },
+   "gold": 12000,
+   "tokens": 600
+  },
+  {
+   "weapon": "wpn135",
+   "req": "wpn6",
+   "mats": {
+    "item904": 3,
+    "item905": 1
+   },
+   "gold": 6500,
+   "tokens": 300
+  },
+  {
+   "weapon": "wpn294",
+   "req": "wpn36",
+   "mats": {
+    "item904": 5,
+    "item905": 1
+   },
+   "gold": 13000,
+   "tokens": 500
+  },
+  {
+   "weapon": "wpn295",
+   "req": "wpn50",
+   "mats": {
+    "item904": 5,
+    "item905": 2
+   },
+   "gold": 15000,
+   "tokens": 500
+  },
+  {
+   "weapon": "wpn131",
+   "req": "wpn111",
+   "mats": {
+    "item904": 2,
+    "item905": 1
+   },
+   "gold": 7500,
+   "tokens": 100
+  },
+  {
+   "weapon": "wpn125",
+   "req": "wpn39",
+   "mats": {
+    "item904": 5,
+    "item905": 3
+   },
+   "gold": 15000,
+   "tokens": 500
+  },
+  {
+   "weapon": "wpn20181",
+   "req": "wpn125",
+   "mats": {
+    "item904": 3,
+    "item905": 1
+   },
+   "gold": 15000,
+   "tokens": 200
+  },
+  {
+   "weapon": "wpn296",
+   "req": "wpn31",
+   "mats": {
+    "item904": 7,
+    "item905": 2
+   },
+   "gold": 17000,
+   "tokens": 600
+  },
+  {
+   "weapon": "wpn140",
+   "req": "wpn20016",
+   "mats": {
+    "item904": 6,
+    "item905": 3
+   },
+   "gold": 18000,
+   "tokens": 600
+  },
+  {
+   "weapon": "wpn297",
+   "req": "wpn47",
+   "mats": {
+    "item904": 8,
+    "item905": 3
+   },
+   "gold": 19000,
+   "tokens": 600
+  },
+  {
+   "weapon": "wpn139",
+   "req": "wpn37",
+   "mats": {
+    "item904": 3,
+    "item905": 2,
+    "item906": 1
+   },
+   "gold": 10000,
+   "tokens": 300
+  },
+  {
+   "weapon": "wpn303",
+   "req": "wpn301",
+   "mats": {
+    "item904": 5,
+    "item905": 3,
+    "item906": 1
+   },
+   "gold": 2000,
+   "tokens": 400
+  },
+  {
+   "weapon": "wpn136",
+   "req": "wpn131",
+   "mats": {
+    "item904": 5,
+    "item905": 1,
+    "item906": 1
+   },
+   "gold": 10000,
+   "tokens": 300
+  },
+  {
+   "weapon": "wpn304",
+   "req": "wpn301",
+   "mats": {
+    "item904": 5,
+    "item905": 3,
+    "item906": 1
+   },
+   "gold": 2000,
+   "tokens": 400
+  },
+  {
+   "weapon": "wpn305",
+   "req": "wpn301",
+   "mats": {
+    "item904": 5,
+    "item905": 3,
+    "item906": 1
+   },
+   "gold": 2000,
+   "tokens": 400
+  },
+  {
+   "weapon": "wpn20138",
+   "req": "wpn7",
+   "mats": {
+    "item904": 3,
+    "item905": 2,
+    "item906": 1
+   },
+   "gold": 10000,
+   "tokens": 300
+  },
+  {
+   "weapon": "wpn141",
+   "req": "wpn21",
+   "mats": {
+    "item904": 5,
+    "item905": 3
+   },
+   "gold": 20000,
+   "tokens": 300
+  },
+  {
+   "weapon": "wpn143",
+   "req": "wpn20",
+   "mats": {
+    "item904": 5,
+    "item905": 3
+   },
+   "gold": 20000,
+   "tokens": 300
+  },
+  {
+   "weapon": "wpn126",
+   "req": "wpn42",
+   "mats": {
+    "item904": 5,
+    "item905": 3,
+    "item906": 1
+   },
+   "gold": 21000,
+   "tokens": 800
+  },
+  {
+   "weapon": "wpn134",
+   "req": "wpn5",
+   "mats": {
+    "item904": 4,
+    "item905": 4,
+    "item906": 1
+   },
+   "gold": 11000,
+   "tokens": 400
+  },
+  {
+   "weapon": "wpn298",
+   "req": "wpn44",
+   "mats": {
+    "item904": 6,
+    "item905": 3,
+    "item906": 2
+   },
+   "gold": 23000,
+   "tokens": 800
+  },
+  {
+   "weapon": "wpn142",
+   "req": "wpn25",
+   "mats": {
+    "item904": 5,
+    "item905": 2,
+    "item906": 2
+   },
+   "gold": 25000,
+   "tokens": 300
+  },
+  {
+   "weapon": "wpn127",
+   "req": "wpn40",
+   "mats": {
+    "item904": 5,
+    "item905": 3,
+    "item906": 2
+   },
+   "gold": 25000,
+   "tokens": 800
+  },
+  {
+   "weapon": "wpn144",
+   "req": "wpn85",
+   "mats": {
+    "item904": 5,
+    "item905": 4,
+    "item906": 2
+   },
+   "gold": 13500,
+   "tokens": 600
+  },
+  {
+   "weapon": "wpn611",
+   "req": "wpn610",
+   "mats": {
+    "item904": 4,
+    "item905": 3,
+    "item906": 2,
+    "item907": 1
+   },
+   "gold": 15000,
+   "tokens": 400
+  },
+  {
+   "weapon": "wpn307",
+   "req": "wpn302",
+   "mats": {
+    "item904": 5,
+    "item905": 3,
+    "item906": 3,
+    "item907": 1
+   },
+   "gold": 3000,
+   "tokens": 600
+  },
+  {
+   "weapon": "wpn145",
+   "req": "wpn49",
+   "mats": {
+    "item904": 4,
+    "item905": 3,
+    "item906": 2,
+    "item907": 1
+   },
+   "gold": 15000,
+   "tokens": 300
+  },
+  {
+   "weapon": "wpn20306",
+   "req": "wpn302",
+   "mats": {
+    "item904": 5,
+    "item905": 3,
+    "item906": 3,
+    "item907": 1
+   },
+   "gold": 3000,
+   "tokens": 600
+  },
+  {
+   "weapon": "wpn299",
+   "req": "wpn136",
+   "mats": {
+    "item904": 5,
+    "item905": 3,
+    "item906": 3,
+    "item907": 1
+   },
+   "gold": 30000,
+   "tokens": 800
+  },
+  {
+   "weapon": "wpn146",
+   "req": "wpn45",
+   "mats": {
+    "item904": 4,
+    "item905": 3,
+    "item906": 2,
+    "item907": 1
+   },
+   "gold": 15000,
+   "tokens": 400
+  },
+  {
+   "weapon": "wpn128",
+   "req": "wpn56",
+   "mats": {
+    "item904": 8,
+    "item905": 5,
+    "item906": 3,
+    "item907": 1
+   },
+   "gold": 30000,
+   "tokens": 800
+  },
+  {
+   "weapon": "wpn308",
+   "req": "wpn302",
+   "mats": {
+    "item904": 5,
+    "item905": 5,
+    "item906": 3,
+    "item907": 1
+   },
+   "gold": 3000,
+   "tokens": 600
+  },
+  {
+   "weapon": "wpn291",
+   "req": "wpn59",
+   "mats": {
+    "item904": 8,
+    "item905": 5,
+    "item906": 3,
+    "item907": 2
+   },
+   "gold": 33000,
+   "tokens": 800
+  },
+  {
+   "weapon": "wpn130",
+   "req": "wpn79",
+   "mats": {
+    "item904": 10,
+    "item905": 6,
+    "item906": 4,
+    "item907": 3
+   },
+   "gold": 34000,
+   "tokens": 800
+  },
+  {
+   "weapon": "wpn148",
+   "req": "wpn86",
+   "mats": {
+    "item904": 3,
+    "item905": 2,
+    "item906": 2,
+    "item907": 1
+   },
+   "gold": 35000,
+   "tokens": 800
+  },
+  {
+   "weapon": "wpn129",
+   "req": "wpn54",
+   "mats": {
+    "item904": 10,
+    "item905": 8,
+    "item906": 6,
+    "item907": 3,
+    "item908": 1
+   },
+   "gold": 35000,
+   "tokens": 800
+  },
+  {
+   "weapon": "wpn292",
+   "req": "wpn88",
+   "mats": {
+    "item904": 9,
+    "item905": 6,
+    "item906": 4,
+    "item907": 5,
+    "item908": 1
+   },
+   "gold": 42000,
+   "tokens": 800
+  },
+  {
+   "weapon": "wpn150",
+   "req": "wpn46",
+   "mats": {
+    "item904": 4,
+    "item905": 3,
+    "item906": 1,
+    "item907": 1,
+    "item908": 1
+   },
+   "gold": 25000,
+   "tokens": 300
+  },
+  {
+   "weapon": "wpn612",
+   "req": "wpn611",
+   "mats": {
+    "item904": 4,
+    "item905": 3,
+    "item906": 1,
+    "item907": 1,
+    "item908": 1
+   },
+   "gold": 25000,
+   "tokens": 300
+  },
+  {
+   "weapon": "wpn151",
+   "req": "wpn60",
+   "mats": {
+    "item904": 4,
+    "item905": 3,
+    "item906": 1,
+    "item907": 1,
+    "item908": 1
+   },
+   "gold": 25000,
+   "tokens": 300
+  },
+  {
+   "weapon": "wpn336",
+   "req": "wpn70",
+   "mats": {
+    "item904": 5,
+    "item905": 4,
+    "item906": 2,
+    "item907": 1,
+    "item908": 2
+   },
+   "gold": 30000,
+   "tokens": 400
+  },
+  {
+   "weapon": "wpn339",
+   "req": "wpn107",
+   "mats": {
+    "item904": 5,
+    "item905": 4,
+    "item906": 2,
+    "item907": 1,
+    "item908": 2
+   },
+   "gold": 30000,
+   "tokens": 400
+  },
+  {
+   "weapon": "wpn333",
+   "req": "wpn62",
+   "mats": {
+    "item904": 5,
+    "item905": 4,
+    "item906": 2,
+    "item907": 1,
+    "item908": 2
+   },
+   "gold": 30000,
+   "tokens": 400
+  },
+  {
+   "weapon": "wpn332",
+   "req": "wpn10",
+   "mats": {
+    "item904": 10,
+    "item905": 7,
+    "item906": 5,
+    "item907": 4,
+    "item908": 3
+   },
+   "gold": 120000,
+   "tokens": 800
+  },
+  {
+   "weapon": "wpn335",
+   "req": "wpn69",
+   "mats": {
+    "item904": 5,
+    "item905": 4,
+    "item906": 2,
+    "item907": 1,
+    "item908": 2
+   },
+   "gold": 30000,
+   "tokens": 400
+  },
+  {
+   "weapon": "wpn338",
+   "req": "wpn76",
+   "mats": {
+    "item904": 5,
+    "item905": 4,
+    "item906": 2,
+    "item907": 1,
+    "item908": 2
+   },
+   "gold": 30000,
+   "tokens": 400
+  },
+  {
+   "weapon": "wpn337",
+   "req": "wpn71",
+   "mats": {
+    "item904": 5,
+    "item905": 4,
+    "item906": 2,
+    "item907": 1,
+    "item908": 2
+   },
+   "gold": 30000,
+   "tokens": 400
+  },
+  {
+   "weapon": "wpn334",
+   "req": "wpn63",
+   "mats": {
+    "item904": 5,
+    "item905": 4,
+    "item906": 2,
+    "item907": 1,
+    "item908": 2
+   },
+   "gold": 30000,
+   "tokens": 400
+  },
+  {
+   "weapon": "wpn1139",
+   "req": "wpn1138",
+   "mats": {
+    "item904": 3,
+    "item905": 2
+   },
+   "gold": 1000000,
+   "tokens": 1000
+  },
+  {
+   "weapon": "wpn1141",
+   "req": "wpn1140",
+   "mats": {
+    "item904": 5,
+    "item905": 4
+   },
+   "gold": 2000000,
+   "tokens": 2000
+  },
+  {
+   "weapon": "wpn1143",
+   "req": "wpn1142",
+   "mats": {
+    "item904": 7,
+    "item905": 5,
+    "item906": 3
+   },
+   "gold": 3000000,
+   "tokens": 3000
+  },
+  {
+   "weapon": "wpn1145",
+   "req": "wpn1144",
+   "mats": {
+    "item904": 15,
+    "item905": 13,
+    "item906": 7
+   },
+   "gold": 4000000,
+   "tokens": 4000
+  },
+  {
+   "weapon": "wpn1147",
+   "req": "wpn1146",
+   "mats": {
+    "item904": 15,
+    "item905": 13,
+    "item906": 7
+   },
+   "gold": 4000000,
+   "tokens": 4000
+  },
+  {
+   "weapon": "wpn1149",
+   "req": "wpn1148",
+   "mats": {
+    "item904": 24,
+    "item905": 17,
+    "item906": 12
+   },
+   "gold": 5000000,
+   "tokens": 5000
+  },
+  {
+   "weapon": "wpn1151",
+   "req": "wpn1150",
+   "mats": {
+    "item904": 30,
+    "item905": 20,
+    "item906": 15,
+    "item907": 6
+   },
+   "gold": 6000000,
+   "tokens": 6000
+  },
+  {
+   "weapon": "wpn1153",
+   "req": "wpn1152",
+   "mats": {
+    "item904": 35,
+    "item905": 27,
+    "item906": 23,
+    "item907": 15
+   },
+   "gold": 7000000,
+   "tokens": 7000
+  },
+  {
+   "weapon": "wpn1155",
+   "req": "wpn1154",
+   "mats": {
+    "item904": 40,
+    "item905": 33,
+    "item906": 25,
+    "item907": 15,
+    "item908": 3
+   },
+   "gold": 8000000,
+   "tokens": 8000
+  },
+  {
+   "weapon": "wpn1157",
+   "req": "wpn1156",
+   "mats": {
+    "item904": 45,
+    "item905": 35,
+    "item906": 27,
+    "item907": 18,
+    "item908": 5
+   },
+   "gold": 9000000,
+   "tokens": 9000
+  },
+  {
+   "weapon": "wpn1159",
+   "req": "wpn1158",
+   "mats": {
+    "item904": 50,
+    "item905": 40,
+    "item906": 30,
+    "item907": 20,
+    "item908": 10,
+    "item909": 1
+   },
+   "gold": 10000000,
+   "tokens": 10000
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "shangri-la": [
+  {
+   "name": "Adventurer Starter Kit",
+   "ns_price": "IDR. 100,000",
+   "tokens": 4500,
+   "emblem": true,
+   "items": [
+    "hair24596",
+    "set24676",
+    "back22332"
+   ],
+   "outfits": {
+    "hair": [
+     "hair24596"
+    ],
+    "set": [
+     "set24676"
+    ],
+    "back": [
+     "back22332"
+    ],
+    "weapon": [],
+    "accessory": [],
+    "pet": [],
+    "skill": []
+   }
+  },
+  {
+   "name": "Vorpal Legacy",
+   "ns_price": "IDR. 250,000",
+   "tokens": 10250,
+   "emblem": true,
+   "items": [
+    "hair24596",
+    "set24676",
+    "back22332",
+    "skill22264"
+   ],
+   "outfits": {
+    "hair": [
+     "hair24596"
+    ],
+    "set": [
+     "set24676"
+    ],
+    "back": [
+     "back22332"
+    ],
+    "weapon": [],
+    "accessory": [],
+    "pet": [],
+    "skill": [
+     "skill22264"
+    ]
+   }
+  },
+  {
+   "name": "Bilac Mastercraft",
+   "ns_price": "IDR. 500,000",
+   "tokens": 21000,
+   "emblem": true,
+   "items": [
+    "hair24596",
+    "set24676",
+    "back22332",
+    "skill22264",
+    "skill22265",
+    "pet20030"
+   ],
+   "outfits": {
+    "hair": [
+     "hair24596"
+    ],
+    "set": [
+     "set24676"
+    ],
+    "back": [
+     "back22332"
+    ],
+    "weapon": [],
+    "accessory": [],
+    "pet": [
+     "pet20030"
+    ],
+    "skill": [
+     "skill22264",
+     "skill22265"
+    ]
+   }
+  },
+  {
+   "name": "Crystalline Dominion",
+   "ns_price": "IDR. 1,000,000",
+   "tokens": 45000,
+   "emblem": true,
+   "items": [
+    "hair24596",
+    "set24676",
+    "back22332",
+    "wpn22338",
+    "acsy22119",
+    "skill22264",
+    "skill22265",
+    "skill22266",
+    "pet20030"
+   ],
+   "outfits": {
+    "hair": [
+     "hair24596"
+    ],
+    "set": [
+     "set24676"
+    ],
+    "back": [
+     "back22332"
+    ],
+    "weapon": [
+     "wpn22338"
+    ],
+    "accessory": [
+     "acsy22119"
+    ],
+    "pet": [
+     "pet20030"
+    ],
+    "skill": [
+     "skill22264",
+     "skill22265",
+     "skill22266"
+    ]
+   }
+  }
+ ]
+}

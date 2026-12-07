@@ -1,0 +1,318 @@
+{
+ "bosses": [
+  {
+   "name": "Evil Clown Dragon",
+   "enemy": "enemy338",
+   "levels": [
+    0,
+    5
+   ],
+   "balls": [
+    "item775",
+    "item776",
+    "item777",
+    "item778",
+    "item779",
+    "item780",
+    "item781"
+   ],
+   "pet": "pet104",
+   "drops": [
+    "item812",
+    "item816",
+    "item773"
+   ]
+  },
+  {
+   "name": "Snow Blue Dragon",
+   "enemy": "enemy339",
+   "levels": [
+    0,
+    5
+   ],
+   "balls": [
+    "item782",
+    "item783",
+    "item784",
+    "item785",
+    "item786",
+    "item787",
+    "item788"
+   ],
+   "pet": "pet105",
+   "drops": [
+    "item812",
+    "item816",
+    "item773"
+   ]
+  },
+  {
+   "name": "Thunder Triple Dragon",
+   "enemy": "enemy341",
+   "levels": [
+    0,
+    5
+   ],
+   "balls": [
+    "item789",
+    "item790",
+    "item791",
+    "item792",
+    "item793",
+    "item794",
+    "item795"
+   ],
+   "pet": "pet107",
+   "drops": [
+    "item812",
+    "item816",
+    "item773"
+   ]
+  },
+  {
+   "name": "Earth Dragon Turtle",
+   "enemy": "enemy340",
+   "levels": [
+    0,
+    5
+   ],
+   "balls": [
+    "item796",
+    "item797",
+    "item798",
+    "item799",
+    "item800",
+    "item801",
+    "item802"
+   ],
+   "pet": "pet108",
+   "drops": [
+    "item812",
+    "item816",
+    "item773"
+   ]
+  },
+  {
+   "name": "Inferno Chains Dragon",
+   "enemy": "enemy342",
+   "levels": [
+    0,
+    5
+   ],
+   "balls": [
+    "item803",
+    "item804",
+    "item805",
+    "item806",
+    "item807",
+    "item808",
+    "item809"
+   ],
+   "pet": "pet106",
+   "drops": [
+    "item812",
+    "item816",
+    "item773"
+   ]
+  }
+ ],
+ "pets": {
+  "rank_i": [
+   "pet104",
+   "pet105",
+   "pet107",
+   "pet108",
+   "pet106",
+   "pet184"
+  ],
+  "rank_ii": [
+   "pet109",
+   "pet111",
+   "pet112",
+   "pet113",
+   "pet114",
+   "pet115",
+   "pet116",
+   "pet117",
+   "pet185"
+  ],
+  "rank_iii": [
+   "pet110",
+   "pet122",
+   "pet152",
+   "pet153",
+   "pet186",
+   "pet189",
+   "pet158"
+  ],
+  "rank_iv": [
+   "pet187",
+   "pet192",
+   "pet20016",
+   "pet199"
+  ]
+ },
+ "gacha": {
+  "top": [
+   "token2000",
+   "wpn1121",
+   "wpn1122",
+   "wpn980",
+   "wpn986",
+   "wpn991",
+   "wpn992",
+   "wpn1014",
+   "wpn1018",
+   "wpn1034",
+   "wpn1035",
+   "wpn1036",
+   "wpn1044",
+   "back20418",
+   "back422",
+   "back426",
+   "back435",
+   "back436",
+   "back458",
+   "back20466",
+   "back476",
+   "back20477",
+   "back478",
+   "back480",
+   "pet117",
+   "pet109",
+   "pet111",
+   "pet112",
+   "pet113",
+   "pet114",
+   "pet115",
+   "pet185",
+   "pet116",
+   "item819",
+   "item820",
+   "item821",
+   "item822",
+   "item823",
+   "item1000"
+  ],
+  "mid": [
+   "hair505",
+   "hair509",
+   "hair511",
+   "hair517",
+   "hair519",
+   "hair521",
+   "hair525",
+   "hair555",
+   "hair559",
+   "hair561",
+   "hair563",
+   "set1582",
+   "set1584",
+   "set1586",
+   "set1588",
+   "set1590",
+   "set1592",
+   "set1594",
+   "set1596",
+   "set1598",
+   "set1600",
+   "set1602",
+   "set1604",
+   "item200",
+   "item201",
+   "item202",
+   "item203",
+   "item204",
+   "item505",
+   "item513",
+   "item514",
+   "item515",
+   "item774",
+   "item92"
+  ],
+  "common": [
+   "item773",
+   "item775",
+   "item776",
+   "item777",
+   "item778",
+   "item779",
+   "item780",
+   "item781",
+   "item782",
+   "item783",
+   "item784",
+   "item785",
+   "item786",
+   "item787",
+   "item788",
+   "item789",
+   "item790",
+   "item791",
+   "item792",
+   "item793",
+   "item794",
+   "item795",
+   "item796",
+   "item797",
+   "item798",
+   "item799",
+   "item800",
+   "item801",
+   "item802",
+   "item803",
+   "item804",
+   "item805",
+   "item806",
+   "item807",
+   "item808",
+   "item809",
+   "item1074",
+   "item1075",
+   "item1076",
+   "item52",
+   "item51",
+   "item50",
+   "item49",
+   "item44",
+   "item43",
+   "item42",
+   "item41",
+   "item48",
+   "item47",
+   "item46",
+   "item45",
+   "item16",
+   "item32",
+   "item31",
+   "item30",
+   "item29",
+   "item28",
+   "item27",
+   "item26",
+   "item25",
+   "item24",
+   "item23",
+   "item22",
+   "item21",
+   "item20",
+   "item19",
+   "item18",
+   "item17",
+   "item15",
+   "item14",
+   "item13",
+   "item12",
+   "item10",
+   "item11",
+   "item9",
+   "item8",
+   "item7",
+   "item6",
+   "item5",
+   "item4",
+   "item3",
+   "item2"
+  ]
+ }
+}

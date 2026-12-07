@@ -1,0 +1,818 @@
+{
+ "background": [
+  "mission_1066",
+  "mission_1065",
+  "mission_1064",
+  "mission_1063",
+  "mission_1062",
+  "mission_1061",
+  "mission_1059",
+  "mission_1058",
+  "mission_1057",
+  "mission_1056",
+  "mission_1055",
+  "mission_1054",
+  "mission_1053",
+  "mission_1052",
+  "mission_1051",
+  "mission_1050",
+  "mission_1049",
+  "mission_1048",
+  "mission_1047",
+  "mission_1046",
+  "mission_1045",
+  "mission_1044",
+  "mission_1043",
+  "mission_1042",
+  "mission_1041",
+  "mission_1040",
+  "mission_1039",
+  "mission_1038",
+  "mission_1037",
+  "mission_1036",
+  "mission_1035",
+  "mission_278",
+  "mission_275",
+  "mission_1034",
+  "mission_1033",
+  "mission_1032",
+  "mission_1031",
+  "mission_1030",
+  "mission_1029",
+  "mission_1028",
+  "mission_1027",
+  "mission_1026",
+  "mission_1025",
+  "mission_1024",
+  "mission_1023",
+  "mission_1022",
+  "mission_1021",
+  "mission_1020",
+  "mission_1019",
+  "mission_1017",
+  "mission_1016",
+  "mission_1015",
+  "mission_1013",
+  "mission_1012",
+  "mission_1011",
+  "mission_1010",
+  "mission_1009",
+  "mission_1008",
+  "mission_1007",
+  "mission_1006",
+  "mission_1005",
+  "mission_1004",
+  "mission_1003",
+  "mission_1002",
+  "mission_1001",
+  "mission_283",
+  "mission_282",
+  "mission_155",
+  "mission_136",
+  "mission_133",
+  "mission_120",
+  "mission_106",
+  "mission_86",
+  "mission_84",
+  "mission_83",
+  "mission_33",
+  "mission_32",
+  "mission_31",
+  "mission_30",
+  "mission_29",
+  "mission_28",
+  "mission_27",
+  "mission_26",
+  "mission_24",
+  "mission_23",
+  "mission_22",
+  "mission_21",
+  "mission_09",
+  "mission_08",
+  "mission_07",
+  "mission_06",
+  "mission_05",
+  "mission_04",
+  "mission_03",
+  "mission_02",
+  "mission_01"
+ ],
+ "npcs": [
+  {
+   "id": "npc_1",
+   "name": "Shin",
+   "level": 70,
+   "text": "Fights at your side in the Jounin exams.",
+   "swf": "swf/npc/npc_1.swf",
+   "cls": "Npc_1"
+  },
+  {
+   "id": "npc_2",
+   "name": "Genzu",
+   "level": 70,
+   "text": "Fights at your side in the Jounin exams.",
+   "swf": "swf/npc/npc_2.swf",
+   "cls": "Npc_2"
+  },
+  {
+   "id": "npc_3",
+   "name": "Ryuma",
+   "level": 20,
+   "text": "A ninja to hire for missions in the Mission Room.",
+   "swf": "swf/npc/npc_3.swf",
+   "cls": "Npc_3"
+  },
+  {
+   "id": "npc_4",
+   "name": "Gekko",
+   "level": 20,
+   "text": "A ninja to hire for missions in the Mission Room.",
+   "swf": "swf/npc/npc_4.swf",
+   "cls": "Npc_4"
+  },
+  {
+   "id": "npc_5",
+   "name": "Shuji",
+   "level": 40,
+   "text": "A ninja to hire for missions in the Mission Room.",
+   "swf": "swf/npc/npc_5.swf",
+   "cls": "Npc_5"
+  },
+  {
+   "id": "npc_6",
+   "name": "Kazuya",
+   "level": 40,
+   "text": "A ninja to hire for missions in the Mission Room.",
+   "swf": "swf/npc/npc_6.swf",
+   "cls": "Npc_6"
+  },
+  {
+   "id": "npc_7",
+   "name": "Masaki",
+   "level": 60,
+   "text": "A ninja to hire for missions in the Mission Room.",
+   "swf": "swf/npc/npc_7.swf",
+   "cls": "Npc_7"
+  },
+  {
+   "id": "npc_8",
+   "name": "Keisuke",
+   "level": 60,
+   "text": "A ninja to hire for missions in the Mission Room.",
+   "swf": "swf/npc/npc_8.swf",
+   "cls": "Npc_8"
+  },
+  {
+   "id": "npc_9",
+   "name": "Mabuki",
+   "level": 80,
+   "text": "A ninja to hire for missions in the Mission Room.",
+   "swf": "swf/npc/npc_9.swf",
+   "cls": "Npc_9"
+  },
+  {
+   "id": "npc_10",
+   "name": "Hiroshi",
+   "level": 80,
+   "text": "A ninja to hire for missions in the Mission Room.",
+   "swf": "swf/npc/npc_10.swf",
+   "cls": "Npc_10"
+  },
+  {
+   "id": "npc_11",
+   "name": "Cupid",
+   "level": 60,
+   "text": "An ally of the Valentine event.",
+   "swf": "swf/npc/npc_11.swf",
+   "cls": "Npc_11"
+  },
+  {
+   "id": "npc_12",
+   "name": "Venus",
+   "level": 60,
+   "text": "An ally of the Valentine event.",
+   "swf": "swf/npc/npc_12.swf",
+   "cls": "Npc_12"
+  },
+  {
+   "id": "npc_13",
+   "name": "Rose Knight",
+   "level": 60,
+   "text": "An ally of the Valentine event.",
+   "swf": "swf/npc/npc_13.swf",
+   "cls": "Npc_13"
+  },
+  {
+   "id": "npc_101",
+   "name": "Pak Ustadz",
+   "level": 60,
+   "text": "An ally of the Ninja Sage events.",
+   "swf": "gj/ns/npc/npc_101.swf",
+   "cls": ""
+  },
+  {
+   "id": "npc_102",
+   "name": "Kojima",
+   "level": 70,
+   "text": "An ally of the Ninja Sage events.",
+   "swf": "gj/ns/npc/npc_102.swf",
+   "cls": ""
+  },
+  {
+   "id": "npc_103",
+   "name": "Santa",
+   "level": 60,
+   "text": "An ally of the Ninja Sage events.",
+   "swf": "gj/ns/npc/npc_103.swf",
+   "cls": ""
+  },
+  {
+   "id": "npc_104",
+   "name": "Ancient Hero",
+   "level": 60,
+   "text": "An ally of the Ninja Sage events.",
+   "swf": "gj/ns/npc/npc_104.swf",
+   "cls": ""
+  },
+  {
+   "id": "npc_105",
+   "name": "Mad Hatter",
+   "level": 60,
+   "text": "An ally of the Ninja Sage events.",
+   "swf": "gj/ns/npc/npc_105.swf",
+   "cls": ""
+  },
+  {
+   "id": "npc_106",
+   "name": "Cheshire Cat",
+   "level": 60,
+   "text": "An ally of the Ninja Sage events.",
+   "swf": "gj/ns/npc/npc_106.swf",
+   "cls": ""
+  },
+  {
+   "id": "npc_107",
+   "name": "Garuda",
+   "level": 60,
+   "text": "An ally of the Ninja Sage events.",
+   "swf": "gj/ns/npc/npc_107.swf",
+   "cls": ""
+  }
+ ],
+ "effects": {
+  "buffs": [
+   {
+    "name": "Strengthen",
+    "description": "The strengthened target or user's attack damage increases by a percentage amount for a number of turns.",
+    "category": "offense"
+   },
+   {
+    "name": "Protection",
+    "description": "The protected target or user will take less damage by a percentage amount for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Attention",
+    "description": "For a number of turns when the attentive target attacks, the attacked target's Dodge Rate decreases by a percentage amount.",
+    "category": "offense"
+   },
+   {
+    "name": "Energize",
+    "description": "The energized user will have their critical chance, dodge rate, combustion, purify, and reactive force increased by a percentage amount.",
+    "category": "defense"
+   },
+   {
+    "name": "Extreme Mode",
+    "description": "The user's damage for Taijutsu increases by a percentage amount for a number of turns. However, the user will go into the debuff state, Internal Injury.",
+    "category": "offense"
+   },
+   {
+    "name": "CP Shield",
+    "description": "If the user gets attacked, the user's CP will reduced instead of their HP with half the amount of damage inflicted. If the user's CP is 0, then further damage would go to HP.",
+    "category": "defense"
+   },
+   {
+    "name": "Excitation",
+    "description": "The excited target or user can use skills with no CP consumption. However, as a side effect, the target or user cannot charge.",
+    "category": "offense"
+   },
+   {
+    "name": "Fire Wall",
+    "description": "For a number of turns, when the target or user gets attacked, the attacker gets the Burn debuff with a percentage amount of HP loss each turn for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Flexible",
+    "description": "The agile target or user's dodge rate increases by a percentage amount for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Lightning Armor",
+    "description": "The electrified target or user's damage for all attacks, critical chance, and accuracy increases by a percentage amount for a number of turns.",
+    "category": "hybrid"
+   },
+   {
+    "name": "Peace",
+    "description": "The peaceful target or user's dodge rate increases by a percentage amount and CP is recovered by a percentage amount from total CP for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Rapid Cooldown",
+    "description": "The target or user's cooldown for all skills (that are cooling down, excluding Talent skills) decreases by a certain amount immediately.",
+    "category": "defense"
+   },
+   {
+    "name": "Purify",
+    "description": "Remove all debuffs from the target or user immediately.",
+    "category": "defense"
+   },
+   {
+    "name": "Rage",
+    "description": "The user's damage for all attacks, as well as damage taken by attacks, increases by a percentages amount. if the target under Rage is attacked, the attacker takes some damage.",
+    "category": "offense"
+   },
+   {
+    "name": "Serene Mind",
+    "description": "If the target or user under Serene Mind is attacked, the target takes no damage but all the damage is reflected back to the attacker.",
+    "category": "defense"
+   },
+   {
+    "name": "Recover HP",
+    "description": "The regenerating target or user's HP recovers by a percentage amount of its total HP.",
+    "category": "defense"
+   },
+   {
+    "name": "Recover CP",
+    "description": "The regenerating target or user's CP recovers by a percentage amount of its total CP",
+    "category": "defense"
+   },
+   {
+    "name": "Regeneration",
+    "description": "The regenerating target or user's HP recovers by a percentage amount of its total HP and become immune from debuffs for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Stealth",
+    "description": "The user takes no damage from all attacks for a number of turns, damage to the target's attacks increases by a percentage amount next turn.",
+    "category": "hybrid"
+   },
+   {
+    "name": "Titan Mode",
+    "description": "The user summons a Titan to the user's team. When the user declares any kind of attack, the summoned Titan will then attack the attacked target too.",
+    "category": "offense"
+   },
+   {
+    "name": "Lava Shield",
+    "description": "Stick target with pieces of lava when target attacks user. Affected target receives extra damage when user attacks with fire-earth ninjutsu.",
+    "category": "offense"
+   },
+   {
+    "name": "Inquisitor",
+    "description": "Increase user's Agility and Damage by 50% for 3 turns, but reduce self HP by 10% each turns.",
+    "category": "offense"
+   },
+   {
+    "name": "Overwhelm",
+    "description": "Inrease user's Dodge and agility.",
+    "category": "defense"
+   },
+   {
+    "name": "Damage Absorb to HP",
+    "description": "For a number of turns, when the user is attacked, there's a percentage amount of damage that will be converted into HP.",
+    "category": "defense"
+   },
+   {
+    "name": "Damage Absorb to CP",
+    "description": "For a number of turns, when the user is attacked, there's a percentage amount of damage that will be converted into CP.",
+    "category": "defense"
+   },
+   {
+    "name": "Accuracy",
+    "description": "Increase user's Hitrates, Reducing enemy dodge chance's by significant amount.",
+    "category": "offense"
+   },
+   {
+    "name": "Catalytic",
+    "description": "The catalized user's attack damage increases by a percentage amount, but his/her HP will reduced by a percentage amount as a side effect.",
+    "category": "offense"
+   },
+   {
+    "name": "Debuff Resist",
+    "description": "The user is unaffected by debuffs for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Ocean Armor",
+    "description": "Increase Master Attack damage by 25% and Critical chance by 25%.",
+    "category": "offense"
+   },
+   {
+    "name": "Kira Kuin",
+    "description": "Clear master's debuff and Recover max HP by 100%.",
+    "category": "defense"
+   },
+   {
+    "name": "Alter Reality",
+    "description": "Increase max HP and gain 'Strengthen' but reduce self CP by a percentage amount for a number of turns. (user can't charge and this effect can't be dispersed or purify)",
+    "category": "offense"
+   },
+   {
+    "name": "Self Love",
+    "description": "Doubles max HP and CP for a number of turns, and reduces damage taken by a percentage amount. After duration end, you'll be stunned and damage taken from enemies who attacked you are doubles for 1 turn. (This effect cannot be dispersed).",
+    "category": "offense"
+   },
+   {
+    "name": "Meditation",
+    "description": "Enter Meditation Stance. Recover HP 10% and increase dodge chance by a percentage amount for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Overload",
+    "description": "Enter Overload State for for a number of turns. If user took damage when this buff active, the damage from enemy will be accumulated for each time enemy attack you. When you cast a skill / basic attack, launch follow-up attack with damage based 500 + accumulated damage from enemy. (Max Limit 2000 Damage accumulated). (This effect cannot be dispersed)",
+    "category": "offense"
+   },
+   {
+    "name": "CP Guard",
+    "description": "Prevent enemy to reduce or drain user CP for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Wolfram",
+    "description": "If the user receives more than x damage in a single turn, they have a y% chance to gain z% protection for the next turn.",
+    "category": "defense"
+   },
+   {
+    "name": "Shield of Senju",
+    "description": "A shield made of wood element which can sustain a certain amount of damage.",
+    "category": "defense"
+   },
+   {
+    "name": "Kurama Cloak",
+    "description": "Increase damage by x% and recover HP after attack for y% for z turns.",
+    "category": "offense"
+   },
+   {
+    "name": "Preservtion",
+    "description": "The protected target or user will take no damage for a number of turns. (This effect cannot be dispersed)",
+    "category": "defense"
+   },
+   {
+    "name": "Reflective Strike",
+    "description": "User enter Reflective Strike mode. When attacked, the user reacts and counters. (This effect cannot be dispersed)",
+    "category": "defense"
+   },
+   {
+    "name": "Aqua Regia",
+    "description": "For several turns, greatly increases the user's accuracy and boosts purify chance.",
+    "category": "hybrid"
+   }
+  ],
+  "debuffs": [
+   {
+    "name": "Burn",
+    "description": "Also known as burning, the burnt target loses a percentage amount of HP each turn for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Pet Burn",
+    "description": "Also known as burning caused by the user's pet. The burnt target loses a percentage amount of HP each turn for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Flaming",
+    "description": "The flamed target loses a percentage amount of HP each turn for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Blaze",
+    "description": "The blazing target loses a percentage amount of HP each turn for a number of turns. The Blaze effect cannot be purified.",
+    "category": "defense"
+   },
+   {
+    "name": "Poison",
+    "description": "The poisoned target loses a percentage amount of HP each turn for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Covid",
+    "description": "The target loses a percentage amount of HP each turn for a number of turns and cannot be purified.",
+    "category": "defense"
+   },
+   {
+    "name": "Bleeding",
+    "description": "A bleeding target takes extra damage from all attacks by a percentage amount for a number of turns.",
+    "category": "offense"
+   },
+   {
+    "name": "Stun",
+    "description": "The stunned target cannot move for a number of turns. When the target's turn comes, it will automatically be skipped.",
+    "category": "control"
+   },
+   {
+    "name": "Blind",
+    "description": "The blinded target has reduced attack accuracy by a percentage amount for a number of turns. When attacking, the target has a lower chance to hit.",
+    "category": "offense"
+   },
+   {
+    "name": "Restriction",
+    "description": "The restricted target cannot perform any Ninjutsu for a certain number of turns. Against non-player targets, the target will attack using their weapon.",
+    "category": "control"
+   },
+   {
+    "name": "Sleep",
+    "description": "The sleeping target cannot move for a number of turns, and its turn will be skipped. If the target takes damage, the Sleep effect ends immediately.",
+    "category": "control"
+   },
+   {
+    "name": "Chaos",
+    "description": "The chaotic target performs random actions uncontrollably for a number of turns. Against non-player enemies, the turn is skipped like Restriction.",
+    "category": "control"
+   },
+   {
+    "name": "Disoriented",
+    "description": "The disoriented target has reduced critical chance, dodge rate, combustion, purify, and reactive force by a percentage amount for a number of turns.",
+    "category": "hybrid"
+   },
+   {
+    "name": "Numb",
+    "description": "The target's dodge rate decreases by a percentage amount for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Disperse",
+    "description": "Removes all positive buffs from the target.",
+    "category": "defense"
+   },
+   {
+    "name": "Reduce Max HP",
+    "description": "The target loses a percentage amount of their maximum HP.",
+    "category": "defense"
+   },
+   {
+    "name": "Reduce Current HP",
+    "description": "The target loses a percentage amount of their current HP.",
+    "category": "defense"
+   },
+   {
+    "name": "Reduce Max CP",
+    "description": "The target loses a percentage amount of their maximum CP.",
+    "category": "defense"
+   },
+   {
+    "name": "Reduce Current CP",
+    "description": "The target loses a percentage amount of their current CP.",
+    "category": "defense"
+   },
+   {
+    "name": "Chill",
+    "description": "Inflicts Bleeding and reduces enemy HP by a percentage amount. After Chill is applied, damage taken by the enemy is reduced by 80%.",
+    "category": "hybrid"
+   },
+   {
+    "name": "Frostbite",
+    "description": "The target loses a percentage amount of HP each turn for a number of turns.",
+    "category": "hybrid"
+   },
+   {
+    "name": "Green Javelin",
+    "description": "Burns a percentage of the target's HP and inflicts Restriction and Internal Injury for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Conduction",
+    "description": "The conducted target's dodge rate decreases by a percentage amount. When attacking, the target's total CP is reduced by a percentage amount.",
+    "category": "defense"
+   },
+   {
+    "name": "Add Cooldown",
+    "description": "A random skill from the target enters cooldown for a number of turns. This can also affect skills already in cooldown (stackable).",
+    "category": "defense"
+   },
+   {
+    "name": "Oblivion",
+    "description": "The target's current CP is reduced by a percentage amount immediately.",
+    "category": "defense"
+   },
+   {
+    "name": "Dismantle",
+    "description": "The dismantled target cannot perform normal attacks for a number of turns.",
+    "category": "control"
+   },
+   {
+    "name": "Muddy",
+    "description": "The target's Purify chance is reduced by a percentage amount for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Embrace",
+    "description": "Reduces enemy damage, dodge, and purify chance by a percentage amount.",
+    "category": "hybrid"
+   },
+   {
+    "name": "Weaken",
+    "description": "The weakened target's damage for all attacks decreases by a percentage amount for a number of turns.",
+    "category": "offense"
+   },
+   {
+    "name": "Drain Max HP",
+    "description": "A percentage of the target's max HP is drained and given to the user.",
+    "category": "defense"
+   },
+   {
+    "name": "Drain Current HP",
+    "description": "A percentage of the target's current HP is drained and given to the user.",
+    "category": "defense"
+   },
+   {
+    "name": "Drain Max CP",
+    "description": "A percentage of the target's max CP is drained and given to the user.",
+    "category": "defense"
+   },
+   {
+    "name": "Drain Current CP",
+    "description": "A percentage of the target's current CP is drained and given to the user.",
+    "category": "defense"
+   },
+   {
+    "name": "Slow",
+    "description": "The target's agility is reduced by a percentage amount for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Dark Curse",
+    "description": "The target's attack damage, critical chance, and dodge rate are reduced by a percentage amount for a number of turns.",
+    "category": "hybrid"
+   },
+   {
+    "name": "Internal Injury",
+    "description": "The injured target cannot recover HP or use healing scrolls for a number of turns. Healing skills become useless.",
+    "category": "defense"
+   },
+   {
+    "name": "Meridian Seal",
+    "description": "The target cannot use skills or charge for a number of turns.",
+    "category": "control"
+   },
+   {
+    "name": "Capture",
+    "description": "The captured target's dodge rate decreases by a percentage amount for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Kekkai",
+    "description": "The target's HP and CP are reduced by a percentage amount each turn for a number of turns or until the target consumes a percentage amount of CP.",
+    "category": "defense"
+   },
+   {
+    "name": "Fear",
+    "description": "There are two effects of Fear: one stuns the target, and one weakens the target.",
+    "category": "hybrid"
+   },
+   {
+    "name": "Prison",
+    "description": "The imprisoned target's HP and CP are reduced by a percentage amount and cannot move for a number of turns.",
+    "category": "hybrid"
+   },
+   {
+    "name": "Fire Faint",
+    "description": "The target takes extra damage from Fire Release Ninjutsu by a percentage amount for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Water Faint",
+    "description": "The target takes extra damage from Water Release Ninjutsu by a percentage amount for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Earth Faint",
+    "description": "The target takes extra damage from Earth Release Ninjutsu by a percentage amount for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Wind Faint",
+    "description": "The target takes extra damage from Wind Release Ninjutsu by a percentage amount for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Expose Defense",
+    "description": "The exposed target takes extra damage from all attacks by a percentage amount for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Increase CP Cost",
+    "description": "The target's CP consumption for skills increases by a percentage amount for a number of turns.",
+    "category": "offense"
+   },
+   {
+    "name": "Transform",
+    "description": "The transformed target takes a percentage of damage as CP loss, and skill CP cost increases by a percentage amount for a number of turns.",
+    "category": "offense"
+   },
+   {
+    "name": "Theft",
+    "description": "Targets with Theft lose a percentage amount of HP when dealing damage, and the lost HP is absorbed by the user.",
+    "category": "offense"
+   },
+   {
+    "name": "Barrier",
+    "description": "The secured target cannot attack or use offensive skills for a number of turns but can still use defensive skills, dodge, or recharge.",
+    "category": "control"
+   },
+   {
+    "name": "Anesthesia",
+    "description": "Casts Protection on the user: reduces incoming damage by a percentage amount and recovers HP each turn for a number of turns, but disables CP charging.",
+    "category": "offense"
+   },
+   {
+    "name": "Frozen",
+    "description": "The frozen target cannot move and receives reduced damage for a number of turns. Their turn is automatically skipped.",
+    "category": "hybrid"
+   },
+   {
+    "name": "Petrify",
+    "description": "The petrified target cannot move for a number of turns, but takes no damage during this time.",
+    "category": "hybrid"
+   },
+   {
+    "name": "Darkness",
+    "description": "The dark-sighted target's accuracy and dodge rate decrease by a percentage amount for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Distract",
+    "description": "The distracted target's critical chance decreases by a percentage amount for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Calm",
+    "description": "Removes all positive buffs from the target.",
+    "category": "defense"
+   },
+   {
+    "name": "Lock",
+    "description": "The locked target cannot move for a number of turns and their turn is skipped.",
+    "category": "control"
+   },
+   {
+    "name": "Suffocate",
+    "description": "The target's HP and CP are reduced by a percentage amount and cannot heal for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Disable Weapon Effect",
+    "description": "The target will not lose the passive & active of the weapon being used.",
+    "category": "defense"
+   },
+   {
+    "name": "Buff Negate",
+    "description": "The target cannot use any buffs during their turn (this effect can be removed when using the Sensor Class).",
+    "category": "hybrid"
+   },
+   {
+    "name": "Skip Turn",
+    "description": "The target skips their next turn.",
+    "category": "control"
+   },
+   {
+    "name": "Oil",
+    "description": "The target will take extra damage when combined with a special skill.",
+    "category": "hybrid"
+   },
+   {
+    "name": "Snake Mark",
+    "description": "The target cannot use Talent and Senjutsu",
+    "category": "hybrid"
+   },
+   {
+    "name": "Teases",
+    "description": "The target are forced to use weapon attack only.",
+    "category": "hybrid"
+   },
+   {
+    "name": "Vulnerable ",
+    "description": "The target will receive increased damage and their attacks will be weakened.",
+    "category": "hybrid"
+   },
+   {
+    "name": "Confinement",
+    "description": "The target receives damage caused by their own attacks.",
+    "category": "defense"
+   },
+   {
+    "name": "Demonic Curse",
+    "description": "The target loses a percentage amount of HP each turn for a number of turns.",
+    "category": "defense"
+   },
+   {
+    "name": "Cosmic Flames",
+    "description": "Causes the target to lose HP each turn for several turns. If the target already has a negative status, also inflicts Internal Injury for several turns.",
+    "category": "offense"
+   },
+   {
+    "name": "Future Sentence",
+    "description": "While active, all damage dealt to the enemy is stored. When it ends, the stored damage is applied again as an effect. This damage ignores damage reduction, but can be negated by Debuff Resistance. This effect cannot be purified.",
+    "category": "hybrid"
+   }
+  ]
+ }
+}

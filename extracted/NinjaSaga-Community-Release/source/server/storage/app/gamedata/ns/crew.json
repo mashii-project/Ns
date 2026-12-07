@@ -1,0 +1,272 @@
+{
+ "buildings": {
+  "tea_house": {
+   "button": "teahouseBtn",
+   "name": "Tea House",
+   "price": [
+    0,
+    1000000,
+    1000000,
+    4000
+   ],
+   "amount": [
+    0,
+    2,
+    3,
+    5
+   ],
+   "description": "Extra times for daily mini game"
+  },
+  "training_centre": {
+   "button": "trainingBtn",
+   "name": "Training Centre",
+   "price": [
+    0,
+    1000000,
+    1000000,
+    4000
+   ],
+   "amount": [
+    0,
+    10,
+    20,
+    30
+   ],
+   "description": "Bonus stamina / 30 mins"
+  },
+  "bath_house": {
+   "button": "bathhouseBtn",
+   "name": "Bath House",
+   "price": [
+    0,
+    1000000,
+    1000000,
+    4000
+   ],
+   "amount": [
+    0,
+    3000,
+    6000,
+    9000
+   ],
+   "description": "Wall life bar max amount"
+  },
+  "kushi_dango": {
+   "button": "KushiDangoBtn",
+   "name": "Kushi Dango",
+   "price": [
+    0,
+    1000000,
+    1000000,
+    4000
+   ],
+   "amount": [
+    0,
+    30,
+    40,
+    50
+   ],
+   "description": "Bonus Life Bar / 30 mins"
+  }
+ },
+ "castles": [
+  "Hiroshima Castle",
+  "Himeji Castle",
+  "Kumamoto Castle",
+  "Okazaki Castle",
+  "Inuyama Castle",
+  "Gifu Castle",
+  "Hikone Castle"
+ ],
+ "bosses": [
+  {
+   "enemy": "enemy471",
+   "name": "Wyvern",
+   "description": "Wyvern is a leg-less dragon with a sharp tail to sting their target with venom.",
+   "levels": [
+    0,
+    5
+   ],
+   "bg": "mission_1037"
+  },
+  {
+   "enemy": "enemy20075",
+   "name": "Manticore",
+   "description": "Manticore is an ancient creature with a sharp tail to struck their target with lightning.",
+   "levels": [
+    0,
+    5
+   ],
+   "bg": "mission_1037"
+  },
+  {
+   "enemy": "enemy20076",
+   "name": "Basilisk",
+   "description": "A legendary serpent known as the king of snakes, whose deadly gaze can turn victims to stone.",
+   "levels": [
+    0,
+    5
+   ],
+   "bg": "mission_1037"
+  },
+  {
+   "enemy": "enemy20086",
+   "name": "Minotaur",
+   "description": "A monstrous creature with the body of a man and the head of a bull.",
+   "levels": [
+    0,
+    5
+   ],
+   "bg": "mission_1037"
+  },
+  {
+   "enemy": "enemy20090",
+   "name": "Pangolin",
+   "description": "A pangolin is a monster that is known for its hard shell.",
+   "levels": [
+    0,
+    5
+   ],
+   "bg": "mission_1037"
+  }
+ ],
+ "rewards": {
+  "phase_1": [
+   "back28001"
+  ],
+  "phase_2": [
+   "back28002",
+   "wpn28001",
+   "skill28001",
+   "wpn28002",
+   "acsy28001",
+   "back28003",
+   "wpn28003"
+  ]
+ },
+ "minigame_rewards": [
+  "item939",
+  "item941"
+ ],
+ "token_pool": {
+  "base": 60000,
+  "1": {
+   "token": 45,
+   "merit": 100000
+  },
+  "2": {
+   "token": 20,
+   "merit": 75000
+  },
+  "3": {
+   "token": 13,
+   "merit": 50000
+  },
+  "4": {
+   "token": 8,
+   "merit": 25000
+  },
+  "5": {
+   "token": 4,
+   "merit": 10000
+  },
+  "6-10": {
+   "token": 2,
+   "merit": 5000
+  }
+ },
+ "shop": [
+  {
+   "item": "wpn24037",
+   "merit": 100000
+  },
+  {
+   "item": "wpn24038",
+   "merit": 100000
+  },
+  {
+   "item": "wpn24039",
+   "merit": 100000
+  },
+  {
+   "item": "set36002",
+   "merit": 25000
+  },
+  {
+   "item": "set36004",
+   "merit": 25000
+  },
+  {
+   "item": "set36006",
+   "merit": 25000
+  },
+  {
+   "item": "set36008",
+   "merit": 25000
+  },
+  {
+   "item": "hair36002",
+   "merit": 10000
+  },
+  {
+   "item": "hair36004",
+   "merit": 10000
+  },
+  {
+   "item": "hair36006",
+   "merit": 10000
+  },
+  {
+   "item": "hair36008",
+   "merit": 10000
+  },
+  {
+   "item": "back24001",
+   "merit": 100000
+  },
+  {
+   "item": "item939",
+   "merit": 500
+  },
+  {
+   "item": "item941",
+   "merit": 500
+  },
+  {
+   "item": "item819",
+   "merit": 5000
+  },
+  {
+   "item": "item820",
+   "merit": 5000
+  },
+  {
+   "item": "item821",
+   "merit": 5000
+  },
+  {
+   "item": "item822",
+   "merit": 5000
+  },
+  {
+   "item": "item823",
+   "merit": 5000
+  },
+  {
+   "item": "item773",
+   "merit": 250
+  },
+  {
+   "item": "wpn1173",
+   "merit": 500000
+  },
+  {
+   "item": "back532",
+   "merit": 125000
+  },
+  {
+   "item": "back533",
+   "merit": 250000
+  }
+ ]
+}
