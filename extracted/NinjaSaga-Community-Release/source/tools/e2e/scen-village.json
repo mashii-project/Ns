@@ -1,0 +1,1 @@
+[["login"],["play"],["waitLog","onloadfinish fileCheck",40000],["wait",2000],["gameLogin"],["waitLog","DataLibraryEN",30000],["wait",4000],["click",447,195],["wait",1500],["click",821,471],["waitLog","NewDailyLogin2017|visibleMenuButton",40000],["wait",8000],["click",907,38],["wait",3000],["shot","v2-village"]]

@@ -1,0 +1,11 @@
+# Every 6 hours (server time, UTC); a missed run (server off) runs at the next start.
+[Unit]
+Description=Genjutsu backup every 6 hours
+
+[Timer]
+OnCalendar=*-*-* 00/6:20:00
+RandomizedDelaySec=10min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

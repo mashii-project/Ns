@@ -1,0 +1,11 @@
+# One backup (deploy/genjutsu-backup); started by genjutsu-backup.timer. /etc/systemd/system/, then:
+#   systemctl daemon-reload && systemctl enable --now genjutsu-backup.timer
+[Unit]
+Description=Genjutsu backup (databases and server files)
+After=mysql.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/genjutsu-backup
+Nice=10
+IOSchedulingClass=idle

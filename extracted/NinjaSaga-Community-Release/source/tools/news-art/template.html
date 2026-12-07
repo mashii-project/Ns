@@ -1,0 +1,101 @@
+<!doctype html>
+<!-- One news cover or Event Menu banner; covers.mjs fills #stage from covers.json and screenshots it. -->
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&display=swap">
+<style>
+  html, body { margin: 0; background: #0d0718; }
+  #stage { position: relative; overflow: hidden; background: #0d0718; font-family: 'Baloo 2', sans-serif; }
+  .bg { position: absolute; inset: -12px; background-size: cover; background-position: center; filter: saturate(1.08) brightness(.82); }
+  .tint { position: absolute; inset: 0; mix-blend-mode: soft-light; }
+  .shade { position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgba(13,7,24,.95) 0%, rgba(13,7,24,.86) 30%, rgba(13,7,24,.35) 52%, rgba(13,7,24,0) 66%),
+                linear-gradient(0deg, rgba(13,7,24,.7) 0%, rgba(13,7,24,0) 28%); }
+  /* the Event Menu writes the event's name, text and dates over the right half */
+  .banner .shade { background: linear-gradient(270deg, rgba(13,7,24,.9) 0%, rgba(13,7,24,.7) 30%, rgba(13,7,24,0) 56%),
+                                linear-gradient(0deg, rgba(13,7,24,.5) 0%, rgba(13,7,24,0) 30%); }
+  .glow { position: absolute; border-radius: 50%; background: radial-gradient(circle, var(--glow) 0%, rgba(0,0,0,0) 68%); }
+  .hero { position: absolute; transform-origin: 50% 100%; }
+  .hero.front { filter: drop-shadow(0 0 2px rgba(255,255,255,.35)) drop-shadow(0 0 22px var(--rim)) drop-shadow(0 18px 22px rgba(0,0,0,.65)); }
+  .hero.back { filter: brightness(.62) saturate(.85) drop-shadow(0 0 16px var(--rim)); }
+  .text { position: absolute; left: 64px; top: 0; bottom: 0; width: 560px; display: flex; flex-direction: column; justify-content: center; }
+  .kicker { align-self: flex-start; padding: 4px 16px 2px; border-radius: 999px; background: var(--accent); color: #fff;
+    font-weight: 800; font-size: 22px; letter-spacing: .14em; text-transform: uppercase; box-shadow: 0 4px 18px rgba(0,0,0,.45); }
+  h1 { margin: 14px 0 0; font-weight: 800; font-size: 76px; line-height: .98; color: #fff;
+    text-shadow: 0 3px 0 rgba(60,20,110,.9), 0 8px 28px rgba(0,0,0,.75); }
+  h1.long { font-size: 62px; }
+  .sub { margin-top: 14px; font-weight: 600; font-size: 27px; line-height: 1.2; color: #e6d6ff; text-shadow: 0 2px 10px rgba(0,0,0,.8); }
+  .badge { position: absolute; font-weight: 800; color: #fff; text-align: center; line-height: .9;
+    padding: 20px 26px 14px; border-radius: 22px; transform: rotate(-6deg);
+    background: linear-gradient(160deg, #ffd166, #ff8a3d 55%, #e2366a); border: 4px solid #fff3c4;
+    box-shadow: 0 10px 30px rgba(0,0,0,.55), 0 0 40px rgba(255,170,60,.45); text-shadow: 0 3px 0 rgba(120,30,20,.6); }
+  .badge small { display: block; font-size: .36em; letter-spacing: .12em; margin-top: 6px; }
+  .logo { position: absolute; left: 50px; bottom: 18px; width: 168px; opacity: .97; }
+  .banner .text, .banner .logo { display: none; }
+  /* season menu background (1920 x 1080 under Ninja Sage's Feast of Gratitude menu buttons):
+     the title on top, the bosses in the middle band, the button rows left free */
+  .menu .text, .menu .logo { display: none; }
+  .menu .shade { background: radial-gradient(ellipse at 50% 40%, rgba(13,7,24,0) 40%, rgba(13,7,24,.6) 100%),
+                              linear-gradient(0deg, rgba(13,7,24,.55) 0%, rgba(13,7,24,0) 35%); }
+  .mtitle { position: absolute; left: 0; right: 0; top: 70px; text-align: center; font-weight: 800; font-size: 120px; line-height: 1;
+    color: #fff; text-shadow: 0 6px 0 var(--accent), 0 14px 40px rgba(0,0,0,.8); }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script>
+  // spec: covers.json entry; mode 'cover' (1200x630) or 'banner' (1178x790)
+  window.draw = async (spec, mode, W, H) => {
+    const st = document.getElementById('stage');
+    st.className = mode;
+    st.style.width = W + 'px'; st.style.height = H + 'px';
+    st.style.setProperty('--accent', spec.accent || '#8a3fd9');
+    st.style.setProperty('--rim', spec.rim || 'rgba(190,120,255,.6)');
+    st.style.setProperty('--glow', spec.glow || 'rgba(170,90,255,.45)');
+    let h = `<div class="bg" style="background-image:url(art/${spec.bg}.png);${spec.bgPos ? 'background-position:' + spec.bgPos : ''}"></div>`;
+    if (spec.tint) h += `<div class="tint" style="background:${spec.tint}"></div>`;
+    h += '<div class="shade"></div>';
+    // the scene alone (behind the bosses of a season menu's battle pages)
+    if (mode === 'scene') {
+      st.innerHTML = h;
+      await new Promise((ok) => { const im = new Image(); im.onload = im.onerror = ok; im.src = `art/${spec.bg}.png`; });
+      return;
+    }
+    const heroes = (mode === 'banner' && spec.bannerHeroes) || spec.heroes || [];
+    const g = heroes[0];
+    if (g) {
+      const gx = (mode === 'banner' ? (g.bx ?? 0.33) : g.cx) * W, r = H * 0.62;
+      h += `<div class="glow" style="left:${gx - r}px;top:${H * 0.5 - r}px;width:${2 * r}px;height:${2 * r}px"></div>`;
+    }
+    // the menu: the main one in the middle, the others to its sides
+    const menuX = [0.5, 0.2, 0.8, 0.33, 0.67];
+    // back figures first, the main one (first in the list) last
+    [...heroes].reverse().forEach((o, i) => {
+      const j = heroes.length - 1 - i;
+      const cx = mode === 'menu' ? menuX[j % 5] : mode === 'banner' ? (o.bx ?? (0.33 + (o.cx - g.cx) * 1.25)) : o.cx;
+      const hh = mode === 'menu' ? (j === 0 ? 0.62 : 0.5) * H * Math.min(1, o.h / 0.85) : o.h * H;
+      if (mode === 'menu') o = { ...o, by: j === 0 ? 0.86 : 0.8 };
+      const cls = o.blend ? 'lit' : i === heroes.length - 1 ? 'front' : 'back';
+      h += `<img class="hero ${cls}" data-cx="${cx * W}" data-bottom="${(1 - (o.by ?? 1)) * H}" style="height:${hh}px;${o.flip ? 'transform:scaleX(-1);' : ''}${o.blend ? 'mix-blend-mode:' + o.blend + ';' : ''}" src="art/${o.art}.png">`;
+    });
+    if (spec.badge) {
+      const b = spec.badge, bx = (mode === 'banner' ? (b.bx ?? 0.18) : b.x) * W, by = (b.y ?? 0.12) * H;
+      h += `<div class="badge" style="left:${bx}px;top:${by}px;font-size:${b.size || 88}px">${b.text}${b.small ? `<small>${b.small}</small>` : ''}</div>`;
+    }
+    const title = spec.title.replace(/\|/g, '<br>');
+    h += `<div class="text"><div class="kicker">${spec.kicker}</div><h1 class="${spec.title.length > 22 ? 'long' : ''}">${title}</h1>${spec.sub ? `<div class="sub">${spec.sub}</div>` : ''}</div>`;
+    h += '<img class="logo" src="logo.png">';
+    if (mode === 'menu') h += `<div class="mtitle">${spec.title.replace(/\|/g, ' ')}</div>`;
+    st.innerHTML = h;
+    await Promise.all([...st.querySelectorAll('img')].map((im) => im.complete ? 0 : new Promise((ok) => { im.onload = im.onerror = ok; })));
+    for (const im of st.querySelectorAll('.hero')) {
+      const w = im.getBoundingClientRect().width;
+      im.style.left = (Number(im.dataset.cx) - w / 2) + 'px';
+      im.style.bottom = im.dataset.bottom + 'px';
+    }
+    await document.fonts.ready;
+  };
+</script>
+</body>
+</html>

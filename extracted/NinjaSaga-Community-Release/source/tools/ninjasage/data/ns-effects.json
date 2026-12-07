@@ -1,0 +1,1207 @@
+{
+"add_cooldown": {
+"deduct": "after_attack",
+"k": "d",
+"n": "add_cooldown"
+},
+"agility_up": {
+"deduct": "immediately",
+"k": "b",
+"n": "Increase Agility"
+},
+"aqua_regia": {
+"deduct": "immediately",
+"k": "b",
+"n": "Aqua Regia"
+},
+"attacker_bleeding": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Bleeding Attacker"
+},
+"attacker_disorient": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Attacker Disoriented"
+},
+"attention": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Attention"
+},
+"barrier": {
+"deduct": "immediately",
+"k": "d",
+"n": "Barrier"
+},
+"blaze": {
+"deduct": "immediately",
+"k": "d",
+"n": "Blaze"
+},
+"bleeding": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Bleeding"
+},
+"bleeding_protection": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Bleeding Protection"
+},
+"bless": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Bless"
+},
+"blind": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Blind"
+},
+"bloodfeed": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Bloodfeed"
+},
+"bloodlust": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Bloodlust"
+},
+"botched": {
+"deduct": "never",
+"k": "d",
+"n": "Botched"
+},
+"boundless": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Boundless"
+},
+"breakthrough": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Breakthrough"
+},
+"burn": {
+"deduct": "immediately",
+"k": "d",
+"n": "Burn"
+},
+"burning": {
+"deduct": "immediately",
+"k": "d",
+"n": "Burning"
+},
+"burningX": {
+"deduct": "immediately",
+"k": "d",
+"n": "Burning"
+},
+"cannot_reduced_cp": {
+"deduct": "after_attack",
+"k": "b",
+"n": "CP Guard"
+},
+"capture": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Capture"
+},
+"chaos": {
+"deduct": "immediately",
+"k": "d",
+"n": "Chaos"
+},
+"charge_disable": {
+"deduct": "immediately",
+"k": "d",
+"n": "Charge Disabled"
+},
+"chill": {
+"deduct": "immediately",
+"k": "d",
+"n": "Chill"
+},
+"clarify": {
+"deduct": "never",
+"k": "d",
+"n": "Clarify"
+},
+"concentration": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Concentration"
+},
+"conduction": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Conduction"
+},
+"confinement": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Conefinement"
+},
+"cosmic_flame": {
+"deduct": "immediately",
+"k": "d",
+"n": "Cosmic Flame"
+},
+"counter_effect": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Reflective Strike"
+},
+"covid": {
+"deduct": "immediately",
+"k": "d",
+"n": "Covid"
+},
+"cp_cost": {
+"deduct": "after_attack",
+"k": "d",
+"n": "+ CP Consumption"
+},
+"cp_shield": {
+"deduct": "after_attack",
+"k": "b",
+"n": "CP Shield"
+},
+"cp_shield_and_increase_purify": {
+"deduct": "after_attack",
+"k": "b",
+"n": "CP Shield"
+},
+"critical_buff_n_received_stun": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Supercharged"
+},
+"damage_absorption": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Damage Absorption"
+},
+"dark_curse": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Dark Curse"
+},
+"darkness": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Darkness"
+},
+"debuff_clear": {
+"deduct": "immediately",
+"k": "b",
+"n": "Debuff Clear"
+},
+"debuff_clear_next_turn": {
+"deduct": "immediately",
+"k": "b",
+"n": ""
+},
+"debuff_resist": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Debuff Resist"
+},
+"dec_cp_attacker": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Reduce Attacker CP"
+},
+"decrease_charge": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Decrease Charge"
+},
+"decrease_combustion_chance": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Chilly"
+},
+"decrease_critical_chance": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Decrease Critical Chance"
+},
+"decrease_critical_damage": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Decrease Critical Damage"
+},
+"decrease_max_cp": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Decrease Max CP"
+},
+"decrease_purify_active": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Muddy"
+},
+"decrease_reactive_chance": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Decrease Reactive Chance"
+},
+"deka_kontol": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Increase Dodge Chance"
+},
+"demonic_curse": {
+"deduct": "immediately",
+"k": "d",
+"n": "Demonic Curse"
+},
+"disable_weapon_effect": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Disable Weapon Effect"
+},
+"dismantle": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Dismantle"
+},
+"disorient": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Disoriented"
+},
+"disorient_2": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Disoriented"
+},
+"disperse": {
+"deduct": "immediately",
+"k": "d",
+"n": "Disperse"
+},
+"distract": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Distract"
+},
+"domain_expansion": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Alter Reality"
+},
+"earth_faint": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Earth Faint"
+},
+"ecstasy": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Ecstasy"
+},
+"emberstep_demonic": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Emberstep Demonic"
+},
+"embrace": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Embrace"
+},
+"energize": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Energize"
+},
+"evade": {
+"deduct": "never",
+"k": "b",
+"n": "Evade"
+},
+"excitation": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Excitation"
+},
+"expose_defence": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Expose Defence"
+},
+"extreme_mode": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Extreme Mode"
+},
+"fast": {
+"deduct": "immediately",
+"k": "b",
+"n": "Fast"
+},
+"fast_forward": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Fast Forward"
+},
+"fear": {
+"deduct": "immediately",
+"k": "d",
+"n": "Fear"
+},
+"fire_faint": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Fire Faint"
+},
+"fire_wall": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Fire Wall"
+},
+"fire_wall_burn": {
+"deduct": "immediately",
+"k": "d",
+"n": "Burn"
+},
+"flaming": {
+"deduct": "immediately",
+"k": "d",
+"n": "Flaming"
+},
+"flexible": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Flexible"
+},
+"frostbite": {
+"deduct": "immediately",
+"k": "d",
+"n": "Frostbite"
+},
+"frozen": {
+"deduct": "immediately",
+"k": "d",
+"n": "Frozen"
+},
+"guard": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Guard"
+},
+"hanyaoni": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Hanyaoni"
+},
+"heavy_voltage": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Heavy Voltage"
+},
+"hemorrhage": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Hemorrhage"
+},
+"holdback": {
+"deduct": "never",
+"k": "d",
+"n": "Holdback"
+},
+"illuminated_chakra_mode": {
+"deduct": "immediately",
+"k": "b",
+"n": "Illuminated Chakra Mode"
+},
+"increase_accuracy": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Increase Accuracy"
+},
+"increase_agility": {
+"deduct": "immediately",
+"k": "b",
+"n": "Agility Increase"
+},
+"increase_charge_master": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Increase Charge Master"
+},
+"increase_silhouette_chance": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Increase Silhouette Chance"
+},
+"infection": {
+"deduct": "immediately",
+"k": "d",
+"n": "Infection"
+},
+"inquisitor": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Inquisitor"
+},
+"instant_reduce_hp_attacker": {
+"deduct": "immediately",
+"k": "b",
+"n": "Reduce Attacker HP"
+},
+"internal_injury": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Internal Injury"
+},
+"invincible": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Invincible"
+},
+"isolate": {
+"deduct": "never",
+"k": "d",
+"n": "Isolate"
+},
+"kekkai": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Kekkai"
+},
+"kontol_jembut_memek": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Increase Critical Chance"
+},
+"kontol_memek_jembut": {
+"deduct": "immediately",
+"k": "b",
+"n": "Increase Accuracy"
+},
+"kyubi_cloak": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Kurama Cloak"
+},
+"lava_shield": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Lava Shield"
+},
+"lightning_armor": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Lightning Armor"
+},
+"lightning_faint": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Lightning Faint"
+},
+"liquidation_armor": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Saiken Cloak"
+},
+"locked": {
+"deduct": "immediately",
+"k": "d",
+"n": "Lock"
+},
+"meditation": {
+"deduct": "immediately",
+"k": "b",
+"n": "Meditation"
+},
+"meridian_cut_off": {
+"deduct": "immediately",
+"k": "d",
+"n": "Meridian Cut-Off"
+},
+"meridian_injury": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Meridian Injury"
+},
+"meridian_seal": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Meridian Seal"
+},
+"muddy": {
+"deduct": "immediately",
+"k": "d",
+"n": "Muddy"
+},
+"negate": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Buff Negate"
+},
+"numb": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Numb"
+},
+"oblivion": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Oblivion"
+},
+"ocean_atmosphere": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Ocean Atmosphere"
+},
+"oil": {
+"deduct": "after_attack",
+"k": "d",
+"n": "oil"
+},
+"overload": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Overload"
+},
+"overwhelm": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Overwhelm"
+},
+"parasite": {
+"deduct": "immediately",
+"k": "d",
+"n": "Parasite"
+},
+"peace": {
+"deduct": "immediately",
+"k": "b",
+"n": "Peace"
+},
+"pet_attacker_bleeding": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Bleeding Attacker"
+},
+"pet_attention": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Attention"
+},
+"pet_bleeding": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Bleeding"
+},
+"pet_blind": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Blind"
+},
+"pet_bloodfeed": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Bloodfeed"
+},
+"pet_burn": {
+"deduct": "immediately",
+"k": "d",
+"n": "Burn"
+},
+"pet_chaos": {
+"deduct": "immediately",
+"k": "d",
+"n": "Chaos"
+},
+"pet_charge_disable": {
+"deduct": "immediately",
+"k": "d",
+"n": "Charge Disabled"
+},
+"pet_concentration": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Concentration"
+},
+"pet_conduction": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Conduction"
+},
+"pet_cp_shield": {
+"deduct": "after_attack",
+"k": "b",
+"n": "CP Shield"
+},
+"pet_debuff_resist": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Debuff Resist"
+},
+"pet_dismantle": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Dismantle"
+},
+"pet_disorient": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Disoriented"
+},
+"pet_distract": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Distract"
+},
+"pet_ecstasy": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Ecstasy"
+},
+"pet_energize": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Energize"
+},
+"pet_fast": {
+"deduct": "immediately",
+"k": "b",
+"n": "Fast"
+},
+"pet_fear": {
+"deduct": "immediately",
+"k": "d",
+"n": "Fear"
+},
+"pet_fire_wall": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Fire Wall"
+},
+"pet_flexible": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Flexible"
+},
+"pet_frenzy": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Frenzy"
+},
+"pet_frozen": {
+"deduct": "immediately",
+"k": "d",
+"n": "Frozen"
+},
+"pet_guard": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Guard"
+},
+"pet_internal_injury": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Internal Injury"
+},
+"pet_lightning_armor": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Lightning Armor"
+},
+"pet_meridian_cut_off": {
+"deduct": "immediately",
+"k": "d",
+"n": "Meridian Cut-Off"
+},
+"pet_mortal": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Mortal"
+},
+"pet_muddy": {
+"deduct": "immediately",
+"k": "d",
+"n": "Muddy"
+},
+"pet_numb": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Numb"
+},
+"pet_ocean_atmosphere": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Ocean Atmosphere"
+},
+"pet_petrify": {
+"deduct": "immediately",
+"k": "d",
+"n": "Petrify"
+},
+"pet_poison": {
+"deduct": "immediately",
+"k": "d",
+"n": "Poison"
+},
+"pet_prison": {
+"deduct": "immediately",
+"k": "d",
+"n": "Prison"
+},
+"pet_protection": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Protection"
+},
+"pet_reduce_cd": {
+"deduct": "immediately",
+"k": "b",
+"n": "Reduce Cooldown"
+},
+"pet_reduce_hp": {
+"deduct": "immediately",
+"k": "d",
+"n": "Reduce HP"
+},
+"pet_regeneration": {
+"deduct": "immediately",
+"k": "b",
+"n": "Regeneration"
+},
+"pet_restoration": {
+"deduct": "immediately",
+"k": "b",
+"n": "Restoration"
+},
+"pet_restriction": {
+"deduct": "immediately",
+"k": "d",
+"n": "Restriction"
+},
+"pet_serene_mind": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Serene Mind"
+},
+"pet_sleep": {
+"deduct": "immediately",
+"k": "d",
+"n": "Sleep"
+},
+"pet_slow": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Reduce Agility"
+},
+"pet_strengthen": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Strengthen"
+},
+"pet_stubborn_recover_cp": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Stubborn"
+},
+"pet_stun": {
+"deduct": "immediately",
+"k": "d",
+"n": "Stun"
+},
+"pet_weaken": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Weaken"
+},
+"petrify": {
+"deduct": "immediately",
+"k": "d",
+"n": "Petrify"
+},
+"plus_extra_hp": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Plus Extra HP"
+},
+"plus_protection": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Plus Protection"
+},
+"poison": {
+"deduct": "immediately",
+"k": "d",
+"n": "Poison"
+},
+"poison_attacker": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Attacker Poison"
+},
+"power_up": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Strengthen"
+},
+"power_up_battle": {
+"deduct": "never",
+"k": "b",
+"n": "Strengthen"
+},
+"preservation": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Preservation"
+},
+"prison": {
+"deduct": "immediately",
+"k": "d",
+"n": "Prison"
+},
+"protection": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Protection"
+},
+"purify": {
+"deduct": "immediately",
+"k": "b",
+"n": "Purify"
+},
+"rage": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Rage"
+},
+"rampage": {
+"deduct": "never",
+"k": "b",
+"n": "Rampage"
+},
+"random_debuff": {
+"deduct": "immediately",
+"k": "b",
+"n": "Random Debuff"
+},
+"random_s16": {
+"deduct": "never",
+"k": "b",
+"n": "Bizarre"
+},
+"rapid_cooldown": {
+"deduct": "immediately",
+"k": "b",
+"n": "Rapid Cooldown"
+},
+"reactive_force": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Reactive Force"
+},
+"reduceCP": {
+"deduct": "immediately",
+"k": "d",
+"n": "CP Reduce"
+},
+"reduceHP": {
+"deduct": "immediately",
+"k": "d",
+"n": "Reduce HP"
+},
+"reduce_attacker_cp": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Reduce Attacker CP"
+},
+"reduce_cd": {
+"deduct": "immediately",
+"k": "b",
+"n": "Reduce Cooldown"
+},
+"reduce_cp": {
+"deduct": "immediately",
+"k": "d",
+"n": "CP Reduce"
+},
+"reduce_cp_consumption": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Reduce CP Consumption"
+},
+"reduce_hp": {
+"deduct": "immediately",
+"k": "d",
+"n": "Reduce HP"
+},
+"reduce_hp_attacker": {
+"deduct": "immediately",
+"k": "b",
+"n": "Reduce Attacker HP"
+},
+"reduce_hp_cp": {
+"deduct": "immediately",
+"k": "d",
+"n": "Reduce HP & CP"
+},
+"reduce_wind_cd": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Reduce Wind CD"
+},
+"reflect": {
+"deduct": "never",
+"k": "b",
+"n": "Reflect"
+},
+"reflexes": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Flexible"
+},
+"regenHP": {
+"deduct": "immediately",
+"k": "b",
+"n": "Regeneration"
+},
+"regeneration": {
+"deduct": "immediately",
+"k": "b",
+"n": "Regeneration"
+},
+"restoration": {
+"deduct": "immediately",
+"k": "b",
+"n": "Restoration"
+},
+"restriction": {
+"deduct": "immediately",
+"k": "d",
+"n": "Restriction"
+},
+"sage_mode": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Sage Mode"
+},
+"self_love": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Self Love"
+},
+"senju_mark": {
+"deduct": "immediately",
+"k": "b",
+"n": "Senju Mark"
+},
+"senjutsu_strengthen": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Strengthen"
+},
+"serene_mind": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Serene Mind"
+},
+"shield": {
+"deduct": "immediately",
+"k": "b",
+"n": "Shield"
+},
+"shukaku_blessing": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Shukaku Blessing"
+},
+"silhouette": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Silhouette"
+},
+"skip_turn": {
+"deduct": "immediately",
+"k": "d",
+"n": "Skip Turn"
+},
+"sleep": {
+"deduct": "immediately",
+"k": "d",
+"n": "Sleep"
+},
+"slow": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Reduce Agility"
+},
+"slow_attacker": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Attacker Slow"
+},
+"slow_oil": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Reduce Agility"
+},
+"snake_mark": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Snake Mark"
+},
+"snake_shadow": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Snake Shadow"
+},
+"solar_might": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Solar Might"
+},
+"stealth": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Stealth"
+},
+"strengthen": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Strengthen"
+},
+"strengthen_special": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Strengthen"
+},
+"stun": {
+"deduct": "immediately",
+"k": "d",
+"n": "Stun"
+},
+"suffocate": {
+"deduct": "immediately",
+"k": "d",
+"n": "Suffocate"
+},
+"taijutsu_strengthen": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Taijutsu Strengthen"
+},
+"tease": {
+"deduct": "immediately",
+"k": "d",
+"n": "Tease"
+},
+"theft": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Theft"
+},
+"time_stop": {
+"deduct": "immediately",
+"k": "d",
+"n": "Time Stop"
+},
+"titan_mode": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Titan Mode"
+},
+"toad_attention": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Toad Spirit: Attention"
+},
+"toad_concentration": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Toad Spirit: Concentration"
+},
+"toad_spirit": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Toad Spirit"
+},
+"tolerance": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Tolerance"
+},
+"toxic_tooth": {
+"deduct": "immediately",
+"k": "d",
+"n": "Toxic Tooth"
+},
+"transform": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Transform"
+},
+"unwell": {
+"deduct": "never",
+"k": "d",
+"n": "Unwell"
+},
+"unyielding": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Unyielding"
+},
+"venom_spread": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Venom Spread"
+},
+"vigor": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Vigor"
+},
+"vulnerable": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Vulnerable"
+},
+"water_faint": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Water Faint"
+},
+"weak_body": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Weak Body"
+},
+"weaken": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Weaken"
+},
+"wellness": {
+"deduct": "never",
+"k": "b",
+"n": "Wellness"
+},
+"wider": {
+"deduct": "never",
+"k": "b",
+"n": "Wider"
+},
+"wind_faint": {
+"deduct": "after_attack",
+"k": "d",
+"n": "Wind Faint"
+},
+"wolfram": {
+"deduct": "after_attack",
+"k": "b",
+"n": "Wolfram"
+}
+}

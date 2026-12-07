@@ -1,0 +1,21 @@
+package
+{
+   import flash.display.MovieClip;
+   
+   [Embed(source="/_assets/assets.swf", symbol="symbol39")]
+   public dynamic class NpcIcon_3 extends MovieClip
+   {
+      
+      public function NpcIcon_3()
+      {
+         super();
+         addFrameScript(0,this.frame1);
+      }
+      
+      internal function frame1() : *
+      {
+         stop();
+      }
+   }
+}
+

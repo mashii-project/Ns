@@ -1,0 +1,1 @@
+[["login"],["play"],["waitLog","onloadfinish fileCheck",40000],["wait",2000],["gameLogin"],["waitLog","DataLibraryEN",30000],["wait",4000],["click",447,195],["wait",1500],["click",821,471],["wait",15000],["shot","06-enter"],["wait",10000],["shot","07-map"]]

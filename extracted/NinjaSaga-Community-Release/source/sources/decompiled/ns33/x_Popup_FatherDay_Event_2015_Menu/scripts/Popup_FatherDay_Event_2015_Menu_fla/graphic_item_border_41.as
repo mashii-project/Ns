@@ -1,0 +1,26 @@
+package Popup_FatherDay_Event_2015_Menu_fla
+{
+   import flash.display.MovieClip;
+   
+   [Embed(source="/_assets/assets.swf", symbol="symbol443")]
+   public dynamic class graphic_item_border_41 extends MovieClip
+   {
+      
+      public function graphic_item_border_41()
+      {
+         addFrameScript(0,this.frame1,5,this.frame6);
+         super();
+      }
+      
+      internal function frame1() : *
+      {
+         stop();
+      }
+      
+      internal function frame6() : *
+      {
+         stop();
+      }
+   }
+}
+

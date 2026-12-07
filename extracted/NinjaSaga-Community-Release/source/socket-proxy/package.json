@@ -1,0 +1,14 @@
+{
+  "name": "genjutsu-socket-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WebSocket to TCP tunnel so the browser (Ruffle) game client can reach the chat and PvP servers.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ws": "^8.21.3"
+  }
+}

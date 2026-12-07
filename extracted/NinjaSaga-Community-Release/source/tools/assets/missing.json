@@ -1,0 +1,94 @@
+[
+ {
+  "rel": "items/wpn_695.swf",
+  "why": "wpn695"
+ },
+ {
+  "rel": "items/wpn_775.swf",
+  "why": "wpn775"
+ },
+ {
+  "rel": "items/wpn_9999999.swf",
+  "why": "wpn9999999"
+ },
+ {
+  "rel": "items/set_970_0.swf",
+  "why": "set1844"
+ },
+ {
+  "rel": "items/set_970_1.swf",
+  "why": "set1845"
+ },
+ {
+  "rel": "skills/skill_929.swf",
+  "why": "skill929"
+ },
+ {
+  "rel": "enemies/ene_216.swf",
+  "why": "enemy216"
+ },
+ {
+  "rel": "enemies/ene_217.swf",
+  "why": "enemy217"
+ },
+ {
+  "rel": "enemies/ene_218.swf",
+  "why": "enemy218"
+ },
+ {
+  "rel": "enemies/ene_122.swf",
+  "why": ""
+ },
+ {
+  "rel": "enemies/ene_123.swf",
+  "why": ""
+ },
+ {
+  "rel": "enemies/ene_140.swf",
+  "why": ""
+ },
+ {
+  "rel": "enemies/ene_141.swf",
+  "why": ""
+ },
+ {
+  "rel": "enemies/ene_142.swf",
+  "why": ""
+ },
+ {
+  "rel": "enemies/ene_135.swf",
+  "why": ""
+ },
+ {
+  "rel": "enemies/ene_136.swf",
+  "why": ""
+ },
+ {
+  "rel": "enemies/ene_125.swf",
+  "why": ""
+ },
+ {
+  "rel": "enemies/ene_126.swf",
+  "why": ""
+ },
+ {
+  "rel": "enemies/ene_127.swf",
+  "why": ""
+ },
+ {
+  "rel": "enemies/ene_128.swf",
+  "why": ""
+ },
+ {
+  "rel": "enemies/ene_129.swf",
+  "why": ""
+ },
+ {
+  "rel": "enemies/ene_130.swf",
+  "why": ""
+ },
+ {
+  "rel": "enemies/ene_191.swf",
+  "why": ""
+ }
+]

@@ -1,0 +1,20 @@
+# /etc/cloudflared/config.yml: the site reaches Cloudflare only through this tunnel (no public web ports).
+# Replace <TUNNEL_ID> with the id `cloudflared tunnel create genjutsu` printed; its key file goes to
+# /etc/cloudflared/<TUNNEL_ID>.json (chmod 600). origin_ca_ecc_root.pem: Cloudflare's Origin CA root
+# (https://developers.cloudflare.com/ssl/static/origin_ca_ecc_root.pem), so the origin certificate is checked.
+tunnel: <TUNNEL_ID>
+credentials-file: /etc/cloudflared/<TUNNEL_ID>.json
+# TCP (HTTP/2) instead of UDP/QUIC: on the OVH server QUIC timed out every evening (502 Tunnel errors).
+protocol: http2
+ingress:
+  - hostname: genjutsu.cc
+    service: https://127.0.0.1:443
+    originRequest:
+      originServerName: genjutsu.cc
+      caPool: /etc/cloudflared/origin_ca_ecc_root.pem
+  - hostname: www.genjutsu.cc
+    service: https://127.0.0.1:443
+    originRequest:
+      originServerName: genjutsu.cc
+      caPool: /etc/cloudflared/origin_ca_ecc_root.pem
+  - service: http_status:404

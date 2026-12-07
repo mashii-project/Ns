@@ -1,0 +1,1453 @@
+{
+ "build": "3.3.00810",
+ "counts": {
+  "weapon": {
+   "checked": 2174,
+   "ok": 2171
+  },
+  "back item": {
+   "checked": 1195,
+   "ok": 1195
+  },
+  "accessory": {
+   "checked": 229,
+   "ok": 229
+  },
+  "costume": {
+   "checked": 4025,
+   "ok": 4023
+  },
+  "hair": {
+   "checked": 1581,
+   "ok": 1581
+  },
+  "jutsu": {
+   "checked": 1483,
+   "ok": 1482
+  },
+  "jutsu icon": {
+   "checked": 1510,
+   "ok": 1510
+  },
+  "pet": {
+   "checked": 222,
+   "ok": 222
+  },
+  "enemy": {
+   "checked": 669,
+   "ok": 651
+  },
+  "NPC": {
+   "checked": 33,
+   "ok": 33
+  },
+  "item icon": {
+   "checked": 604,
+   "ok": 595
+  },
+  "mission": {
+   "checked": 232,
+   "ok": 232
+  },
+  "mission enemy": {
+   "checked": 194,
+   "ok": 194
+  },
+  "background": {
+   "checked": 96,
+   "ok": 96
+  },
+  "village map": {
+   "checked": 2,
+   "ok": 2
+  },
+  "reward id": {
+   "checked": 2058,
+   "ok": 2058
+  },
+  "panel": {
+   "checked": 5,
+   "ok": 5
+  },
+  "client code path": {
+   "checked": 12,
+   "ok": 12
+  }
+ },
+ "findings": [
+  {
+   "kind": "weapon",
+   "id": "wpn695",
+   "name": "wpn_695",
+   "file": "items/wpn_695.swf",
+   "problem": "missing file",
+   "explained": "a placeholder of the data library (no name of its own)"
+  },
+  {
+   "kind": "weapon",
+   "id": "wpn775",
+   "name": "Fire Star Windmill Shuriken ",
+   "file": "items/wpn_775.swf",
+   "problem": "missing file",
+   "explained": "not in the game: no file in any source, left out of the lists (Encyclopedia::HIDDEN)"
+  },
+  {
+   "kind": "weapon",
+   "id": "wpn9999999",
+   "name": "GM Weapon",
+   "file": "items/wpn_9999999.swf",
+   "problem": "missing file",
+   "explained": "not in the game: no file in any source, left out of the lists (Encyclopedia::HIDDEN)"
+  },
+  {
+   "kind": "accessory (optional part)",
+   "id": "acsy69",
+   "name": "S39 Wanderer’s Bracelet",
+   "file": "items/acsy_69.swf",
+   "problem": "no class accessory",
+   "explained": "an accessory without a part to wear: its icon only"
+  },
+  {
+   "kind": "accessory (optional part)",
+   "id": "acsy70",
+   "name": "S40 Crystal Condiment",
+   "file": "items/acsy_70.swf",
+   "problem": "no class accessory",
+   "explained": "an accessory without a part to wear: its icon only"
+  },
+  {
+   "kind": "costume",
+   "id": "set1844",
+   "name": "Azure Dragon Armor Set",
+   "file": "items/set_970_0.swf",
+   "problem": "missing file",
+   "explained": "not in the game: no file in any source, left out of the lists (Encyclopedia::HIDDEN)"
+  },
+  {
+   "kind": "costume",
+   "id": "set1845",
+   "name": "Azure Dragon Armor Set",
+   "file": "items/set_970_1.swf",
+   "problem": "missing file",
+   "explained": "not in the game: no file in any source, left out of the lists (Encyclopedia::HIDDEN)"
+  },
+  {
+   "kind": "jutsu",
+   "id": "skill929",
+   "name": "coming coon",
+   "file": "skills/skill_929.swf",
+   "problem": "missing file",
+   "explained": "a placeholder of the data library (no name of its own)"
+  },
+  {
+   "kind": "enemy",
+   "id": "enemy216",
+   "name": "Random Player Character",
+   "file": "enemies/ene_216.swf",
+   "problem": "missing file",
+   "explained": "not in the game: no file in any source, left out of the lists (Encyclopedia::HIDDEN)"
+  },
+  {
+   "kind": "enemy",
+   "id": "enemy217",
+   "name": "Random Player Character",
+   "file": "enemies/ene_217.swf",
+   "problem": "missing file",
+   "explained": "not in the game: no file in any source, left out of the lists (Encyclopedia::HIDDEN)"
+  },
+  {
+   "kind": "enemy",
+   "id": "enemy218",
+   "name": "Random Player Character",
+   "file": "enemies/ene_218.swf",
+   "problem": "missing file",
+   "explained": "not in the game: no file in any source, left out of the lists (Encyclopedia::HIDDEN)"
+  },
+  {
+   "kind": "enemy",
+   "id": "",
+   "name": "",
+   "file": "enemies/ene_121.swf",
+   "problem": "no class Ene_121",
+   "explained": "a placeholder of the data library (no name of its own)"
+  },
+  {
+   "kind": "enemy",
+   "id": "",
+   "name": "",
+   "file": "enemies/ene_122.swf",
+   "problem": "missing file",
+   "explained": "a placeholder of the data library (no name of its own)"
+  },
+  {
+   "kind": "enemy",
+   "id": "",
+   "name": "",
+   "file": "enemies/ene_123.swf",
+   "problem": "missing file",
+   "explained": "a placeholder of the data library (no name of its own)"
+  },
+  {
+   "kind": "enemy",
+   "id": "",
+   "name": "",
+   "file": "enemies/ene_140.swf",
+   "problem": "missing file",
+   "explained": "a placeholder of the data library (no name of its own)"
+  },
+  {
+   "kind": "enemy",
+   "id": "",
+   "name": "",
+   "file": "enemies/ene_141.swf",
+   "problem": "missing file",
+   "explained": "a placeholder of the data library (no name of its own)"
+  },
+  {
+   "kind": "enemy",
+   "id": "",
+   "name": "",
+   "file": "enemies/ene_142.swf",
+   "problem": "missing file",
+   "explained": "a placeholder of the data library (no name of its own)"
+  },
+  {
+   "kind": "enemy",
+   "id": "",
+   "name": "",
+   "file": "enemies/ene_135.swf",
+   "problem": "missing file",
+   "explained": "a placeholder of the data library (no name of its own)"
+  },
+  {
+   "kind": "enemy",
+   "id": "",
+   "name": "",
+   "file": "enemies/ene_136.swf",
+   "problem": "missing file",
+   "explained": "a placeholder of the data library (no name of its own)"
+  },
+  {
+   "kind": "enemy",
+   "id": "",
+   "name": "",
+   "file": "enemies/ene_125.swf",
+   "problem": "missing file",
+   "explained": "a placeholder of the data library (no name of its own)"
+  },
+  {
+   "kind": "enemy",
+   "id": "",
+   "name": "",
+   "file": "enemies/ene_126.swf",
+   "problem": "missing file",
+   "explained": "a placeholder of the data library (no name of its own)"
+  },
+  {
+   "kind": "enemy",
+   "id": "",
+   "name": "",
+   "file": "enemies/ene_127.swf",
+   "problem": "missing file",
+   "explained": "a placeholder of the data library (no name of its own)"
+  },
+  {
+   "kind": "enemy",
+   "id": "",
+   "name": "",
+   "file": "enemies/ene_128.swf",
+   "problem": "missing file",
+   "explained": "a placeholder of the data library (no name of its own)"
+  },
+  {
+   "kind": "enemy",
+   "id": "",
+   "name": "",
+   "file": "enemies/ene_129.swf",
+   "problem": "missing file",
+   "explained": "a placeholder of the data library (no name of its own)"
+  },
+  {
+   "kind": "enemy",
+   "id": "",
+   "name": "",
+   "file": "enemies/ene_130.swf",
+   "problem": "missing file",
+   "explained": "a placeholder of the data library (no name of its own)"
+  },
+  {
+   "kind": "enemy",
+   "id": "",
+   "name": "",
+   "file": "enemies/ene_191.swf",
+   "problem": "missing file",
+   "explained": "a placeholder of the data library (no name of its own)"
+  },
+  {
+   "kind": "item icon",
+   "id": "item706",
+   "name": "Lucky Coin",
+   "file": "library/item_icons/item_icon_before_801.swf",
+   "problem": "no class item_706",
+   "explained": "not in the game: no file in any source, left out of the lists (Encyclopedia::HIDDEN)"
+  },
+  {
+   "kind": "item icon",
+   "id": "item744",
+   "name": "Puzzle 4",
+   "file": "library/item_icons/item_icon_before_801.swf",
+   "problem": "no class item_744",
+   "explained": "an old event's currency: nothing gives or shows it"
+  },
+  {
+   "kind": "item icon",
+   "id": "item745",
+   "name": "Puzzle 5",
+   "file": "library/item_icons/item_icon_before_801.swf",
+   "problem": "no class item_745",
+   "explained": "an old event's currency: nothing gives or shows it"
+  },
+  {
+   "kind": "item icon",
+   "id": "item746",
+   "name": "Puzzle 6",
+   "file": "library/item_icons/item_icon_before_801.swf",
+   "problem": "no class item_746",
+   "explained": "an old event's currency: nothing gives or shows it"
+  },
+  {
+   "kind": "item icon",
+   "id": "item747",
+   "name": "Puzzle 7",
+   "file": "library/item_icons/item_icon_before_801.swf",
+   "problem": "no class item_747",
+   "explained": "an old event's currency: nothing gives or shows it"
+  },
+  {
+   "kind": "item icon",
+   "id": "item748",
+   "name": "Puzzle 8",
+   "file": "library/item_icons/item_icon_before_801.swf",
+   "problem": "no class item_748",
+   "explained": "an old event's currency: nothing gives or shows it"
+  },
+  {
+   "kind": "item icon",
+   "id": "item749",
+   "name": "Puzzle 9",
+   "file": "library/item_icons/item_icon_before_801.swf",
+   "problem": "no class item_749",
+   "explained": "an old event's currency: nothing gives or shows it"
+  },
+  {
+   "kind": "item icon",
+   "id": "item839",
+   "name": "Coming Soon",
+   "file": "library/item_icons/item_icon_801-850.swf",
+   "problem": "no class item_839",
+   "explained": "a placeholder of the data library (no name of its own)"
+  },
+  {
+   "kind": "item icon",
+   "id": "item840",
+   "name": "Coming Soon",
+   "file": "library/item_icons/item_icon_801-850.swf",
+   "problem": "no class item_840",
+   "explained": "a placeholder of the data library (no name of its own)"
+  }
+ ],
+ "missionEnemies": {
+  "ene_01": [
+   "msn0",
+   "msn107",
+   "msn111",
+   "msn204",
+   "msn232",
+   "msn246"
+  ],
+  "ene_179": [
+   "msn2",
+   "msn46"
+  ],
+  "ene_04": [
+   "msn3",
+   "msn16",
+   "msn28",
+   "msn47",
+   "msn106",
+   "msn88",
+   "msn122",
+   "msn204",
+   "msn232",
+   "msn246"
+  ],
+  "ene_05": [
+   "msn4",
+   "msn28",
+   "msn39",
+   "msn47",
+   "msn76",
+   "msn80",
+   "msn88",
+   "msn122",
+   "msn125",
+   "msn138",
+   "msn204",
+   "msn232",
+   "msn246"
+  ],
+  "ene_184": [
+   "msn7",
+   "msn8",
+   "msn9",
+   "msn39",
+   "msn47",
+   "msn205",
+   "msn227",
+   "msn252",
+   "msn259",
+   "msn278"
+  ],
+  "ene_08": [
+   "msn7",
+   "msn15",
+   "msn112",
+   "msn119",
+   "msn20",
+   "msn81",
+   "msn204",
+   "msn232",
+   "msn246"
+  ],
+  "ene_03": [
+   "msn8",
+   "msn13",
+   "msn34",
+   "msn68",
+   "msn88",
+   "msn204",
+   "msn232",
+   "msn246"
+  ],
+  "ene_09": [
+   "msn9",
+   "msn109",
+   "msn119",
+   "msn68",
+   "msn79",
+   "msn144"
+  ],
+  "ene_13": [
+   "msn10",
+   "msn17",
+   "msn86",
+   "msn87",
+   "msn219"
+  ],
+  "ene_14": [
+   "msn10",
+   "msn17",
+   "msn86",
+   "msn87",
+   "msn219"
+  ],
+  "ene_15": [
+   "msn10",
+   "msn86",
+   "msn87",
+   "msn219"
+  ],
+  "ene_10": [
+   "msn12"
+  ],
+  "ene_11": [
+   "msn12",
+   "msn43",
+   "msn76"
+  ],
+  "ene_12": [
+   "msn12",
+   "msn43",
+   "msn76"
+  ],
+  "ene_07": [
+   "msn14",
+   "msn31",
+   "msn37",
+   "msn91",
+   "msn204",
+   "msn232",
+   "msn246"
+  ],
+  "ene_19": [
+   "msn18",
+   "msn33",
+   "msn51",
+   "msn148"
+  ],
+  "ene_20": [
+   "msn18",
+   "msn30",
+   "msn33",
+   "msn51",
+   "msn78",
+   "msn148"
+  ],
+  "ene_21": [
+   "msn18",
+   "msn30",
+   "msn33",
+   "msn51",
+   "msn78",
+   "msn148"
+  ],
+  "ene_18": [
+   "msn19",
+   "msn45",
+   "msn51",
+   "msn73",
+   "msn90",
+   "msn218"
+  ],
+  "ene_16": [
+   "msn19",
+   "msn41",
+   "msn45",
+   "msn51",
+   "msn115",
+   "msn25",
+   "msn26",
+   "msn73",
+   "msn90",
+   "msn148",
+   "msn167",
+   "msn218"
+  ],
+  "ene_17": [
+   "msn19",
+   "msn41",
+   "msn45",
+   "msn51",
+   "msn114",
+   "msn115",
+   "msn25",
+   "msn26",
+   "msn73",
+   "msn90",
+   "msn148",
+   "msn167",
+   "msn218"
+  ],
+  "ene_47": [
+   "msn29",
+   "msn44",
+   "msn50",
+   "msn60",
+   "msn66",
+   "msn85",
+   "msn86",
+   "msn129",
+   "msn131",
+   "msn149"
+  ],
+  "ene_51": [
+   "msn29",
+   "msn44",
+   "msn50",
+   "msn60",
+   "msn66",
+   "msn85",
+   "msn86",
+   "msn129",
+   "msn130",
+   "msn131",
+   "msn217"
+  ],
+  "ene_06": [
+   "msn29",
+   "msn41",
+   "msn44",
+   "msn148"
+  ],
+  "ene_48": [
+   "msn32",
+   "msn61",
+   "msn87",
+   "msn97",
+   "msn140",
+   "msn215"
+  ],
+  "ene_49": [
+   "msn32",
+   "msn61",
+   "msn87",
+   "msn97",
+   "msn140",
+   "msn215"
+  ],
+  "ene_38": [
+   "msn34",
+   "msn21",
+   "msn68",
+   "msn94",
+   "msn138"
+  ],
+  "ene_02": [
+   "msn40",
+   "msn6",
+   "msn24",
+   "msn69",
+   "msn204",
+   "msn232",
+   "msn246"
+  ],
+  "ene_36": [
+   "msn42",
+   "msn56",
+   "msn74",
+   "msn75",
+   "msn95",
+   "msn99",
+   "msn214"
+  ],
+  "ene_26": [
+   "msn43",
+   "msn11",
+   "msn76",
+   "msn152"
+  ],
+  "ene_27": [
+   "msn43",
+   "msn11",
+   "msn76",
+   "msn152"
+  ],
+  "ene_25": [
+   "msn43",
+   "msn11"
+  ],
+  "ene_56": [
+   "msn44",
+   "msn50",
+   "msn60",
+   "msn80",
+   "msn85",
+   "msn86",
+   "msn130",
+   "msn131",
+   "msn165"
+  ],
+  "ene_29": [
+   "msn48",
+   "msn54",
+   "msn23",
+   "msn97",
+   "msn127",
+   "msn142"
+  ],
+  "ene_30": [
+   "msn48",
+   "msn23",
+   "msn142"
+  ],
+  "ene_54": [
+   "msn49",
+   "msn128",
+   "msn139"
+  ],
+  "ene_52": [
+   "msn49",
+   "msn139",
+   "msn217"
+  ],
+  "ene_53": [
+   "msn49",
+   "msn139",
+   "msn217"
+  ],
+  "ene_55": [
+   "msn53",
+   "msn109",
+   "msn110",
+   "msn120",
+   "msn68",
+   "msn144"
+  ],
+  "ene_28": [
+   "msn5",
+   "msn95",
+   "msn99",
+   "msn150",
+   "msn214"
+  ],
+  "ene_37": [
+   "msn46"
+  ],
+  "ene_41": [
+   "msn54",
+   "msn21",
+   "msn22",
+   "msn68",
+   "msn94"
+  ],
+  "ene_31": [
+   "msn54",
+   "msn56",
+   "msn67",
+   "msn139",
+   "msn223"
+  ],
+  "ene_43": [
+   "msn35",
+   "msn110",
+   "msn79",
+   "msn142"
+  ],
+  "ene_34": [
+   "msn36",
+   "msn168"
+  ],
+  "ene_46": [
+   "msn37",
+   "msn65",
+   "msn92",
+   "msn166"
+  ],
+  "ene_40": [
+   "msn38",
+   "msn69"
+  ],
+  "ene_60": [
+   "msn50",
+   "msn239",
+   "msn60",
+   "msn85",
+   "msn86",
+   "msn131",
+   "msn165"
+  ],
+  "ene_33": [
+   "msn51",
+   "msn26",
+   "msn73"
+  ],
+  "ene_57": [
+   "msn52",
+   "msn69",
+   "msn147"
+  ],
+  "ene_73": [
+   "msn84",
+   "msn77",
+   "msn147"
+  ],
+  "ene_74": [
+   "msn84",
+   "msn77",
+   "msn147"
+  ],
+  "ene_80": [
+   "msn84",
+   "msn147",
+   "msn164"
+  ],
+  "ene_39": [
+   "msn104",
+   "msn112",
+   "msn63",
+   "msn147"
+  ],
+  "ene_69": [
+   "msn105",
+   "msn62",
+   "msn99",
+   "msn143"
+  ],
+  "ene_44": [
+   "msn109",
+   "msn110",
+   "msn117",
+   "msn118",
+   "msn79",
+   "msn142"
+  ],
+  "ene_84": [
+   "msn109",
+   "msn110",
+   "msn117",
+   "msn118",
+   "msn142"
+  ],
+  "ene_72": [
+   "msn111",
+   "msn72",
+   "msn75"
+  ],
+  "ene_79": [
+   "msn114",
+   "msn83",
+   "msn141",
+   "msn151",
+   "msn220",
+   "msn221"
+  ],
+  "ene_85": [
+   "msn116"
+  ],
+  "ene_86": [
+   "msn116",
+   "msn163"
+  ],
+  "ene_87": [
+   "msn117",
+   "msn118"
+  ],
+  "ene_77": [
+   "msn120",
+   "msn82",
+   "msn138",
+   "msn144"
+  ],
+  "ene_23": [
+   "msn24",
+   "msn27",
+   "msn138"
+  ],
+  "ene_24": [
+   "msn24",
+   "msn27",
+   "msn138"
+  ],
+  "ene_22": [
+   "msn27",
+   "msn138"
+  ],
+  "ene_32": [
+   "msn56",
+   "msn67",
+   "msn139",
+   "msn223"
+  ],
+  "ene_65": [
+   "msn57",
+   "msn98"
+  ],
+  "ene_63": [
+   "msn57"
+  ],
+  "ene_64": [
+   "msn57",
+   "msn74"
+  ],
+  "ene_68": [
+   "msn58"
+  ],
+  "ene_67": [
+   "msn58"
+  ],
+  "ene_66": [
+   "msn58"
+  ],
+  "ene_45": [
+   "msn59",
+   "msn184"
+  ],
+  "ene_59": [
+   "msn59"
+  ],
+  "ene_50": [
+   "msn61",
+   "msn87",
+   "msn140",
+   "msn215"
+  ],
+  "ene_62": [
+   "msn72",
+   "msn126"
+  ],
+  "ene_58": [
+   "msn75"
+  ],
+  "ene_75": [
+   "msn78",
+   "msn85",
+   "msn88"
+  ],
+  "ene_76": [
+   "msn80",
+   "msn88"
+  ],
+  "ene_78": [
+   "msn83",
+   "msn141",
+   "msn220",
+   "msn221"
+  ],
+  "ene_81": [
+   "msn93",
+   "msn108"
+  ],
+  "ene_70": [
+   "msn121"
+  ],
+  "ene_96": [
+   "msn133"
+  ],
+  "ene_95": [
+   "msn133"
+  ],
+  "ene_97": [
+   "msn133"
+  ],
+  "ene_98": [
+   "msn135"
+  ],
+  "ene_92": [
+   "msn141"
+  ],
+  "ene_93": [
+   "msn162",
+   "msn168"
+  ],
+  "ene_144": [
+   "msn182",
+   "msn183",
+   "msn205",
+   "msn206",
+   "msn207"
+  ],
+  "ene_145": [
+   "msn182",
+   "msn183",
+   "msn205",
+   "msn206",
+   "msn207"
+  ],
+  "ene_146": [
+   "msn184"
+  ],
+  "ene_147": [
+   "msn184"
+  ],
+  "ene_186": [
+   "msn205",
+   "msn227",
+   "msn252",
+   "msn259",
+   "msn278"
+  ],
+  "ene_187": [
+   "msn205",
+   "msn227",
+   "msn252",
+   "msn259",
+   "msn278"
+  ],
+  "ene_183": [
+   "msn206",
+   "msn229"
+  ],
+  "ene_185": [
+   "msn207",
+   "msn231"
+  ],
+  "ene_309": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_310": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_311": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_312": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_313": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_314": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_315": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_317": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_289": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_290": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_291": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_292": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_393": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_338": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_339": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_340": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_341": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_342": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_293": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_294": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_295": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_296": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_297": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_298": [
+   "msn204",
+   "msn232",
+   "msn277",
+   "msn279",
+   "msn280",
+   "msn281",
+   "msn282",
+   "msn284"
+  ],
+  "ene_181": [
+   "msn208",
+   "msn233"
+  ],
+  "ene_182": [
+   "msn209",
+   "msn235"
+  ],
+  "ene_180": [
+   "msn210",
+   "msn236"
+  ],
+  "ene_188": [
+   "msn211",
+   "msn237"
+  ],
+  "ene_189": [
+   "msn212",
+   "msn238"
+  ],
+  "ene_350": [
+   "msn252",
+   "msn259"
+  ],
+  "ene_348": [
+   "msn252",
+   "msn259"
+  ],
+  "ene_349": [
+   "msn252",
+   "msn259"
+  ],
+  "ene_356": [
+   "msn252",
+   "msn259"
+  ],
+  "ene_347": [
+   "msn252",
+   "msn259"
+  ],
+  "ene_346": [
+   "msn252",
+   "msn259"
+  ],
+  "ene_357": [
+   "msn253",
+   "msn260"
+  ],
+  "ene_345": [
+   "msn253",
+   "msn254",
+   "msn255",
+   "msn256",
+   "msn258",
+   "msn260",
+   "msn261",
+   "msn262",
+   "msn263",
+   "msn265"
+  ],
+  "ene_358": [
+   "msn253",
+   "msn260"
+  ],
+  "ene_359": [
+   "msn254",
+   "msn261"
+  ],
+  "ene_360": [
+   "msn255",
+   "msn262"
+  ],
+  "ene_361": [
+   "msn256",
+   "msn263"
+  ],
+  "ene_352": [
+   "msn257",
+   "msn264"
+  ],
+  "ene_354": [
+   "msn257",
+   "msn264"
+  ],
+  "ene_353": [
+   "msn257",
+   "msn264"
+  ],
+  "ene_351": [
+   "msn257",
+   "msn264"
+  ],
+  "ene_355": [
+   "msn257",
+   "msn264"
+  ],
+  "ene_362": [
+   "msn258",
+   "msn265"
+  ],
+  "ene_363": [
+   "msn258",
+   "msn265"
+  ],
+  "ene_108": [
+   "msn216",
+   "msn218"
+  ],
+  "ene_107": [
+   "msn216",
+   "msn218"
+  ],
+  "ene_109": [
+   "msn216",
+   "msn218"
+  ],
+  "ene_110": [
+   "msn217",
+   "msn222"
+  ],
+  "ene_112": [
+   "msn217",
+   "msn222"
+  ],
+  "ene_111": [
+   "msn217",
+   "msn222"
+  ],
+  "ene_148": [
+   "msn219"
+  ],
+  "ene_149": [
+   "msn219"
+  ],
+  "ene_115": [
+   "msn220",
+   "msn221"
+  ],
+  "ene_114": [
+   "msn221"
+  ],
+  "ene_113": [
+   "msn221"
+  ],
+  "ene_138": [
+   "msn222"
+  ],
+  "ene_139": [
+   "msn222"
+  ],
+  "ene_137": [
+   "msn222"
+  ],
+  "ene_133": [
+   "msn223"
+  ],
+  "ene_132": [
+   "msn223"
+  ],
+  "ene_131": [
+   "msn223"
+  ],
+  "ene_440": [
+   "msn274"
+  ],
+  "ene_441": [
+   "msn274"
+  ],
+  "ene_442": [
+   "msn274"
+  ],
+  "ene_443": [
+   "msn274"
+  ],
+  "ene_444": [
+   "msn274"
+  ],
+  "ene_445": [
+   "msn275"
+  ],
+  "ene_446": [
+   "msn275"
+  ],
+  "ene_447": [
+   "msn275"
+  ],
+  "ene_448": [
+   "msn276"
+  ],
+  "ene_449": [
+   "msn276"
+  ],
+  "ene_450": [
+   "msn276"
+  ],
+  "ene_454": [
+   "msn277"
+  ],
+  "ene_451": [
+   "msn277"
+  ],
+  "ene_452": [
+   "msn277"
+  ],
+  "ene_453": [
+   "msn277"
+  ],
+  "ene_455": [
+   "msn277"
+  ],
+  "ene_456": [
+   "msn278"
+  ],
+  "ene_457": [
+   "msn278"
+  ],
+  "ene_458": [
+   "msn278"
+  ],
+  "ene_459": [
+   "msn278"
+  ],
+  "ene_364": [
+   "msn282"
+  ],
+  "ene_365": [
+   "msn283"
+  ],
+  "ene_366": [
+   "msn283"
+  ],
+  "ene_472": [
+   "msn284"
+  ],
+  "ene_473": [
+   "msn284"
+  ],
+  "ene_474": [
+   "msn284"
+  ],
+  "ene_475": [
+   "msn284"
+  ],
+  "ene_526": [
+   "msn285"
+  ],
+  "ene_527": [
+   "msn286"
+  ],
+  "ene_528": [
+   "msn287"
+  ],
+  "ene_529": [
+   "msn288"
+  ],
+  "ene_530": [
+   "msn289"
+  ]
+ }
+}

@@ -1,0 +1,3753 @@
+[
+ {
+  "effect": "accuracy_increase",
+  "ns_name": "",
+  "uses": {
+   "weapon": 763,
+   "back": 34,
+   "accessory": 7
+  },
+  "now": [
+   "3.3:add_dodge_reduction"
+  ],
+  "examples": [
+   "wpn_09: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 30, \"duration\": 0, \"chance\": 100}",
+   "wpn_1070: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 20, \"duration\": 0, \"chance\": 100}",
+   "wpn_1100: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 10, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "damage_increase",
+  "ns_name": "",
+  "uses": {
+   "weapon": 137,
+   "back": 100,
+   "accessory": 26
+  },
+  "now": [
+   "3.3:add_damage_bonus",
+   "3.3:attacker_damage_bonus",
+   "3.3:damage_bonus_weapon_fix_num",
+   "3.3:dmgbonus_fix_num"
+  ],
+  "examples": [
+   "wpn_142: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 2, \"duration\": 0, \"chance\": 100}",
+   "wpn_145: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 0, \"chance\": 100}",
+   "wpn_297: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 2, \"duration\": 0, \"chance\": 50}"
+  ]
+ },
+ {
+  "effect": "damage_reduce",
+  "ns_name": "",
+  "uses": {
+   "weapon": 95,
+   "back": 135,
+   "accessory": 22
+  },
+  "now": [
+   "3.3:reduce_damage_amount",
+   "3.3:reduce_damage_bonus",
+   "3.3:reduce_damage_bonus_present"
+  ],
+  "examples": [
+   "wpn_1101: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 6, \"duration\": 0, \"chance\": 100}",
+   "wpn_126: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 0, \"chance\": 100}",
+   "wpn_905: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 25, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "bleeding",
+  "ns_name": "Bleeding",
+  "uses": {
+   "skill": 38,
+   "weapon": 1,
+   "pet": 51,
+   "enemy": 138
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Strike Charge: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 2, \"chance\": 100}",
+   "Chaos Spinning Kick: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Death Scythe: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 30, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "hp_recover",
+  "ns_name": "",
+  "uses": {
+   "weapon": 103,
+   "back": 95,
+   "accessory": 26
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_1101: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 2, \"duration\": 0, \"chance\": 100}",
+   "wpn_910: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 10, \"duration\": 0, \"chance\": 100}",
+   "wpn_911: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 20, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "stun",
+  "ns_name": "Stun",
+  "uses": {
+   "skill": 37,
+   "weapon": 1,
+   "back": 1,
+   "pet": 51,
+   "enemy": 122
+  },
+  "now": [
+   "ns:3.3=stun"
+  ],
+  "examples": [
+   "Kinjutsu: Jingle Bell: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Birthday Cake: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Birthday Cake Upgrade: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "disperse",
+  "ns_name": "Disperse",
+  "uses": {
+   "skill": 39,
+   "weapon": 29,
+   "pet": 34,
+   "enemy": 91
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Palm of Repression: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 1, \"chance\": 100}",
+   "Kinjutsu: Turtle Wave: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 1, \"chance\": 100}",
+   "Kinjutsu: Kadomatsu Blast: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 1, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "weaken",
+  "ns_name": "Weaken",
+  "uses": {
+   "skill": 35,
+   "weapon": 12,
+   "pet": 25,
+   "enemy": 81
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Power Fist: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Rising Snow Dragon Rush: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 3, \"chance\": 100}",
+   "Kinjutsu: Long Leg Kick: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 30, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "max_hp_increase",
+  "ns_name": "",
+  "uses": {
+   "weapon": 52,
+   "back": 76,
+   "accessory": 18
+  },
+  "now": [
+   "3.3:effect_max_hp",
+   "3.3:effect_max_hp_fix_num",
+   "3.3:effect_max_hp_present"
+  ],
+  "examples": [
+   "wpn_1109: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 315, \"duration\": 0, \"chance\": 100}",
+   "wpn_1071: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 400, \"duration\": 0, \"chance\": 100}",
+   "wpn_1118: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 500, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "insta_reduce_max_hp",
+  "ns_name": "",
+  "uses": {
+   "skill": 67,
+   "weapon": 41,
+   "pet": 5,
+   "enemy": 24
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Advanced Phantom Impulse: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 0, \"chance\": 100}",
+   "Strike of Aura Kick: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 0, \"chance\": 10}",
+   "Kinjutsu: Sarong Strike: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 8, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "purify_increase",
+  "ns_name": "",
+  "uses": {
+   "weapon": 45,
+   "back": 72,
+   "accessory": 19
+  },
+  "now": [
+   "3.3:add_purify_chance"
+  ],
+  "examples": [
+   "wpn_138: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 5, \"duration\": 0, \"chance\": 100}",
+   "wpn_337: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 5, \"duration\": 0, \"chance\": 100}",
+   "wpn_973: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 2, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "burn",
+  "ns_name": "Burn",
+  "uses": {
+   "skill": 20,
+   "weapon": 47,
+   "enemy": 61
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Explosive Fire Bomb: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 4, \"duration\": 3, \"chance\": 100}",
+   "Kinjutsu: Wild Shot: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 4, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Phoenix Shoot: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "blind",
+  "ns_name": "Blind",
+  "uses": {
+   "skill": 14,
+   "weapon": 17,
+   "pet": 18,
+   "enemy": 69
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Black Surprise: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 40, \"duration\": 2, \"chance\": 100}",
+   "Smoke Screen Attack: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Santa's Bomb: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 4, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "restriction",
+  "ns_name": "Restriction",
+  "uses": {
+   "skill": 12,
+   "weapon": 1,
+   "pet": 27,
+   "enemy": 75
+  },
+  "now": [
+   "ns:3.3=bundle"
+  ],
+  "examples": [
+   "Kinjutsu: Advanced Bijuu Bomb Plus: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 3, \"chance\": 100}",
+   "Chain of Binding: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 3, \"chance\": 100}",
+   "Kinjutsu: Cepot Nightmare: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "chaos",
+  "ns_name": "Chaos",
+  "uses": {
+   "skill": 35,
+   "weapon": 8,
+   "pet": 29,
+   "enemy": 40
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Baku Shinjutsu: {\"target\": \"enemy\", \"calc_type\": \"number\", \"amount\": 0, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Fiery Kick: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 1, \"chance\": 100}",
+   "Kinjutsu: Black Humor: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "dodge_increase",
+  "ns_name": "",
+  "uses": {
+   "weapon": 36,
+   "back": 62,
+   "accessory": 13
+  },
+  "now": [
+   "3.3:add_dodge_random"
+  ],
+  "examples": [
+   "wpn_1100: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 8, \"duration\": 0, \"chance\": 100}",
+   "wpn_125: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 5, \"duration\": 0, \"chance\": 100}",
+   "wpn_181: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 4, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "internal_injury",
+  "ns_name": "Internal Injury",
+  "uses": {
+   "skill": 34,
+   "weapon": 4,
+   "pet": 15,
+   "enemy": 55
+  },
+  "now": [
+   "ns:3.3=battle_internal_injury"
+  ],
+  "examples": [
+   "Strike Charge: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Phantom Cyclone Kick: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Blizzard: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "agility_increase",
+  "ns_name": "",
+  "uses": {
+   "weapon": 22,
+   "back": 66,
+   "accessory": 9
+  },
+  "now": [
+   "3.3:effect_agility"
+  ],
+  "examples": [
+   "wpn_1482: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 1, \"duration\": 0, \"chance\": 100}",
+   "wpn_1489: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 1, \"duration\": 0, \"chance\": 100}",
+   "wpn_1124: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 1, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "critical_increase",
+  "ns_name": "",
+  "uses": {
+   "weapon": 48,
+   "back": 43,
+   "accessory": 5
+  },
+  "now": [
+   "3.3:add_critical_chance"
+  ],
+  "examples": [
+   "wpn_1104: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 10, \"duration\": 0, \"chance\": 100}",
+   "wpn_1105: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 7, \"duration\": 0, \"chance\": 100}",
+   "wpn_1106: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 5, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "power_up",
+  "ns_name": "Strengthen",
+  "uses": {
+   "skill": 17,
+   "weapon": 7,
+   "pet": 22,
+   "enemy": 48
+  },
+  "now": [
+   "3.3:attacker_damage_bonus",
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Advanced Phantom Impulse: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 5, \"chance\": 100}",
+   "Kinjutsu: Double Thwack: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 3, \"chance\": 100}",
+   "Kinjutsu: Drunken Pirate: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 50, \"duration\": 99, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "protection",
+  "ns_name": "Protection",
+  "uses": {
+   "skill": 16,
+   "weapon": 5,
+   "pet": 19,
+   "enemy": 51
+  },
+  "now": [
+   "3.3:attacker_damage_reduction",
+   "ns:rule"
+  ],
+  "examples": [
+   "Protection of Prayer: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Spirit of Independence: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Roar of Time: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 75, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "hp_cp_recover",
+  "ns_name": "",
+  "uses": {
+   "weapon": 22,
+   "back": 44,
+   "accessory": 22
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_1108: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 4, \"duration\": 0, \"chance\": 100}",
+   "wpn_1435: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 8, \"duration\": 0, \"chance\": 100}",
+   "wpn_1337: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "max_cp_increase",
+  "ns_name": "",
+  "uses": {
+   "weapon": 29,
+   "back": 48,
+   "accessory": 10
+  },
+  "now": [
+   "3.3:effect_max_cp",
+   "3.3:effect_max_cp_present"
+  ],
+  "examples": [
+   "wpn_1071: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 500, \"duration\": 0, \"chance\": 100}",
+   "wpn_1118: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 300, \"duration\": 0, \"chance\": 100}",
+   "wpn_939: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 4, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "poison",
+  "ns_name": "Poison",
+  "uses": {
+   "skill": 7,
+   "weapon": 37,
+   "pet": 10,
+   "enemy": 25
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Thousand Cherry Wave: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Bat Night Strike: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Mummy Summoning: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "cp_recover",
+  "ns_name": "",
+  "uses": {
+   "weapon": 31,
+   "back": 36,
+   "accessory": 6
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_335: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 8, \"duration\": 0, \"chance\": 100}",
+   "wpn_966: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 6, \"duration\": 0, \"chance\": 100}",
+   "wpn_897: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 75, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "regeneration",
+  "ns_name": "Regeneration",
+  "uses": {
+   "pet": 19,
+   "enemy": 48
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_zaearth: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 3}",
+   "pet_panda: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 4, \"duration\": 2}",
+   "pet_katsura: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 2, \"duration\": 3}"
+  ]
+ },
+ {
+  "effect": "insta_reduce_max_cp",
+  "ns_name": "",
+  "uses": {
+   "skill": 19,
+   "weapon": 25,
+   "enemy": 17
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Killer Slash: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 0, \"chance\": 100}",
+   "Anti-Magic: Black Meteorite: {\"target\": \"enemy\", \"calc_type\": \"number\", \"amount\": 1500, \"duration\": 0, \"chance\": 100}",
+   "Kinjutsu: Water Combo Strike: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "debuff_resist",
+  "ns_name": "Debuff Resist",
+  "uses": {
+   "skill": 16,
+   "pet": 19,
+   "enemy": 22
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Protection of Prayer: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 0, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Pirate King's Blessing: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 2, \"chance\": 100}",
+   "Summoning: Glided Blue Aura Blessing: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "inflict_bleeding",
+  "ns_name": "",
+  "uses": {
+   "weapon": 57
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_139: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 1, \"chance\": 60}",
+   "wpn_308: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 2, \"chance\": 65}",
+   "wpn_611: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 2, \"chance\": 65}"
+  ]
+ },
+ {
+  "effect": "slow",
+  "ns_name": "Reduce Agility",
+  "uses": {
+   "skill": 20,
+   "weapon": 4,
+   "pet": 7,
+   "enemy": 20
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Power Fist: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Rising Snow Dragon Rush: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 3, \"chance\": 100}",
+   "Kinjutsu: Power Blaster: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "disorient",
+  "ns_name": "Disoriented",
+  "uses": {
+   "skill": 29,
+   "pet": 15,
+   "enemy": 4
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Energy Snowball Attack: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 4, \"chance\": 100}",
+   "Kinjutsu: Parrot Strike: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 2, \"chance\": 100}",
+   "Independence Renewal 1945: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "burning",
+  "ns_name": "Burning",
+  "uses": {
+   "skill": 7,
+   "weapon": 16,
+   "pet": 1,
+   "enemy": 23
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Pumpkin Bomb: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Isotakeru Spear Combo: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 3, \"duration\": 2, \"chance\": 100}",
+   "Summoning: Advanced Batarizord's Revenge: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 12, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "numb",
+  "ns_name": "Numb",
+  "uses": {
+   "skill": 16,
+   "weapon": 7,
+   "pet": 10,
+   "enemy": 13
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Pirate Sack Attack: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Violent Rending: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 40, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Super Violent Rending: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "heal",
+  "ns_name": "",
+  "uses": {
+   "skill": 18,
+   "enemy": 27
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Summoning: Steel Aura Blessing: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 30, \"duration\": 0, \"chance\": 100}",
+   "Kinjutsu: Blessing Lantern: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 500, \"duration\": 0, \"chance\": 100}",
+   "Kinjutsu: Great Blessing of Lantern: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 25, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "pet_burn",
+  "ns_name": "Burn",
+  "uses": {
+   "pet": 34,
+   "enemy": 9
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_jyubi: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 3, \"duration\": 4}",
+   "pet_kyubi: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 2, \"duration\": 2}",
+   "pet_tomaru: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 2, \"duration\": 3}"
+  ]
+ },
+ {
+  "effect": "reduce_hp",
+  "ns_name": "Reduce HP",
+  "uses": {
+   "skill": 19,
+   "weapon": 11,
+   "pet": 8
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Pandoras Box: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 1, \"duration\": 5, \"chance\": 100}",
+   "Kinjutsu: Advance Pandoras Box: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 2, \"duration\": 3, \"chance\": 100}",
+   "Kinjutsu: Extreme Pandoras Box: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 3, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "debuff_clear",
+  "ns_name": "Debuff Clear",
+  "uses": {
+   "pet": 21,
+   "enemy": 17
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_yamaru: {\"target\": \"master\", \"calc_type\": \"number\", \"amount\": 0, \"duration\": 0}",
+   "pet_shikigami: {\"target\": \"master\", \"calc_type\": \"number\", \"amount\": 0, \"duration\": 0}",
+   "pet_panda: {\"target\": \"master\", \"calc_type\": \"number\", \"amount\": 0, \"duration\": 0}"
+  ]
+ },
+ {
+  "effect": "combustion_increase",
+  "ns_name": "",
+  "uses": {
+   "weapon": 10,
+   "back": 21,
+   "accessory": 5
+  },
+  "now": [
+   "3.3:add_combustion_chance"
+  ],
+  "examples": [
+   "wpn_406: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 1, \"duration\": 0, \"chance\": 100}",
+   "wpn_1127: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 25, \"duration\": 0, \"chance\": 100}",
+   "wpn_2036: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 5, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "instant_reduce_cp",
+  "ns_name": "",
+  "uses": {
+   "back": 1,
+   "pet": 18,
+   "enemy": 17
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "back_8019: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 8, \"duration\": 0, \"chance\": 100}",
+   "pet_suzu: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"duration\": 0}",
+   "pet_ponpoco: {\"target\": \"enemy\", \"calc_type\": \"percent\"}"
+  ]
+ },
+ {
+  "effect": "frozen",
+  "ns_name": "Frozen",
+  "uses": {
+   "skill": 8,
+   "weapon": 14,
+   "pet": 9,
+   "enemy": 4
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Art of Snowman: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 80, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu : Snowflake Illusion: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 80, \"duration\": 4, \"chance\": 100}",
+   "Kinjutsu: Blizzard: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 80, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "reflexes",
+  "ns_name": "Flexible",
+  "uses": {
+   "skill": 6,
+   "enemy": 29
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Summoning: Cahaya Ilahi: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 75, \"duration\": 6, \"chance\": 100}",
+   "The Third Principle: Sacred Forest: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 35, \"duration\": 3, \"chance\": 100}",
+   "Kinjutsu: Wood Dragon Authority: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 65, \"duration\": 5, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "purify",
+  "ns_name": "Purify",
+  "uses": {
+   "skill": 33,
+   "enemy": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Scatter Sakura: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 0, \"duration\": 1, \"chance\": 100}",
+   "Kinjutsu: Kinjutsu: Fire Phoenix Breath II: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 0, \"duration\": 1, \"chance\": 100}",
+   "Kinjutsu: Advanced Shark Refresh: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 0, \"duration\": 1, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "attention",
+  "ns_name": "Attention",
+  "uses": {
+   "skill": 4,
+   "pet": 15,
+   "enemy": 14
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Scatter Sakura: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 1, \"chance\": 100}",
+   "Kinjutsu: Kinjutsu: Fire Phoenix Breath II: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 45, \"duration\": 4, \"chance\": 100}",
+   "Kinjutsu: Wood Dragon Authority: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 25, \"duration\": 5, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "dismantle",
+  "ns_name": "Dismantle",
+  "uses": {
+   "skill": 2,
+   "weapon": 2,
+   "pet": 6,
+   "enemy": 21
+  },
+  "now": [
+   "ns:3.3=dismantle"
+  ],
+  "examples": [
+   "Kinjutsu: Divine Earth Attack: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 2, \"chance\": 100}",
+   "S22 Kinjutsu: Advance Muscle Front Beheading: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 5, \"chance\": 100}",
+   "wpn_2080: {\"target\": \"enemy\", \"calc_type\": \"number\", \"amount\": 0, \"duration\": 2, \"chance\": 30}"
+  ]
+ },
+ {
+  "effect": "prison",
+  "ns_name": "Prison",
+  "uses": {
+   "skill": 5,
+   "pet": 4,
+   "enemy": 20
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Justice Crash: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 7, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Big Treant: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 7, \"duration\": 2, \"chance\": 100}",
+   "Summoning: Black Turtle Water Cannon: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "pet_frenzy",
+  "ns_name": "Frenzy",
+  "uses": {
+   "pet": 20,
+   "enemy": 9
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_kyubi: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 4}",
+   "pet_easa: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 3}",
+   "pet_moyai: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 5}"
+  ]
+ },
+ {
+  "effect": "instant_reduce_hp",
+  "ns_name": "",
+  "uses": {
+   "skill": 3,
+   "pet": 24
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Rabbit Nightmare: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 0, \"chance\": 100}",
+   "Kinjutsu: Advanced Rabbit Nightmare: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 12, \"duration\": 0, \"chance\": 100}",
+   "Kinjutsu: Paralyze Shoot: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "concentration",
+  "ns_name": "Concentration",
+  "uses": {
+   "skill": 4,
+   "weapon": 1,
+   "pet": 3,
+   "enemy": 17
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Dark Curse Lightning Ceremony: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 30, \"duration\": 3, \"chance\": 100}",
+   "Kinjutsu: Dragon Whirlwind Power (Limited): {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 80, \"duration\": 5, \"chance\": 100}",
+   "Kinjutsu: Lucky Horse Blessing: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "bloodfeed_attack",
+  "ns_name": "",
+  "uses": {
+   "weapon": 25
+  },
+  "now": [
+   "3.3:blood_feed"
+  ],
+  "examples": [
+   "wpn_285: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 1, \"chance\": 20}",
+   "wpn_801: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 1, \"chance\": 40}",
+   "wpn_1045: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 1, \"chance\": 50}"
+  ]
+ },
+ {
+  "effect": "absorb_hp_attacker",
+  "ns_name": "",
+  "uses": {
+   "back": 22,
+   "accessory": 3
+  },
+  "now": [
+   "3.3:absorb_attacker_hp_present"
+  ],
+  "examples": [
+   "back_556: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 3, \"duration\": 0, \"chance\": 10}",
+   "back_504: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 2, \"duration\": 0, \"chance\": 50}",
+   "back_426: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 3, \"duration\": 0, \"chance\": 12}"
+  ]
+ },
+ {
+  "effect": "mortal",
+  "ns_name": "",
+  "uses": {
+   "weapon": 14,
+   "back": 7,
+   "accessory": 3
+  },
+  "now": [
+   "3.3:attacker_critical_damage_bonus",
+   "3.3:cri_dmg_bonus_wpn_fix_num"
+  ],
+  "examples": [
+   "wpn_774: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 8, \"duration\": 0, \"chance\": 100}",
+   "wpn_1316: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 8, \"duration\": 0, \"chance\": 100}",
+   "wpn_828: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 115, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "hp_recover_with_attack",
+  "ns_name": "",
+  "uses": {
+   "weapon": 23,
+   "back": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_917: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 40, \"duration\": 0, \"chance\": 100}",
+   "wpn_119: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 20, \"duration\": 0, \"chance\": 100}",
+   "wpn_179: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 25, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "cp_shield_weapon",
+  "ns_name": "",
+  "uses": {
+   "weapon": 24
+  },
+  "now": [
+   "3.3:weapon_mana_shield"
+  ],
+  "examples": [
+   "wpn_1025: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 1, \"chance\": 100}",
+   "wpn_1029: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 1, \"chance\": 100}",
+   "wpn_1153: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 22, \"duration\": 1, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "ignore_dodge",
+  "ns_name": "",
+  "uses": {
+   "weapon": 3,
+   "back": 19,
+   "accessory": 2
+  },
+  "now": [
+   "3.3:add_dodge_reduction"
+  ],
+  "examples": [
+   "wpn_1155: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 15, \"duration\": 0, \"chance\": 30}",
+   "wpn_2154: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 8, \"duration\": 0, \"chance\": 100}",
+   "wpn_8057: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 50, \"duration\": 0, \"chance\": 20}"
+  ]
+ },
+ {
+  "effect": "serene_mind",
+  "ns_name": "Serene Mind",
+  "uses": {
+   "skill": 2,
+   "pet": 11,
+   "enemy": 10
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Full Hypnosis: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 3, \"chance\": 100}",
+   "S14 Kinjutsu: Advance Meridian Breakthrough: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 4, \"chance\": 100}",
+   "pet_easa: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 1}"
+  ]
+ },
+ {
+  "effect": "cp_drain",
+  "ns_name": "",
+  "uses": {
+   "skill": 8,
+   "enemy": 13
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Kyunoki's Falling Omen: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 25, \"duration\": 0, \"chance\": 100}",
+   "Kinjutsu: Earthshatter Twin Cleave: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 85, \"duration\": 0, \"chance\": 100}",
+   "S18 Kinjutsu: Shadow of Nightmare: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 25, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "muddy",
+  "ns_name": "Muddy",
+  "uses": {
+   "skill": 18,
+   "pet": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Anchor Slam: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Surfing Slam: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 3, \"chance\": 100}",
+   "Splash Throw: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "meridian_seal",
+  "ns_name": "Meridian Seal",
+  "uses": {
+   "skill": 10,
+   "pet": 5,
+   "enemy": 5
+  },
+  "now": [
+   "ns:3.3=meridians_seal"
+  ],
+  "examples": [
+   "Summoning: Stealth Backslash: {\"target\": \"enemy\", \"calc_type\": \"number\", \"amount\": 0, \"duration\": 3, \"chance\": 100}",
+   "Kinjutsu: Dark Seismic Seal: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 3, \"chance\": 100}",
+   "Kinjutsu: Leaf of Hope: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "kill_instant_under",
+  "ns_name": "",
+  "uses": {
+   "weapon": 20
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_332: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 0, \"chance\": 100}",
+   "wpn_862: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 0, \"chance\": 100}",
+   "wpn_1026: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "negate",
+  "ns_name": "Buff Negate",
+  "uses": {
+   "skill": 3,
+   "enemy": 16
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Hazard Barrage: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Horn of Justice Combo: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Mechbuser Blast: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 1, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "strengthen",
+  "ns_name": "Strengthen",
+  "uses": {
+   "enemy": 19
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "ene_515: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 40, \"duration\": 3}",
+   "ene_423: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 40, \"duration\": 10}",
+   "ene_341: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 65, \"duration\": 4}"
+  ]
+ },
+ {
+  "effect": "guard",
+  "ns_name": "Guard",
+  "uses": {
+   "pet": 18
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_jyubi: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 3}",
+   "pet_suki: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 1}",
+   "pet_tomaru: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 2}"
+  ]
+ },
+ {
+  "effect": "energize",
+  "ns_name": "Energize",
+  "uses": {
+   "skill": 5,
+   "pet": 9,
+   "enemy": 3
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Crystal Clear Ball: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 5, \"chance\": 100}",
+   "Kinjutsu: All-Powerful Mode: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 9, \"duration\": 900, \"chance\": 100}",
+   "Kinjutsu: Orient Blast Strike: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 25, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "block_damage",
+  "ns_name": "",
+  "uses": {
+   "weapon": 6,
+   "back": 6,
+   "accessory": 5
+  },
+  "now": [
+   "3.3:backitem_guard",
+   "3.3:weapon_full_guard"
+  ],
+  "examples": [
+   "wpn_981: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 10, \"duration\": 0, \"chance\": 100}",
+   "wpn_8009: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 25, \"duration\": 0, \"chance\": 100}",
+   "wpn_8036: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 8, \"duration\": 0}"
+  ]
+ },
+ {
+  "effect": "pet_heal",
+  "ns_name": "",
+  "uses": {
+   "pet": 17
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_yamaru: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 0}",
+   "pet_easterrokubi: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 8}",
+   "pet_demideer: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 50}"
+  ]
+ },
+ {
+  "effect": "inflict_burn",
+  "ns_name": "",
+  "uses": {
+   "weapon": 16
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_1115: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 1, \"duration\": 2, \"chance\": 100}",
+   "wpn_1270: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 3, \"duration\": 1, \"chance\": 100}",
+   "wpn_1527: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 1, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "increase_reactive",
+  "ns_name": "",
+  "uses": {
+   "weapon": 8,
+   "back": 5,
+   "accessory": 3
+  },
+  "now": [
+   "3.3:add_feedback_chance"
+  ],
+  "examples": [
+   "wpn_150: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 5, \"duration\": 0, \"chance\": 100}",
+   "wpn_836: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 3, \"duration\": 0, \"chance\": 100}",
+   "wpn_837: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 5, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "darkness",
+  "ns_name": "Darkness",
+  "uses": {
+   "skill": 9,
+   "weapon": 6
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Festive Shock: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 3, \"chance\": 100}",
+   "Kinjutsu: Darkness Binding: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 60, \"duration\": 2, \"chance\": 100}",
+   "The Second Principle: Chain of Darkness: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 70, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "cp_recover_with_attack",
+  "ns_name": "",
+  "uses": {
+   "weapon": 11,
+   "back": 4
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_131: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 30, \"duration\": 0, \"chance\": 100}",
+   "wpn_136: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 40, \"duration\": 0, \"chance\": 100}",
+   "wpn_299: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 75, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "convert_damage_taken_hp",
+  "ns_name": "",
+  "uses": {
+   "back": 15
+  },
+  "now": [
+   "3.3:convert_fulldmg_to_hp"
+  ],
+  "examples": [
+   "back_601: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 0, \"chance\": 5}",
+   "back_54: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 7, \"duration\": 0, \"chance\": 7}",
+   "back_667: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 8, \"duration\": 0, \"chance\": 8}"
+  ]
+ },
+ {
+  "effect": "blaze",
+  "ns_name": "Blaze",
+  "uses": {
+   "skill": 7,
+   "weapon": 2,
+   "pet": 2,
+   "enemy": 3
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Heavenly Illumination: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 4, \"chance\": 100}",
+   "Kinjutsu: Long Arm Punch: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 3, \"duration\": 5, \"chance\": 100}",
+   "Kinjutsu: Garuda Blessing: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "flaming",
+  "ns_name": "Flaming",
+  "uses": {
+   "skill": 5,
+   "pet": 2,
+   "enemy": 7
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Pale Fire Crash: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 6, \"duration\": 2, \"chance\": 100}",
+   "Noroiji: Love Beam: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 12, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Hikiebi: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 1, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "freeze_attacker",
+  "ns_name": "",
+  "uses": {
+   "back": 11,
+   "accessory": 3
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "back_75: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 80, \"duration\": 1, \"chance\": 4}",
+   "back_494: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 80, \"duration\": 1, \"chance\": 8}",
+   "back_547: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 80, \"duration\": 3, \"chance\": 5}"
+  ]
+ },
+ {
+  "effect": "restrict_attacker",
+  "ns_name": "",
+  "uses": {
+   "back": 9,
+   "accessory": 5
+  },
+  "now": [
+   "ns:3.3=bundle"
+  ],
+  "examples": [
+   "back_537: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 1, \"chance\": 15}",
+   "back_556: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 1, \"chance\": 10}",
+   "back_2012: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 1, \"chance\": 50}"
+  ]
+ },
+ {
+  "effect": "reduce_cp_consumption_prc",
+  "ns_name": "",
+  "uses": {
+   "weapon": 8,
+   "back": 3,
+   "accessory": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_991: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 0, \"chance\": 10}",
+   "wpn_1034: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 12, \"duration\": 0, \"chance\": 12}",
+   "wpn_4027: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 0, \"chance\": 15}"
+  ]
+ },
+ {
+  "effect": "fear",
+  "ns_name": "Fear",
+  "uses": {
+   "skill": 2,
+   "enemy": 10
+  },
+  "now": [
+   "ns:3.3=fear"
+  ],
+  "examples": [
+   "Kinjutsu: Marble Strike: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Ghost Howl: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 2, \"chance\": 100}",
+   "ene_84: {\"target\": \"enemy\", \"calc_type\": \"number\", \"duration\": 2}"
+  ]
+ },
+ {
+  "effect": "reduceCP",
+  "ns_name": "CP Reduce",
+  "uses": {
+   "skill": 1,
+   "weapon": 5,
+   "enemy": 6
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Advanced Water Bunny Transformation: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"duration\": 3, \"chance\": 100}",
+   "wpn_2052: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"duration\": 1, \"chance\": 100}",
+   "wpn_2138: {\"target\": \"enemy\", \"calc_type\": \"number\", \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "absorb_damage_to_cp",
+  "ns_name": "",
+  "uses": {
+   "weapon": 7,
+   "back": 4,
+   "accessory": 1
+  },
+  "now": [
+   "3.3:recieve_damage_cp"
+  ],
+  "examples": [
+   "wpn_1143: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 60, \"duration\": 0, \"chance\": 100}",
+   "wpn_289: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 40, \"duration\": 0, \"chance\": 100}",
+   "wpn_4023: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "recover_hp_debuff",
+  "ns_name": "",
+  "uses": {
+   "weapon": 10,
+   "back": 1,
+   "accessory": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_1128: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 0, \"chance\": 100}",
+   "wpn_980: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 3, \"duration\": 0, \"chance\": 100}",
+   "wpn_1099: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 7, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "pet_hp_drain",
+  "ns_name": "",
+  "uses": {
+   "pet": 12
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_jyubi: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 8}",
+   "pet_yamaru: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 0}",
+   "pet_takoyakimaster: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 4}"
+  ]
+ },
+ {
+  "effect": "drain_hp_with_attack",
+  "ns_name": "",
+  "uses": {
+   "weapon": 11
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_1487: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 1, \"duration\": 1, \"chance\": 100}",
+   "wpn_1685: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 1, \"duration\": 0, \"chance\": 100}",
+   "wpn_2176: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 2, \"duration\": 1, \"chance\": 80}"
+  ]
+ },
+ {
+  "effect": "insta_reduce_max_hpcp",
+  "ns_name": "",
+  "uses": {
+   "pet": 11
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_easterrokubi: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10}",
+   "pet_whitehand: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 1}",
+   "pet_littlebimbo: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 8, \"duration\": 1}"
+  ]
+ },
+ {
+  "effect": "inflict_restriction",
+  "ns_name": "",
+  "uses": {
+   "weapon": 10
+  },
+  "now": [
+   "ns:3.3=bundle"
+  ],
+  "examples": [
+   "wpn_1109: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 1, \"chance\": 15}",
+   "wpn_1093: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 1, \"chance\": 15}",
+   "wpn_1498: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 1, \"chance\": 12}"
+  ]
+ },
+ {
+  "effect": "inflict_weaken",
+  "ns_name": "",
+  "uses": {
+   "weapon": 10
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_1525: {\"target\": \"enemy\", \"calc_type\": \"number\", \"amount\": 250, \"duration\": 1, \"chance\": 100}",
+   "wpn_852: {\"target\": \"enemy\", \"calc_type\": \"number\", \"amount\": 55, \"duration\": 2, \"chance\": 100}",
+   "wpn_853: {\"target\": \"enemy\", \"calc_type\": \"number\", \"amount\": 126, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "inflict_numb",
+  "ns_name": "",
+  "uses": {
+   "weapon": 10
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_2098: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 2, \"chance\": 100}",
+   "wpn_2318: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 30, \"duration\": 1, \"chance\": 100}",
+   "wpn_4009: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "bleeding_attacker",
+  "ns_name": "",
+  "uses": {
+   "weapon": 5,
+   "back": 4,
+   "accessory": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_4021: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 3, \"chance\": 100}",
+   "wpn_6032: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 35, \"duration\": 3, \"chance\": 100}",
+   "wpn_6044: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 45, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "burn_attacker",
+  "ns_name": "",
+  "uses": {
+   "weapon": 1,
+   "back": 8,
+   "accessory": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_8006: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 7, \"duration\": 3, \"chance\": 50}",
+   "back_686: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 3, \"duration\": 2, \"chance\": 30}",
+   "back_2079: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 3, \"duration\": 2, \"chance\": 50}"
+  ]
+ },
+ {
+  "effect": "increase_hp_charge",
+  "ns_name": "",
+  "uses": {
+   "back": 10
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "back_795: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 0, \"chance\": 100}",
+   "back_385: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 3, \"duration\": 0, \"chance\": 100}",
+   "back_476: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 3, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "lightning_armor",
+  "ns_name": "Lightning Armor",
+  "uses": {
+   "skill": 1,
+   "pet": 7,
+   "enemy": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Sakura Strength: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 3, \"chance\": 100}",
+   "pet_raita: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 2}",
+   "pet_sanbi: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 25, \"duration\": 2}"
+  ]
+ },
+ {
+  "effect": "blind_attacker",
+  "ns_name": "",
+  "uses": {
+   "weapon": 5,
+   "back": 4
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_1157: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 18, \"duration\": 1, \"chance\": 100}",
+   "wpn_1120: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 2, \"chance\": 100}",
+   "wpn_1185: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 12, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "reduce_cd",
+  "ns_name": "Reduce Cooldown",
+  "uses": {
+   "weapon": 9
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_1120: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 1, \"duration\": 0, \"chance\": 100}",
+   "wpn_2072: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 1, \"duration\": 0, \"chance\": 100}",
+   "wpn_2073: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 1, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "recover_hp_after_purify",
+  "ns_name": "",
+  "uses": {
+   "weapon": 5,
+   "back": 3,
+   "accessory": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_2161: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 12, \"duration\": 0, \"chance\": 100}",
+   "wpn_2366: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 8, \"duration\": 0, \"chance\": 100}",
+   "wpn_2425: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 8, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "increase_cp_charge",
+  "ns_name": "",
+  "uses": {
+   "back": 8,
+   "accessory": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "back_55: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 5, \"duration\": 0, \"chance\": 100}",
+   "back_72: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 0, \"chance\": 100}",
+   "back_495: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "charge_disable",
+  "ns_name": "Charge Disabled",
+  "uses": {
+   "skill": 4,
+   "pet": 3,
+   "enemy": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Angry Strike: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 0, \"duration\": 3, \"chance\": 100}",
+   "Kinjutsu: Sakura Pinpoint Smash: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 0, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Advanced Sakura Pinpoint Smash: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 0, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "recover_hp_by_cp_cost",
+  "ns_name": "",
+  "uses": {
+   "weapon": 8
+  },
+  "now": [
+   "3.3:cp_consume_to_hp"
+  ],
+  "examples": [
+   "wpn_151: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 0, \"chance\": 100}",
+   "wpn_1200: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 0, \"chance\": 100}",
+   "wpn_1121: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 45, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "guard_below_hp",
+  "ns_name": "",
+  "uses": {
+   "weapon": 5,
+   "back": 2,
+   "accessory": 1
+  },
+  "now": [
+   "3.3:guard_below_damage"
+  ],
+  "examples": [
+   "wpn_1340: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 45, \"duration\": 0, \"chance\": 15}",
+   "wpn_1528: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 20, \"duration\": 0, \"chance\": 10}",
+   "wpn_1044: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 50, \"duration\": 0, \"chance\": 12}"
+  ]
+ },
+ {
+  "effect": "dodge_damage_bonus",
+  "ns_name": "",
+  "uses": {
+   "weapon": 8
+  },
+  "now": [
+   "3.3:dodge_success_damage_bonus"
+  ],
+  "examples": [
+   "wpn_1343: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 1, \"chance\": 100}",
+   "wpn_1036: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 25, \"duration\": 1, \"chance\": 100}",
+   "wpn_2343: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 35, \"duration\": 1, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "attribute_change",
+  "ns_name": "",
+  "uses": {
+   "weapon": 5,
+   "back": 3
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_1483: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 40, \"duration\": 1, \"chance\": 20}",
+   "wpn_1490: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 45, \"duration\": 1, \"chance\": 25}",
+   "wpn_8016: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 30, \"duration\": 2, \"chance\": 80}"
+  ]
+ },
+ {
+  "effect": "rewind",
+  "ns_name": "",
+  "uses": {
+   "weapon": 5,
+   "back": 2,
+   "accessory": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_4038: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 1, \"duration\": 0, \"chance\": 25}",
+   "wpn_8014: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 1, \"duration\": 0, \"chance\": 35}",
+   "wpn_8039: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 1, \"duration\": 0, \"chance\": 35}"
+  ]
+ },
+ {
+  "effect": "immune_burn",
+  "ns_name": "",
+  "uses": {
+   "back": 8
+  },
+  "now": [
+   "3.3:burn_protection"
+  ],
+  "examples": [
+   "back_71: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 0, \"chance\": 100}",
+   "back_686: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 0, \"chance\": 90}",
+   "back_2177: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "cp_cost",
+  "ns_name": "+ CP Consumption",
+  "uses": {
+   "skill": 7
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Golden Woven Clew: {\"target\": \"enemy\", \"calc_type\": \"added_percent\", \"amount\": 40, \"duration\": 3, \"chance\": 100}",
+   "Kinjutsu: Woven Clew: {\"target\": \"enemy\", \"calc_type\": \"added_percent\", \"amount\": 40, \"duration\": 1, \"chance\": 100}",
+   "Kinjutsu: Vorpal Strike: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 2, \"duration\": 2, \"chance\": 50}"
+  ]
+ },
+ {
+  "effect": "regenHP",
+  "ns_name": "Regeneration",
+  "uses": {
+   "skill": 7
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Zam Zam Miracle: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 500, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Ultimate Bleesing of Lantern: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 750, \"duration\": 3, \"chance\": 100}",
+   "The Third Principle: Sacred Forest: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 650, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "increase_agility",
+  "ns_name": "Agility Increase",
+  "uses": {
+   "skill": 6,
+   "pet": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Blessing of the Inquisitor: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 3, \"chance\": 100}",
+   "Kinjutsu: Overwhelm Aura: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 30, \"duration\": 3, \"chance\": 100}",
+   "Kinjutsu: Hazard Sense: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "reduce_hp_cp",
+  "ns_name": "Reduce HP & CP",
+  "uses": {
+   "skill": 4,
+   "enemy": 3
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Become Ashes: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 2, \"chance\": 100}",
+   "Storm Style: Dark Red Thunder: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 5, \"chance\": 100}",
+   "Kinjutsu: Garuda Flock Attack: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 8, \"duration\": 8, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "dark_curse",
+  "ns_name": "Dark Curse",
+  "uses": {
+   "skill": 1,
+   "weapon": 2,
+   "enemy": 4
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Storm Style: Draco Buster: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 3, \"chance\": 100}",
+   "wpn_2063: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 2, \"chance\": 100}",
+   "wpn_2159: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 4, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "sleep",
+  "ns_name": "Sleep",
+  "uses": {
+   "skill": 3,
+   "weapon": 1,
+   "pet": 2,
+   "enemy": 1
+  },
+  "now": [
+   "ns:3.3=sleep"
+  ],
+  "examples": [
+   "Kinjutsu: Talisman of 3 Element: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Dark Star: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Miracle of Shichifukujin (Limited): {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 4, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "inflict_poison",
+  "ns_name": "",
+  "uses": {
+   "weapon": 7
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_390: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 2, \"duration\": 3, \"chance\": 100}",
+   "wpn_1027: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 2, \"duration\": 1, \"chance\": 100}",
+   "wpn_2112: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 2, \"duration\": 1, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "power_up_by_hp",
+  "ns_name": "",
+  "uses": {
+   "weapon": 6,
+   "back": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_545: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 6, \"duration\": 0, \"chance\": 100}",
+   "wpn_1685: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 0, \"chance\": 100}",
+   "wpn_4008: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "reduce_cp_cost",
+  "ns_name": "",
+  "uses": {
+   "weapon": 6,
+   "back": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_2373: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 0, \"chance\": 100}",
+   "wpn_8070: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 0, \"chance\": 100}",
+   "wpn_2423: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 25, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "pet_cp_drain",
+  "ns_name": "",
+  "uses": {
+   "pet": 7
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_yamaru: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 0}",
+   "pet_raita: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 1}",
+   "pet_yobi: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 0}"
+  ]
+ },
+ {
+  "effect": "random_add_cooldown",
+  "ns_name": "",
+  "uses": {
+   "pet": 7
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_yamaru: {\"target\": \"enemy\", \"calc_type\": \"number\", \"amount\": 4, \"chance\": 100}",
+   "pet_nanabi: {\"target\": \"enemy\", \"calc_type\": \"number\", \"amount\": 3, \"chance\": 100}",
+   "pet_sonicbunny: {\"target\": \"enemy\", \"calc_type\": \"number\", \"amount\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "reactive_force",
+  "ns_name": "Reactive Force",
+  "uses": {
+   "enemy": 7
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "ene_83: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 5}",
+   "ene_99: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 5}",
+   "ene_462: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 5}"
+  ]
+ },
+ {
+  "effect": "reduceHP",
+  "ns_name": "Reduce HP",
+  "uses": {
+   "enemy": 7
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "ene_538: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 5}",
+   "ene_2024: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 1, \"duration\": 2}",
+   "ene_2029: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 3}"
+  ]
+ },
+ {
+  "effect": "petrify",
+  "ns_name": "Petrify",
+  "uses": {
+   "skill": 2,
+   "enemy": 4
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Water Bunny Transformation: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 2, \"chance\": 100}",
+   "S34 Kinjutsu: Advance Blood Butterfly Curse: {\"target\": \"enemy\", \"calc_type\": \"number\", \"amount\": 0, \"duration\": 5, \"chance\": 100}",
+   "ene_365: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"duration\": 4}"
+  ]
+ },
+ {
+  "effect": "drain_cp_with_attack",
+  "ns_name": "",
+  "uses": {
+   "weapon": 6
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_09: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 0, \"chance\": 100}",
+   "wpn_1488: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 1, \"duration\": 1, \"chance\": 100}",
+   "wpn_2007: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "frostbite",
+  "ns_name": "Frostbite",
+  "uses": {
+   "weapon": 6
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_1033: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 2, \"chance\": 15}",
+   "wpn_2064: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 2, \"duration\": 2, \"chance\": 100}",
+   "wpn_2065: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 4, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "recover_hp_every_turn",
+  "ns_name": "",
+  "uses": {
+   "weapon": 4,
+   "back": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_972: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 150, \"duration\": 0, \"chance\": 100}",
+   "wpn_1329: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 2, \"duration\": 0, \"chance\": 100}",
+   "wpn_1198: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "item_restore_hp_bonus",
+  "ns_name": "",
+  "uses": {
+   "back": 6
+  },
+  "now": [
+   "3.3:item_restore_bonus_present"
+  ],
+  "examples": [
+   "back_520: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 0, \"chance\": 100}",
+   "back_534: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 0, \"chance\": 100}",
+   "back_262: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "hp_drain",
+  "ns_name": "",
+  "uses": {
+   "enemy": 6
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "ene_460: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10}",
+   "ene_360: {\"target\": \"enemy\", \"calc_type\": \"number\", \"amount\": 14}",
+   "ene_363: {\"target\": \"enemy\", \"calc_type\": \"number\", \"amount\": 30}"
+  ]
+ },
+ {
+  "effect": "inflict_blind",
+  "ns_name": "",
+  "uses": {
+   "weapon": 5
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_1251: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 3, \"chance\": 100}",
+   "wpn_1018: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 1, \"chance\": 100}",
+   "wpn_2107: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 40, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "absorb_damage_to_hp",
+  "ns_name": "",
+  "uses": {
+   "weapon": 1,
+   "back": 4
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_8009: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 40, \"duration\": 0, \"chance\": 35}",
+   "back_605: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 0, \"chance\": 5}",
+   "back_2035: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 0, \"chance\": 80}"
+  ]
+ },
+ {
+  "effect": "chaos_attacker",
+  "ns_name": "",
+  "uses": {
+   "back": 5
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "back_900: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 1, \"chance\": 13}",
+   "back_2061: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 1, \"chance\": 10}",
+   "back_2066: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 1, \"chance\": 15}"
+  ]
+ },
+ {
+  "effect": "stun_attacker",
+  "ns_name": "",
+  "uses": {
+   "back": 5
+  },
+  "now": [
+   "ns:3.3=stun"
+  ],
+  "examples": [
+   "back_2235: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 12, \"duration\": 3, \"chance\": 12}",
+   "back_2320: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 2, \"chance\": 10}",
+   "back_2356: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 2, \"chance\": 10}"
+  ]
+ },
+ {
+  "effect": "ignore_block_damage",
+  "ns_name": "",
+  "uses": {
+   "accessory": 5
+  },
+  "now": [
+   "3.3:ignore_block_damage"
+  ],
+  "examples": [
+   "accessory_2068: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 30, \"duration\": 0, \"chance\": 100}",
+   "accessory_2102: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 25, \"duration\": 0, \"chance\": 100}",
+   "accessory_2119: {\"calc_type\": \"number\", \"amount\": 13, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "drain_HpCp",
+  "ns_name": "",
+  "uses": {
+   "skill": 4
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Detach of Soul: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 0}",
+   "Kinjutsu: Garuda Spear Strike: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 12, \"duration\": 0, \"chance\": 100}",
+   "Kinjutsu: Aimless Throw: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 12, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "embrace",
+  "ns_name": "Embrace",
+  "uses": {
+   "skill": 4
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Pirate Barrage: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 3, \"chance\": 100}",
+   "Conjuration: Condemnation Bindings: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 65, \"duration\": 5, \"chance\": 100}",
+   "Kinjutsu: Frustation Head Smashing: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 40, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "add_cooldown_player",
+  "ns_name": "",
+  "uses": {
+   "skill": 4
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Anchor Slam: {\"target\": \"enemy\", \"calc_type\": \"number\", \"amount\": 1, \"duration\": 0, \"chance\": 100}",
+   "Kinjutsu: Killer Slash: {\"target\": \"enemy\", \"calc_type\": \"number\", \"amount\": 1, \"duration\": 0, \"chance\": 100}",
+   "Kinjutsu: Mekkorvath Tailsurge: {\"target\": \"enemy\", \"calc_type\": \"number\", \"amount\": 1, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "distract",
+  "ns_name": "Distract",
+  "uses": {
+   "skill": 2,
+   "weapon": 1,
+   "pet": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Dark Curse Lightning Ceremony: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 30, \"duration\": 3, \"chance\": 100}",
+   "Kinjutsu: Bone Rampage Attack: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 25, \"duration\": 3, \"chance\": 100}",
+   "wpn_2149: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 25, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "slow_attacker",
+  "ns_name": "Attacker Slow",
+  "uses": {
+   "skill": 1,
+   "back": 3
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Sakura Guard: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 25, \"duration\": 3, \"chance\": 100}",
+   "back_2124: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 2, \"chance\": 25}",
+   "back_2275: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 2, \"chance\": 13}"
+  ]
+ },
+ {
+  "effect": "demonic_curse",
+  "ns_name": "Demonic Curse",
+  "uses": {
+   "skill": 1,
+   "weapon": 3
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Storm Style: Draco Buster: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 3, \"chance\": 100}",
+   "wpn_2159: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 6, \"duration\": 4, \"chance\": 100}",
+   "wpn_2160: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 4, \"duration\": 4, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "recover_cp_debuff",
+  "ns_name": "",
+  "uses": {
+   "weapon": 4
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_1102: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 8, \"duration\": 0, \"chance\": 100}",
+   "wpn_980: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 3, \"duration\": 0, \"chance\": 100}",
+   "wpn_2262: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 7, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "double_cp_consumption",
+  "ns_name": "",
+  "uses": {
+   "weapon": 1,
+   "pet": 1,
+   "enemy": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_2066: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 2, \"duration\": 3, \"chance\": 25}",
+   "pet_mutatedpanda: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 2, \"duration\": 3, \"chance\": 100}",
+   "ene_2035: {\"target\": \"enemy\", \"amount\": 2, \"duration\": 4, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "hp_recover_below",
+  "ns_name": "",
+  "uses": {
+   "weapon": 3,
+   "back": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_2178: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 6, \"duration\": 0, \"chance\": 100}",
+   "wpn_2208: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 6, \"duration\": 0, \"chance\": 100}",
+   "wpn_2286: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 8, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "weaken_attacker",
+  "ns_name": "",
+  "uses": {
+   "back": 3,
+   "accessory": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "back_2081: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 21, \"duration\": 2, \"chance\": 21}",
+   "back_2120: {\"target\": \"enemy\", \"calc_type\": \"number\", \"amount\": 250, \"duration\": 3, \"chance\": 40}",
+   "back_2340: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 35, \"duration\": 2, \"chance\": 25}"
+  ]
+ },
+ {
+  "effect": "instant_cp_recover",
+  "ns_name": "",
+  "uses": {
+   "pet": 4
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_panda: {\"target\": \"master\", \"calc_type\": \"number\", \"amount\": 300}",
+   "pet_demideer: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 50}",
+   "pet_easteregg: {\"target\": \"master\", \"calc_type\": \"number\", \"amount\": 100}"
+  ]
+ },
+ {
+  "effect": "pet_drain_HpCp",
+  "ns_name": "",
+  "uses": {
+   "pet": 4
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_shadowhand: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 0}",
+   "pet_whitehand: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 1, \"duration\": 0}",
+   "pet_pitou: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 2, \"duration\": 0}"
+  ]
+ },
+ {
+  "effect": "add_cooldown",
+  "ns_name": "add_cooldown",
+  "uses": {
+   "enemy": 4
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "ene_201: {\"target\": \"enemy\", \"amount\": 4, \"duration\": 6}",
+   "ene_539: {\"target\": \"enemy\", \"amount\": 10, \"duration\": 1}",
+   "ene_360: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 4}"
+  ]
+ },
+ {
+  "effect": "covid",
+  "ns_name": "Covid",
+  "uses": {
+   "skill": 1,
+   "enemy": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Demon Curse: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 1, \"chance\": 100}",
+   "ene_2044: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 3, \"duration\": 3}",
+   "ene_2076: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 5, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "chill",
+  "ns_name": "Chill",
+  "uses": {
+   "skill": 3
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Ice Storm: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"duration\": 3, \"chance\": 100}",
+   "Kinjutsu: Ice Sword Cage: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"duration\": 2, \"chance\": 100}",
+   "Kinjutsu: Arsberg Glacier: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "stealth",
+  "ns_name": "Stealth",
+  "uses": {
+   "skill": 1,
+   "enemy": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: War Blessing: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 1, \"chance\": 100}",
+   "ene_468: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 5}",
+   "ene_471: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 15}"
+  ]
+ },
+ {
+  "effect": "recover_hp_cp_debuff",
+  "ns_name": "",
+  "uses": {
+   "weapon": 2,
+   "back": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_286: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 3, \"duration\": 0, \"chance\": 100}",
+   "wpn_1145: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 0, \"chance\": 100}",
+   "back_6020: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "concentration_attacker",
+  "ns_name": "",
+  "uses": {
+   "weapon": 3
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_336: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 20, \"duration\": 1, \"chance\": 10}",
+   "wpn_8016: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 25, \"duration\": 1, \"chance\": 80}",
+   "wpn_8065: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 35, \"duration\": 1, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "transform",
+  "ns_name": "Transform",
+  "uses": {
+   "weapon": 3
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_1339: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 12, \"duration\": 2, \"chance\": 25}",
+   "wpn_8004: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 2, \"chance\": 50}",
+   "wpn_8045: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 2, \"chance\": 60}"
+  ]
+ },
+ {
+  "effect": "pet_mortal",
+  "ns_name": "Mortal",
+  "uses": {
+   "weapon": 1,
+   "pet": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_940: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 30, \"duration\": 1, \"chance\": 10}",
+   "pet_itikura: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 30, \"duration\": 2}",
+   "pet_rakura: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 30, \"duration\": 3}"
+  ]
+ },
+ {
+  "effect": "inflict_burning",
+  "ns_name": "",
+  "uses": {
+   "weapon": 3
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_1141: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 2, \"duration\": 2, \"chance\": 100}",
+   "wpn_2175: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 2, \"duration\": 5, \"chance\": 100}",
+   "wpn_2345: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "recover_hp_cp_buff",
+  "ns_name": "",
+  "uses": {
+   "weapon": 3
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_1147: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 0, \"chance\": 100}",
+   "wpn_7018: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 0, \"chance\": 100}",
+   "wpn_8069: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 12, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "inflict_slow",
+  "ns_name": "",
+  "uses": {
+   "weapon": 3
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_2065: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 2, \"chance\": 50}",
+   "wpn_2116: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 25, \"duration\": 3, \"chance\": 100}",
+   "wpn_2123: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "dodge_decrease",
+  "ns_name": "",
+  "uses": {
+   "weapon": 1,
+   "back": 2
+  },
+  "now": [
+   "3.3:add_dodge_random"
+  ],
+  "examples": [
+   "wpn_2368: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 10, \"duration\": 0, \"chance\": 100}",
+   "back_2147: {\"target\": \"enemy\", \"calc_type\": \"number\", \"amount\": 5, \"duration\": 0, \"chance\": 100}",
+   "back_2365: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "concentration_when_crit",
+  "ns_name": "",
+  "uses": {
+   "weapon": 3
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_4037: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 2, \"chance\": 100}",
+   "wpn_8008: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 2, \"chance\": 100}",
+   "wpn_8044: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "cp_recover_below",
+  "ns_name": "",
+  "uses": {
+   "weapon": 1,
+   "back": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_6075: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 12, \"duration\": 0, \"chance\": 100}",
+   "back_2167: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 6, \"duration\": 0, \"chance\": 100}",
+   "back_8013: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "reduce_dodge",
+  "ns_name": "",
+  "uses": {
+   "back": 3
+  },
+  "now": [
+   "3.3:add_dodge_reduction"
+  ],
+  "examples": [
+   "back_110: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 0, \"chance\": 50}",
+   "back_542: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 3, \"duration\": 0, \"chance\": 100}",
+   "back_2037: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 3, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "sp_recover",
+  "ns_name": "",
+  "uses": {
+   "back": 3
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "back_430: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 3, \"duration\": 0, \"chance\": 100}",
+   "back_2258: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 0, \"chance\": 100}",
+   "back_6028: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "convert_damage_taken_cp",
+  "ns_name": "",
+  "uses": {
+   "back": 3
+  },
+  "now": [
+   "3.3:recieve_damage_cp"
+  ],
+  "examples": [
+   "back_484: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 8, \"duration\": 0, \"chance\": 100}",
+   "back_477: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 9, \"duration\": 0, \"chance\": 100}",
+   "back_2225: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "pet_ocean_atmosphere",
+  "ns_name": "Ocean Atmosphere",
+  "uses": {
+   "pet": 3
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_tomaru: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 30, \"duration\": 2}",
+   "pet_earthturtle: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 25, \"duration\": 1}",
+   "pet_goldclowndragon: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 4}"
+  ]
+ },
+ {
+  "effect": "flexible",
+  "ns_name": "Flexible",
+  "uses": {
+   "pet": 1,
+   "enemy": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_piratebird: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 30, \"duration\": 2}",
+   "ene_338: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 70, \"duration\": 3}",
+   "ene_433: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 75, \"duration\": 5}"
+  ]
+ },
+ {
+  "effect": "invincible",
+  "ns_name": "Invincible",
+  "uses": {
+   "enemy": 3
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "ene_470: {\"target\": \"self\", \"amount\": 55, \"duration\": 10}",
+   "ene_518: {\"target\": \"self\", \"amount\": 60, \"duration\": 5}",
+   "ene_2090: {\"target\": \"self\", \"amount\": 25, \"duration\": 5}"
+  ]
+ },
+ {
+  "effect": "lock",
+  "ns_name": "",
+  "uses": {
+   "skill": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Light Binding: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 1, \"chance\": 100}",
+   "S7 Kinjutsu: Advance Silver Chain Bundle: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 4, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "kekkai",
+  "ns_name": "Kekkai",
+  "uses": {
+   "skill": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Golden Woven Clew: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 3, \"duration\": 3, \"chance\": 100}",
+   "Kinjutsu: Woven Clew: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 3, \"duration\": 1, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "hpcp_up",
+  "ns_name": "",
+  "uses": {
+   "skill": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Shark Refresh: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 1000, \"duration\": 0}",
+   "Kinjutsu: Advanced Shark Refresh: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "excitation",
+  "ns_name": "Excitation",
+  "uses": {
+   "skill": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Angry Strike: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 0, \"duration\": 3, \"chance\": 100}",
+   "Kinjutsu: Great Axe Impact: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 0, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "conduction",
+  "ns_name": "Conduction",
+  "uses": {
+   "skill": 1,
+   "enemy": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Thunder Roar: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 8, \"duration\": 2, \"chance\": 100}",
+   "ene_206: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 44, \"duration\": 4}"
+  ]
+ },
+ {
+  "effect": "reduce_cp",
+  "ns_name": "CP Reduce",
+  "uses": {
+   "skill": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Alter Dimension: {\"target\": \"self\", \"calc_type\": \"percent\", \"duration\": 3, \"chance\": 100}",
+   "Kinjutsu: Spear Sea Wave: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "burningX",
+  "ns_name": "Burning",
+  "uses": {
+   "skill": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Fiery Bird Kick: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 2, \"chance\": 100}",
+   "S9 Kinjutsu: Advanced Fiery Night Phoenix: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 6, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "fire_wall",
+  "ns_name": "Fire Wall",
+  "uses": {
+   "skill": 1,
+   "pet": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "The Fourth Principle: Blazing Bull: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 3, \"chance\": 100}",
+   "pet_tomaru: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 3, \"duration\": 2}"
+  ]
+ },
+ {
+  "effect": "rapid_cooldown",
+  "ns_name": "Rapid Cooldown",
+  "uses": {
+   "skill": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Poseidon Blessing: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 3, \"duration\": 0, \"chance\": 100}",
+   "Kinjutsu: Ramadhan Devotion: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 3, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "instant_kill",
+  "ns_name": "",
+  "uses": {
+   "skill": 1,
+   "weapon": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Heavenly Punishment: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 0, \"chance\": 100}",
+   "wpn_1765: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 0, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "bloodfeed",
+  "ns_name": "Bloodfeed",
+  "uses": {
+   "skill": 1,
+   "pet": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "S12 Kinjutsu: Advance Kejsumaru: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 110, \"duration\": 3, \"chance\": 100}",
+   "pet_inokuchi: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 2}"
+  ]
+ },
+ {
+  "effect": "senju_mark",
+  "ns_name": "Senju Mark",
+  "uses": {
+   "skill": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "S3 Sage Art: Wood Style True Thousand Hands: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 2000, \"duration\": 0, \"chance\": 100}",
+   "S3 Sage Art: Advanced Wood Style True Thousand Hands: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 2500, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "shukaku_blessing",
+  "ns_name": "Shukaku Blessing",
+  "uses": {
+   "skill": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "S5 Kinjutsu: Sand Guardian's Blessing: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 130, \"duration\": 2, \"chance\": 100}",
+   "S5 Kinjutsu: Advanced Sand Guardian's Blessing: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 150, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "suffocate",
+  "ns_name": "Suffocate",
+  "uses": {
+   "skill": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "S7 Kinjutsu: Depth Charge of Aqua Sentinel: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 6, \"duration\": 3, \"chance\": 100}",
+   "S7 Kinjutsu: Advanced Depth Charge of Aqua Sentinel: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 6, \"duration\": 4, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "liquidation_armor",
+  "ns_name": "Saiken Cloak",
+  "uses": {
+   "skill": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "S10 Kinjutsu: Saiken Chakra Cloak: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 2, \"chance\": 100}",
+   "S10 Kinjutsu: Advanced Saiken Chakra Cloak: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "kyubi_cloak",
+  "ns_name": "Kurama Cloak",
+  "uses": {
+   "skill": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "S13 Kinjutsu: Kurama Chakra Armor: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 90, \"duration\": 2, \"chance\": 100}",
+   "S13 Kinjutsu: Advanced Kurama Chakra Armor: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 120, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "random_s16",
+  "ns_name": "Bizarre",
+  "uses": {
+   "skill": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "S16 Kinjutsu: Particle Demolition: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 2, \"duration\": 1, \"chance\": 100}",
+   "S16 Kinjutsu: Advanced Particle Demolition: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 3, \"duration\": 1, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "preservation",
+  "ns_name": "Preservation",
+  "uses": {
+   "skill": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "S17 Blood Release: Demon Veins: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 2, \"chance\": 100}",
+   "S17 Blood Release: Advance Demon Veins: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "counter_effect",
+  "ns_name": "Reflective Strike",
+  "uses": {
+   "skill": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "S18 Kinjutsu: Demonic Curse Arm: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 2, \"chance\": 100}",
+   "S18 Kinjutsu: Advanced Demonic Curse Arm: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "emberstep_demonic",
+  "ns_name": "Emberstep Demonic",
+  "uses": {
+   "skill": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "S20 Kinjutsu: Emberstep Demonic Execution: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 30, \"duration\": 3, \"chance\": 100}",
+   "S20 Kinjutsu: Advanced Emberstep Demonic Execution: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 5, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "cosmic_flame",
+  "ns_name": "Cosmic Flame",
+  "uses": {
+   "skill": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "S21 Kinjutsu: Phoenix Breath: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 8, \"duration\": 3, \"chance\": 100}",
+   "S21 Kinjutsu: Advanced Phoenix Breath: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 12, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "recover_hp_when_attacked",
+  "ns_name": "",
+  "uses": {
+   "weapon": 2
+  },
+  "now": [
+   "3.3:defender_restore_hp_present"
+  ],
+  "examples": [
+   "wpn_titit: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 3, \"duration\": 0, \"chance\": 100}",
+   "wpn_8021: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 0, \"chance\": 45}"
+  ]
+ },
+ {
+  "effect": "inflict_petrify",
+  "ns_name": "",
+  "uses": {
+   "weapon": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_1372: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 1, \"chance\": 40}",
+   "wpn_606: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 3, \"chance\": 30}"
+  ]
+ },
+ {
+  "effect": "hp_recover_below_cp",
+  "ns_name": "",
+  "uses": {
+   "weapon": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_1460: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 8, \"duration\": 0, \"chance\": 100}",
+   "wpn_7003: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "hemorrhage",
+  "ns_name": "Hemorrhage",
+  "uses": {
+   "weapon": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_2174: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 4, \"duration\": 4, \"chance\": 100}",
+   "wpn_2338: {\"calc_type\": \"percent\", \"amount\": 4, \"duration\": 5, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "infection",
+  "ns_name": "Infection",
+  "uses": {
+   "weapon": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_2184: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 40, \"duration\": 3, \"chance\": 100}",
+   "wpn_2359: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 40, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "serene_mind_item",
+  "ns_name": "",
+  "uses": {
+   "weapon": 2
+  },
+  "now": [
+   "3.3:rebound_dmg_percent"
+  ],
+  "examples": [
+   "wpn_2210: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 0, \"chance\": 10}",
+   "wpn_8062: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 0, \"chance\": 15}"
+  ]
+ },
+ {
+  "effect": "recover_hp_after_critical",
+  "ns_name": "",
+  "uses": {
+   "weapon": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_2280: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 0, \"chance\": 100}",
+   "wpn_7005: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "accuracy_up_below_hp",
+  "ns_name": "",
+  "uses": {
+   "weapon": 1,
+   "back": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_8060: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 55, \"duration\": 1, \"chance\": 50}",
+   "back_2385: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 0, \"chance\": 40}"
+  ]
+ },
+ {
+  "effect": "agility_decrease",
+  "ns_name": "",
+  "uses": {
+   "back": 2
+  },
+  "now": [
+   "3.3:effect_agility"
+  ],
+  "examples": [
+   "back_614: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 15, \"duration\": 0, \"chance\": 100}",
+   "back_8017: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 15, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "max_cp_decrease",
+  "ns_name": "",
+  "uses": {
+   "back": 2
+  },
+  "now": [
+   "3.3:effect_max_cp_present"
+  ],
+  "examples": [
+   "back_42: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 30, \"duration\": 0, \"chance\": 100}",
+   "back_8025: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 35, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "numb_attacker",
+  "ns_name": "",
+  "uses": {
+   "back": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "back_2168: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 30, \"duration\": 2, \"chance\": 20}",
+   "back_6022: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 35, \"duration\": 2, \"chance\": 30}"
+  ]
+ },
+ {
+  "effect": "max_hp_decrease",
+  "ns_name": "",
+  "uses": {
+   "back": 2
+  },
+  "now": [
+   "3.3:effect_max_hp_present"
+  ],
+  "examples": [
+   "back_6039: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 0, \"chance\": 100}",
+   "back_6040: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "stun_when_attack",
+  "ns_name": "",
+  "uses": {
+   "back": 2
+  },
+  "now": [
+   "ns:3.3=stun"
+  ],
+  "examples": [
+   "back_8011: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 15, \"duration\": 1, \"chance\": 15}",
+   "back_8020: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 17, \"duration\": 1, \"chance\": 17}"
+  ]
+ },
+ {
+  "effect": "ecstasy",
+  "ns_name": "Ecstasy",
+  "uses": {
+   "pet": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_suzu: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 1}",
+   "pet_tanuki: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 2}"
+  ]
+ },
+ {
+  "effect": "time_stop",
+  "ns_name": "Time Stop",
+  "uses": {
+   "pet": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_shikigami: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 0, \"duration\": 4}",
+   "pet_zaearth: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 0, \"duration\": 1}"
+  ]
+ },
+ {
+  "effect": "increase_charge_master",
+  "ns_name": "Increase Charge Master",
+  "uses": {
+   "pet": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_undeadchaindragon: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 2}",
+   "pet_yinyangdragon: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 150, \"duration\": 2}"
+  ]
+ },
+ {
+  "effect": "pet_reduce_cd",
+  "ns_name": "Reduce Cooldown",
+  "uses": {
+   "pet": 2
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_darkthundertripledragon: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 1, \"duration\": 1}",
+   "pet_earthlavadragonturtle: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 1, \"duration\": 1}"
+  ]
+ },
+ {
+  "effect": "sacrifice_self_health_chance",
+  "ns_name": "",
+  "uses": {
+   "skill": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Fake God of Death, Azrael: {\"chance\": 40}"
+  ]
+ },
+ {
+  "effect": "inquisitor",
+  "ns_name": "Inquisitor",
+  "uses": {
+   "skill": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Blessing of the Inquisitor: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "overwhelm",
+  "ns_name": "Overwhelm",
+  "uses": {
+   "skill": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Overwhelm Aura: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 30, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "domain_expansion",
+  "ns_name": "Alter Reality",
+  "uses": {
+   "skill": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Alter Dimension: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 130, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "instant_reduce_hp_attacker",
+  "ns_name": "Reduce Attacker HP",
+  "uses": {
+   "skill": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Sakura Guard: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 350, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "self_love",
+  "ns_name": "Self Love",
+  "uses": {
+   "skill": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Self Offering Love: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "meditation",
+  "ns_name": "Meditation",
+  "uses": {
+   "skill": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Meditation: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 5, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "overload",
+  "ns_name": "Overload",
+  "uses": {
+   "skill": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Overload Cannon: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "vulnerable",
+  "ns_name": "Vulnerable",
+  "uses": {
+   "skill": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Noroiji: Blood Manipulation: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 80, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "boundless",
+  "ns_name": "Boundless",
+  "uses": {
+   "skill": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Noroiji: Love Beam: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 0, \"duration\": 4, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "set_all_cooldown",
+  "ns_name": "",
+  "uses": {
+   "skill": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Dark-Magic: Equinox: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 1, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "cannot_reduced_cp",
+  "ns_name": "CP Guard",
+  "uses": {
+   "skill": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Summoning Monolith: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "current_hp_drain",
+  "ns_name": "",
+  "uses": {
+   "skill": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Tako Storm: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "current_cp_drain",
+  "ns_name": "",
+  "uses": {
+   "skill": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Tako Storm: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "hanyaoni",
+  "ns_name": "Hanyaoni",
+  "uses": {
+   "skill": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Hanyaoni Deadly Strike: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "peace",
+  "ns_name": "Peace",
+  "uses": {
+   "skill": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Popcorn Buff: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 40, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "aqua_regia",
+  "ns_name": "Aqua Regia",
+  "uses": {
+   "skill": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Aqua Domain: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "insta_consume_all_cp",
+  "ns_name": "",
+  "uses": {
+   "skill": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Spirit Purifying Aura: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "meridian_injury",
+  "ns_name": "Meridian Injury",
+  "uses": {
+   "skill": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "Kinjutsu: Earthshatter Twin Cleave: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "bloodlust",
+  "ns_name": "Bloodlust",
+  "uses": {
+   "skill": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "S6 Kinjutsu: Advance Pishamen-ryu: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 3, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "random_debuff",
+  "ns_name": "Random Debuff",
+  "uses": {
+   "skill": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "S8 Kinjutsu: Advance Yatagarasu: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 4, \"duration\": 4, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "damage_to_hp",
+  "ns_name": "",
+  "uses": {
+   "weapon": 1
+  },
+  "now": [
+   "ns:none"
+  ],
+  "examples": [
+   "wpn_kontol: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "recover_hp_buff",
+  "ns_name": "",
+  "uses": {
+   "weapon": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_284: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 4, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "recover_cp_buff",
+  "ns_name": "",
+  "uses": {
+   "weapon": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_284: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 4, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "rewind_turn",
+  "ns_name": "",
+  "uses": {
+   "weapon": 1
+  },
+  "now": [
+   "ns:none"
+  ],
+  "examples": [
+   "wpn_1434: {\"target\": \"self\", \"calc_type\": \"number\", \"amount\": 1, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "senjutsu_strengthen",
+  "ns_name": "Strengthen",
+  "uses": {
+   "weapon": 1
+  },
+  "now": [
+   "ns:none"
+  ],
+  "examples": [
+   "wpn_988: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 5, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "concentration_when_attacked",
+  "ns_name": "",
+  "uses": {
+   "weapon": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_1483: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 30, \"duration\": 1, \"chance\": 60}"
+  ]
+ },
+ {
+  "effect": "stun_when_crit",
+  "ns_name": "",
+  "uses": {
+   "weapon": 1
+  },
+  "now": [
+   "ns:3.3=stun"
+  ],
+  "examples": [
+   "wpn_1490: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 1, \"duration\": 0, \"chance\": 35}"
+  ]
+ },
+ {
+  "effect": "attack_reduce_gen_cooldown",
+  "ns_name": "",
+  "uses": {
+   "weapon": 1
+  },
+  "now": [
+   "3.3:attack_reduce_cooldown"
+  ],
+  "examples": [
+   "wpn_977: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 1, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "cp_absorption",
+  "ns_name": "",
+  "uses": {
+   "weapon": 1
+  },
+  "now": [
+   "ns:none"
+  ],
+  "examples": [
+   "wpn_2039: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "plague",
+  "ns_name": "",
+  "uses": {
+   "weapon": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_2055: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 3, \"duration\": 0, \"chance\": 10}"
+  ]
+ },
+ {
+  "effect": "recover_cp_after_purify",
+  "ns_name": "",
+  "uses": {
+   "weapon": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_2425: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 8, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "poison_attacker",
+  "ns_name": "Attacker Poison",
+  "uses": {
+   "weapon": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_7006: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 7, \"duration\": 2, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "reduce_cp_consumption",
+  "ns_name": "Reduce CP Consumption",
+  "uses": {
+   "weapon": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "wpn_8007: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 60, \"duration\": 1, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "item_restore_cp_bonus",
+  "ns_name": "",
+  "uses": {
+   "back": 1
+  },
+  "now": [
+   "3.3:item_restore_cp_bonus_present"
+  ],
+  "examples": [
+   "back_2117: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "fear_attacker",
+  "ns_name": "",
+  "uses": {
+   "back": 1
+  },
+  "now": [
+   "ns:3.3=fear"
+  ],
+  "examples": [
+   "back_2169: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 2, \"chance\": 10}"
+  ]
+ },
+ {
+  "effect": "petrify_attacker",
+  "ns_name": "",
+  "uses": {
+   "back": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "back_2289: {\"target\": \"enemy\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 1, \"chance\": 6}"
+  ]
+ },
+ {
+  "effect": "power_up_when",
+  "ns_name": "",
+  "uses": {
+   "back": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "back_6033: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 30, \"duration\": 0, \"chance\": 40}"
+  ]
+ },
+ {
+  "effect": "dodge_change",
+  "ns_name": "",
+  "uses": {
+   "back": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "back_7009: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 30, \"duration\": 2, \"chance\": 40}"
+  ]
+ },
+ {
+  "effect": "immune_internal_injury",
+  "ns_name": "",
+  "uses": {
+   "back": 1
+  },
+  "now": [
+   "3.3:internal_injury_protection"
+  ],
+  "examples": [
+   "back_7017: {\"target\": \"self\", \"calc_type\": \"\", \"amount\": 0, \"duration\": 0, \"chance\": 25}"
+  ]
+ },
+ {
+  "effect": "expose_defense",
+  "ns_name": "",
+  "uses": {
+   "back": 1
+  },
+  "now": [
+   "ns:none"
+  ],
+  "examples": [
+   "back_8024: {\"target\": \"self\", \"calc_type\": \"percent\", \"amount\": 20, \"duration\": 0, \"chance\": 100}"
+  ]
+ },
+ {
+  "effect": "pet_flame_eater",
+  "ns_name": "",
+  "uses": {
+   "pet": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_tomaru: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 1}"
+  ]
+ },
+ {
+  "effect": "pet_oil_bottle",
+  "ns_name": "",
+  "uses": {
+   "pet": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_keiko: {\"target\": \"self\", \"calc_type\": \"number\", \"duration\": 1}"
+  ]
+ },
+ {
+  "effect": "oblivion",
+  "ns_name": "Oblivion",
+  "uses": {
+   "pet": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_raita: {\"target\": \"enemy\", \"calc_type\": \"number\", \"amount\": 2, \"duration\": 0}"
+  ]
+ },
+ {
+  "effect": "rage",
+  "ns_name": "Rage",
+  "uses": {
+   "pet": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_miniking: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 100, \"duration\": 2}"
+  ]
+ },
+ {
+  "effect": "pet_stubborn_recover_cp",
+  "ns_name": "Stubborn",
+  "uses": {
+   "pet": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_easteregg: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 10, \"duration\": 2}"
+  ]
+ },
+ {
+  "effect": "meridian_cut_off",
+  "ns_name": "Meridian Cut-Off",
+  "uses": {
+   "pet": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_easteregg: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 90, \"duration\": 2}"
+  ]
+ },
+ {
+  "effect": "kira_kuin",
+  "ns_name": "",
+  "uses": {
+   "pet": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_majesticcat: {\"target\": \"master\", \"calc_type\": \"percent\", \"amount\": 100}"
+  ]
+ },
+ {
+  "effect": "pet_reduce_cd_random",
+  "ns_name": "",
+  "uses": {
+   "pet": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_rokubi: {\"target\": \"master\", \"calc_type\": \"number\", \"amount\": 2}"
+  ]
+ },
+ {
+  "effect": "decrease_charge",
+  "ns_name": "Decrease Charge",
+  "uses": {
+   "pet": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "pet_darkthundertripledragon: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 2}"
+  ]
+ },
+ {
+  "effect": "pet_sleep",
+  "ns_name": "Sleep",
+  "uses": {
+   "pet": 1
+  },
+  "now": [
+   "ns:3.3=sleep"
+  ],
+  "examples": [
+   "pet_flaredragon: {\"target\": \"enemy\", \"calc_type\": \"number\", \"duration\": 3}"
+  ]
+ },
+ {
+  "effect": "expose_defence",
+  "ns_name": "Expose Defence",
+  "uses": {
+   "enemy": 1
+  },
+  "now": [
+   "ns:rule"
+  ],
+  "examples": [
+   "ene_2034: {\"target\": \"enemy\", \"calc_type\": \"percent\", \"amount\": 50, \"duration\": 3}"
+  ]
+ }
+]

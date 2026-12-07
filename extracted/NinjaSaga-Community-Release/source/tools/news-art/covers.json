@@ -1,0 +1,1089 @@
+{
+ "_help": "key = calendar event key (or a fallback topic). heroes: art name, h = height share, cx = centre x share, by = bottom share (default 1), first = front. banner: also make the Event Menu picture (bx = banner centre x).",
+ "gj.ev_halloween": {
+  "kicker": "Seasonal Event",
+  "title": "Night of the|Pumpkin King",
+  "bg": "bg_halloween_arena",
+  "accent": "#e2681f",
+  "rim": "rgba(255,140,40,.55)",
+  "glow": "rgba(255,120,30,.38)",
+  "banner": true,
+  "heroes": [
+   {
+    "art": "pumpkin_king",
+    "h": 0.98,
+    "cx": 0.74,
+    "by": 1.02
+   },
+   {
+    "art": "skeleton_ninja",
+    "h": 0.7,
+    "cx": 0.9
+   },
+   {
+    "art": "zombie_samurai",
+    "h": 0.74,
+    "cx": 0.58,
+    "flip": true
+   }
+  ]
+ },
+ "gj.ev_christmas": {
+  "kicker": "Seasonal Event",
+  "title": "Yuki Onna's|Eternal Winter",
+  "bg": "bg_snow_village",
+  "accent": "#2f8fd6",
+  "rim": "rgba(140,210,255,.6)",
+  "glow": "rgba(120,200,255,.35)",
+  "banner": true,
+  "heroes": [
+   {
+    "art": "yuki_onna",
+    "h": 0.92,
+    "cx": 0.74
+   },
+   {
+    "art": "yuki_warrior",
+    "h": 0.84,
+    "cx": 0.9
+   },
+   {
+    "art": "snow_spirit",
+    "h": 0.62,
+    "cx": 0.57,
+    "flip": true
+   }
+  ]
+ },
+ "gj.ev_newyear": {
+  "kicker": "Seasonal Event",
+  "title": "Lucky Gods|Festival",
+  "bg": "bg_sakura",
+  "accent": "#d63f6a",
+  "rim": "rgba(255,190,90,.55)",
+  "glow": "rgba(255,200,90,.35)",
+  "banner": true,
+  "heroes": [
+   {
+    "art": "ebisu",
+    "h": 0.92,
+    "cx": 0.72
+   },
+   {
+    "art": "fukurokuju",
+    "h": 0.86,
+    "cx": 0.9
+   }
+  ],
+  "menu": true
+ },
+ "gj.ev_valentine": {
+  "kicker": "Seasonal Event",
+  "title": "Chocolate|Thieves",
+  "bg": "bg_candy",
+  "accent": "#e0457b",
+  "rim": "rgba(255,140,190,.6)",
+  "glow": "rgba(255,120,180,.35)",
+  "banner": true,
+  "heroes": [
+   {
+    "art": "queen_hearts",
+    "h": 0.94,
+    "cx": 0.74
+   },
+   {
+    "art": "diamond_knight",
+    "h": 0.78,
+    "cx": 0.91
+   },
+   {
+    "art": "spade_knight",
+    "h": 0.78,
+    "cx": 0.56,
+    "flip": true
+   }
+  ],
+  "menu": true
+ },
+ "gj.ev_kaiju": {
+  "kicker": "Seasonal Event",
+  "title": "Kaiju|Rampage",
+  "bg": "bg_volcano",
+  "accent": "#d9552b",
+  "rim": "rgba(255,110,60,.6)",
+  "glow": "rgba(255,90,40,.4)",
+  "banner": true,
+  "heroes": [
+   {
+    "art": "godzilla",
+    "h": 1.02,
+    "cx": 0.76,
+    "by": 1.04
+   },
+   {
+    "art": "mothra",
+    "h": 0.62,
+    "cx": 0.93,
+    "by": 0.95
+   },
+   {
+    "art": "rodan",
+    "h": 0.6,
+    "cx": 0.58,
+    "by": 0.95
+   }
+  ],
+  "menu": true
+ },
+ "gj.ev_yinyang": {
+  "kicker": "Seasonal Event",
+  "title": "Yin & Yang",
+  "bg": "bg_space",
+  "accent": "#6a4fd9",
+  "rim": "rgba(255,90,90,.5)",
+  "glow": "rgba(200,60,80,.35)",
+  "banner": true,
+  "heroes": [
+   {
+    "art": "yang_dragon",
+    "h": 0.9,
+    "cx": 0.7
+   },
+   {
+    "art": "yin_tiger",
+    "h": 0.6,
+    "cx": 0.9,
+    "by": 0.98
+   }
+  ],
+  "menu": true
+ },
+ "gj.ev_underworld": {
+  "kicker": "Seasonal Event",
+  "title": "Confronting|Death",
+  "bg": "bg_cave",
+  "accent": "#7d2fd0",
+  "rim": "rgba(160,90,255,.6)",
+  "glow": "rgba(140,60,255,.4)",
+  "banner": true,
+  "heroes": [
+   {
+    "art": "hades",
+    "h": 0.9,
+    "cx": 0.76,
+    "by": 1.02
+   }
+  ]
+ },
+ "gj.ev_kyunoki": {
+  "kicker": "Seasonal Event",
+  "title": "Phantom|Kyunoki",
+  "bg": "bg_night_sky",
+  "accent": "#c0262b",
+  "rim": "rgba(255,90,90,.55)",
+  "glow": "rgba(255,40,40,.35)",
+  "banner": true,
+  "heroes": [
+   {
+    "art": "kyunoki_full",
+    "h": 0.95,
+    "cx": 0.72,
+    "by": 1,
+    "bx": 0.38
+   }
+  ]
+ },
+ "gj.ev_summer": {
+  "kicker": "Seasonal Event",
+  "title": "Summer Beach|Invasion",
+  "bg": "bg_lake",
+  "accent": "#1f9fc4",
+  "rim": "rgba(120,230,255,.55)",
+  "glow": "rgba(90,210,255,.35)",
+  "banner": true,
+  "heroes": [
+   {
+    "art": "poseidon",
+    "h": 0.86,
+    "cx": 0.76,
+    "by": 1.02
+   }
+  ],
+  "menu": true
+ },
+ "gj.ev_independence": {
+  "kicker": "Seasonal Event",
+  "title": "Independence|Festival",
+  "bg": "bg_village",
+  "accent": "#d2343f",
+  "rim": "rgba(255,120,120,.5)",
+  "glow": "rgba(255,90,90,.32)",
+  "banner": true,
+  "heroes": [
+   {
+    "art": "lembuswana",
+    "h": 0.9,
+    "cx": 0.74
+   },
+   {
+    "art": "ahool",
+    "h": 0.62,
+    "cx": 0.91,
+    "by": 0.78
+   },
+   {
+    "art": "leak",
+    "h": 0.4,
+    "cx": 0.57,
+    "by": 0.92
+   }
+  ],
+  "menu": true
+ },
+ "gj.ev_thanksgiving": {
+  "kicker": "Seasonal Event",
+  "title": "Feast of|Gratitude",
+  "bg": "bg_desert",
+  "accent": "#c7741f",
+  "rim": "rgba(255,180,80,.55)",
+  "glow": "rgba(255,160,60,.35)",
+  "banner": true,
+  "heroes": [
+   {
+    "art": "turkey_champ",
+    "h": 0.88,
+    "cx": 0.75
+   }
+  ]
+ },
+ "gj.ev_easter": {
+  "kicker": "Seasonal Event",
+  "title": "Heavenly Beasts|Easter",
+  "bg": "bg_ns_easter",
+  "accent": "#2f8fd8",
+  "rim": "rgba(140,210,255,.55)",
+  "glow": "rgba(120,200,255,.35)",
+  "banner": true,
+  "heroes": [
+   {
+    "art": "kirin",
+    "h": 0.95,
+    "cx": 0.74
+   },
+   {
+    "art": "azure_dragon",
+    "h": 0.6,
+    "cx": 0.92,
+    "by": 0.6
+   },
+   {
+    "art": "white_tiger",
+    "h": 0.5,
+    "cx": 0.56,
+    "by": 1.0
+   }
+  ],
+  "menu": true
+ },
+ "gj.ev_anniversary": {
+  "kicker": "Seasonal Event",
+  "title": "Anniversary|Festival",
+  "bg": "bg_ns_anniversary",
+  "accent": "#e0a028",
+  "rim": "rgba(255,215,120,.6)",
+  "glow": "rgba(255,200,90,.38)",
+  "banner": true,
+  "heroes": [
+   {
+    "art": "taikoman",
+    "h": 0.98,
+    "cx": 0.74
+   },
+   {
+    "art": "benzaiten",
+    "h": 0.72,
+    "cx": 0.92
+   },
+   {
+    "art": "daikokuten",
+    "h": 0.66,
+    "cx": 0.56
+   }
+  ],
+  "menu": true
+ },
+ "gj.ev_wmg": {
+  "kicker": "Seasonal Event",
+  "title": "World Master|Games",
+  "bg": "bg_ns_wmg",
+  "accent": "#1fa6c9",
+  "rim": "rgba(120,230,255,.55)",
+  "glow": "rgba(100,220,255,.35)",
+  "banner": true,
+  "heroes": [
+   {
+    "art": "master_titan",
+    "h": 0.9,
+    "cx": 0.74
+   },
+   {
+    "art": "wrestling_gorilla",
+    "h": 0.8,
+    "cx": 0.92
+   },
+   {
+    "art": "abbys_leviathan",
+    "h": 0.5,
+    "cx": 0.56,
+    "by": 0.98
+   }
+  ],
+  "menu": true
+ },
+ "gj.ev_ramadhan": {
+  "kicker": "Seasonal Event",
+  "title": "Ramadhan|Kareem",
+  "bg": "bg_ns_ramadhan",
+  "accent": "#2fae7a",
+  "rim": "rgba(140,255,200,.5)",
+  "glow": "rgba(120,255,190,.32)",
+  "banner": true,
+  "heroes": [
+   {
+    "art": "ghost_spectre",
+    "h": 0.95,
+    "cx": 0.74
+   }
+  ],
+  "menu": true
+ },
+ "gj.gacha_halloween": {
+  "kicker": "Gacha",
+  "title": "Halloween|Gacha",
+  "bg": "bg_halloween_arena",
+  "accent": "#e2681f",
+  "rim": "rgba(255,140,40,.55)",
+  "glow": "rgba(255,120,30,.38)",
+  "heroes": [
+   {
+    "art": "geisha_ghost",
+    "h": 0.92,
+    "cx": 0.74
+   },
+   {
+    "art": "golden_joker",
+    "h": 0.66,
+    "cx": 0.9
+   },
+   {
+    "art": "captain_skeleton",
+    "h": 0.78,
+    "cx": 0.58,
+    "flip": true
+   }
+  ],
+  "banner": true
+ },
+ "gj.gacha_christmas": {
+  "kicker": "Gacha",
+  "title": "Christmas|Gacha",
+  "bg": "bg_snow_village",
+  "accent": "#2f8fd6",
+  "rim": "rgba(140,210,255,.6)",
+  "glow": "rgba(120,200,255,.35)",
+  "heroes": [
+   {
+    "art": "xmas_ape_king",
+    "h": 0.86,
+    "cx": 0.74
+   },
+   {
+    "art": "dark_santa",
+    "h": 0.76,
+    "cx": 0.9
+   }
+  ],
+  "banner": true
+ },
+ "gj.gacha_summer": {
+  "kicker": "Gacha",
+  "title": "Summer|Gacha",
+  "bg": "bg_lake",
+  "accent": "#1f9fc4",
+  "rim": "rgba(120,230,255,.55)",
+  "glow": "rgba(90,210,255,.35)",
+  "heroes": [
+   {
+    "art": "poseidon",
+    "h": 0.78,
+    "cx": 0.78,
+    "by": 1.02
+   }
+  ],
+  "banner": true
+ },
+ "gj.gacha_valentine": {
+  "kicker": "Gacha",
+  "title": "Valentine|Gacha",
+  "bg": "bg_candy",
+  "accent": "#e0457b",
+  "rim": "rgba(255,140,190,.6)",
+  "glow": "rgba(255,120,180,.35)",
+  "heroes": [
+   {
+    "art": "choco_thief",
+    "h": 0.88,
+    "cx": 0.74
+   },
+   {
+    "art": "choco_commander",
+    "h": 0.78,
+    "cx": 0.9
+   }
+  ],
+  "banner": true
+ },
+ "gj.gacha_easter": {
+  "kicker": "Gacha",
+  "title": "Easter|Gacha",
+  "bg": "bg_easter",
+  "accent": "#3f9d3a",
+  "rim": "rgba(170,255,140,.5)",
+  "glow": "rgba(150,255,120,.32)",
+  "heroes": [
+   {
+    "art": "rabbit_fighter",
+    "h": 0.92,
+    "cx": 0.74
+   },
+   {
+    "art": "rabbit_samurai",
+    "h": 0.8,
+    "cx": 0.9
+   }
+  ],
+  "banner": true
+ },
+ "gj.gacha_anniversary": {
+  "kicker": "Gacha",
+  "title": "Anniversary|Gacha",
+  "bg": "bg_ns_anniversary",
+  "accent": "#e0a028",
+  "rim": "rgba(255,215,120,.6)",
+  "glow": "rgba(255,200,90,.35)",
+  "banner": true,
+  "heroes": [
+   {
+    "art": "ebisu",
+    "h": 0.92,
+    "cx": 0.74
+   },
+   {
+    "art": "fukurokuju",
+    "h": 0.86,
+    "cx": 0.9
+   }
+  ]
+ },
+ "halloween2016": {
+  "kicker": "Halloween",
+  "title": "Halloween|Event",
+  "bg": "bg_halloween_street",
+  "accent": "#e2681f",
+  "rim": "rgba(255,140,40,.55)",
+  "glow": "rgba(255,120,30,.38)",
+  "heroes": [
+   {
+    "art": "captain_skeleton",
+    "h": 0.86,
+    "cx": 0.7
+   },
+   {
+    "art": "white_werewolf",
+    "h": 0.72,
+    "cx": 0.88
+   },
+   {
+    "art": "geisha_ghost",
+    "h": 0.8,
+    "cx": 0.56,
+    "flip": true
+   },
+   {
+    "art": "golden_joker",
+    "h": 0.6,
+    "cx": 0.98
+   }
+  ],
+  "banner": true
+ },
+ "double_xp": {
+  "kicker": "Weekend Bonus",
+  "title": "Double XP|Weekend",
+  "bg": "bg_dojo",
+  "heroes": [
+   {
+    "art": "kage_b",
+    "h": 0.95,
+    "cx": 0.82,
+    "by": 1.03
+   }
+  ],
+  "badge": {
+   "text": "2× XP",
+   "x": 0.47,
+   "y": 0.1,
+   "size": 92
+  },
+  "banner": false
+ },
+ "hunting_drop": {
+  "kicker": "Hunting House",
+  "title": "Double|Drops",
+  "bg": "bg_hunting",
+  "heroes": [
+   {
+    "art": "hachibi_father",
+    "h": 0.78,
+    "cx": 0.78,
+    "by": 0.98
+   }
+  ],
+  "badge": {
+   "text": "2×",
+   "small": "DROPS",
+   "x": 0.5,
+   "y": 0.08,
+   "size": 96
+  },
+  "banner": false
+ },
+ "hunting_special": {
+  "kicker": "Hunting House",
+  "title": "Special Boss|Weekend",
+  "bg": "bg_torii",
+  "accent": "#d9552b",
+  "rim": "rgba(255,110,60,.6)",
+  "glow": "rgba(255,90,40,.4)",
+  "heroes": [
+   {
+    "art": "kyubi_father",
+    "h": 0.82,
+    "cx": 0.76,
+    "by": 0.98
+   }
+  ],
+  "banner": false
+ },
+ "store_sale.payday": {
+  "kicker": "Store Bonus",
+  "title": "Payday|Bonus",
+  "bg": "bg_sunburst",
+  "accent": "#d9922b",
+  "rim": "rgba(255,210,90,.6)",
+  "glow": "rgba(255,200,80,.42)",
+  "heroes": [
+   {
+    "art": "coin_token",
+    "h": 0.62,
+    "cx": 0.76,
+    "by": 0.82
+   },
+   {
+    "art": "coin_gold",
+    "h": 0.4,
+    "cx": 0.91,
+    "by": 0.98
+   }
+  ],
+  "badge": {
+   "text": "+20%",
+   "small": "TOKENS",
+   "x": 0.5,
+   "y": 0.12,
+   "size": 90
+  },
+  "banner": false
+ },
+ "store_sale.halloween": {
+  "kicker": "Store Bonus",
+  "title": "Halloween|Store Bonus",
+  "bg": "bg_halloween_arena",
+  "accent": "#e2681f",
+  "rim": "rgba(255,140,40,.55)",
+  "glow": "rgba(255,120,30,.38)",
+  "heroes": [
+   {
+    "art": "pumpkin_king",
+    "h": 0.92,
+    "cx": 0.86,
+    "by": 1.02
+   },
+   {
+    "art": "coin_token",
+    "h": 0.5,
+    "cx": 0.66,
+    "by": 0.86
+   }
+  ],
+  "badge": {
+   "text": "+30%",
+   "small": "TOKENS",
+   "x": 0.47,
+   "y": 0.08,
+   "size": 84
+  },
+  "banner": false
+ },
+ "store_sale.blackfriday": {
+  "kicker": "Store Sale",
+  "title": "Black|Friday",
+  "bg": "bg_night_sky",
+  "accent": "#d9922b",
+  "rim": "rgba(255,210,90,.6)",
+  "glow": "rgba(255,200,80,.42)",
+  "heroes": [
+   {
+    "art": "coin_token",
+    "h": 0.62,
+    "cx": 0.76,
+    "by": 0.82
+   },
+   {
+    "art": "coin_gold",
+    "h": 0.4,
+    "cx": 0.91,
+    "by": 0.98
+   }
+  ],
+  "badge": {
+   "text": "-25%",
+   "small": "EVERYTHING",
+   "x": 0.5,
+   "y": 0.12,
+   "size": 90
+  },
+  "banner": false
+ },
+ "store_sale.winter": {
+  "kicker": "Store Bonus",
+  "title": "Winter|Festival",
+  "bg": "bg_snow_village",
+  "accent": "#2f8fd6",
+  "rim": "rgba(140,210,255,.6)",
+  "glow": "rgba(120,200,255,.35)",
+  "heroes": [
+   {
+    "art": "coin_token",
+    "h": 0.62,
+    "cx": 0.76,
+    "by": 0.82
+   },
+   {
+    "art": "coin_gold",
+    "h": 0.4,
+    "cx": 0.91,
+    "by": 0.98
+   }
+  ],
+  "badge": {
+   "text": "+30%",
+   "small": "TOKENS",
+   "x": 0.5,
+   "y": 0.12,
+   "size": 90
+  },
+  "banner": false
+ },
+ "kage9th": {
+  "kicker": "Anniversary",
+  "title": "The Five Kage",
+  "bg": "bg_kage_hall",
+  "accent": "#d9922b",
+  "rim": "rgba(255,210,90,.6)",
+  "glow": "rgba(255,200,80,.42)",
+  "heroes": [
+   {
+    "art": "kage_b",
+    "h": 0.9,
+    "cx": 0.68
+   },
+   {
+    "art": "kage_a",
+    "h": 0.92,
+    "cx": 0.88
+   }
+  ],
+  "banner": true
+ },
+ "gauntlet": {
+  "kicker": "Event",
+  "title": "Six-Element|Gauntlet",
+  "bg": "bg_space",
+  "accent": "#d9552b",
+  "rim": "rgba(255,110,60,.6)",
+  "glow": "rgba(255,90,40,.4)",
+  "heroes": [
+   {
+    "art": "bg_elements",
+    "h": 0.95,
+    "cx": 0.72,
+    "by": 0.98,
+    "blend": "screen"
+   }
+  ],
+  "banner": true
+ },
+ "offer.merchant": {
+  "kicker": "Limited Store",
+  "title": "Mysterious|Merchant",
+  "bg": "bg_festival_night",
+  "accent": "#d9922b",
+  "rim": "rgba(255,210,90,.6)",
+  "glow": "rgba(255,200,80,.42)",
+  "heroes": [
+   {
+    "art": "hooded_ghost",
+    "h": 0.8,
+    "cx": 0.74,
+    "by": 0.96
+   },
+   {
+    "art": "coin_gold",
+    "h": 0.3,
+    "cx": 0.9,
+    "by": 0.94
+   }
+  ],
+  "banner": true
+ },
+ "offer.deals": {
+  "kicker": "Limited Time",
+  "title": "Special|Deals",
+  "bg": "bg_festival_night",
+  "accent": "#d9922b",
+  "rim": "rgba(255,210,90,.6)",
+  "glow": "rgba(255,200,80,.42)",
+  "heroes": [
+   {
+    "art": "coin_token",
+    "h": 0.62,
+    "cx": 0.74,
+    "by": 0.82
+   },
+   {
+    "art": "coin_gold",
+    "h": 0.4,
+    "cx": 0.89,
+    "by": 0.98
+   }
+  ],
+  "banner": false
+ },
+ "offer.tailed_beasts": {
+  "kicker": "Limited Offer",
+  "title": "Tailed Beast|Week",
+  "bg": "bg_fire",
+  "accent": "#d9552b",
+  "rim": "rgba(255,110,60,.6)",
+  "glow": "rgba(255,90,40,.4)",
+  "heroes": [
+   {
+    "art": "fox_nine",
+    "h": 0.7,
+    "cx": 0.74,
+    "by": 0.96
+   },
+   {
+    "art": "fox_rainbow",
+    "h": 0.5,
+    "cx": 0.92,
+    "by": 0.98
+   },
+   {
+    "art": "fox_ink",
+    "h": 0.5,
+    "cx": 0.56,
+    "by": 0.98,
+    "flip": true
+   }
+  ],
+  "banner": true
+ },
+ "offer.battle_soul": {
+  "kicker": "Limited Offer",
+  "title": "Battle Soul",
+  "bg": "bg_arena",
+  "accent": "#d9552b",
+  "rim": "rgba(255,110,60,.6)",
+  "glow": "rgba(255,90,40,.4)",
+  "heroes": [
+   {
+    "art": "iron_ninja",
+    "h": 0.8,
+    "cx": 0.74,
+    "by": 0.92
+   }
+  ],
+  "banner": true
+ },
+ "offer.iron_patriot": {
+  "kicker": "Limited Offer",
+  "title": "Iron Patriot",
+  "bg": "bg_village",
+  "accent": "#2f6fd6",
+  "rim": "rgba(120,170,255,.6)",
+  "glow": "rgba(110,160,255,.38)",
+  "heroes": [
+   {
+    "art": "iron_ninja",
+    "h": 0.8,
+    "cx": 0.74,
+    "by": 0.92,
+    "flip": true
+   }
+  ],
+  "banner": true,
+  "bannerHeroes": [
+   {
+    "art": "iron_ninja",
+    "h": 0.8,
+    "cx": 0.74,
+    "bx": 0.38,
+    "by": 0.92
+   }
+  ]
+ },
+ "offer.fathers_day": {
+  "kicker": "Limited Offer",
+  "title": "Father's Day|Packages",
+  "bg": "bg_kage_hall",
+  "accent": "#d9922b",
+  "rim": "rgba(255,210,90,.6)",
+  "glow": "rgba(255,200,80,.42)",
+  "heroes": [
+   {
+    "art": "kage_a",
+    "h": 0.94,
+    "cx": 0.76,
+    "by": 1.02
+   }
+  ],
+  "banner": true
+ },
+ "fathersday2015": {
+  "kicker": "Event",
+  "title": "Odin's Trial",
+  "bg": "bg_heaven",
+  "accent": "#d9922b",
+  "rim": "rgba(255,210,90,.6)",
+  "glow": "rgba(255,200,80,.42)",
+  "heroes": [
+   {
+    "art": "odin",
+    "h": 0.8,
+    "cx": 0.74
+   },
+   {
+    "art": "huginn",
+    "h": 0.5,
+    "cx": 0.92,
+    "by": 0.6
+   },
+   {
+    "art": "muninn",
+    "h": 0.46,
+    "cx": 0.58,
+    "by": 0.5,
+    "flip": true
+   }
+  ],
+  "banner": true
+ },
+ "offer.childrens_day": {
+  "kicker": "Event",
+  "title": "Children's Day",
+  "bg": "bg_easter",
+  "accent": "#3f9d3a",
+  "rim": "rgba(170,255,140,.5)",
+  "glow": "rgba(150,255,120,.32)",
+  "heroes": [
+   {
+    "art": "sunflower_monster",
+    "h": 0.92,
+    "cx": 0.76
+   }
+  ],
+  "banner": true
+ },
+ "mothersday2016": {
+  "kicker": "Event",
+  "title": "Mother's Day",
+  "bg": "bg_candy",
+  "accent": "#e0457b",
+  "rim": "rgba(255,140,190,.6)",
+  "glow": "rgba(255,120,180,.35)",
+  "heroes": [
+   {
+    "art": "blossom_spirit",
+    "h": 0.9,
+    "cx": 0.76
+   }
+  ],
+  "banner": true
+ },
+ "wishing_tree": {
+  "kicker": "Event",
+  "title": "The Wishing|Tree",
+  "bg": "bg_easter",
+  "accent": "#3f9d3a",
+  "rim": "rgba(170,255,140,.5)",
+  "glow": "rgba(150,255,120,.32)",
+  "heroes": [
+   {
+    "art": "wishing_tree",
+    "h": 0.9,
+    "cx": 0.76,
+    "by": 0.98
+   }
+  ],
+  "banner": true
+ },
+ "offer.rabbit_boxing": {
+  "kicker": "Easter Kinjutsu",
+  "title": "Rabbit|Boxing",
+  "bg": "bg_easter",
+  "accent": "#3f9d3a",
+  "rim": "rgba(170,255,140,.5)",
+  "glow": "rgba(150,255,120,.32)",
+  "heroes": [
+   {
+    "art": "rabbit_fighter",
+    "h": 0.94,
+    "cx": 0.76
+   }
+  ],
+  "banner": true
+ },
+ "soccer_fever": {
+  "kicker": "Event",
+  "title": "Soccer Fever",
+  "bg": "bg_stadium",
+  "accent": "#3f9d3a",
+  "rim": "rgba(170,255,140,.5)",
+  "glow": "rgba(150,255,120,.32)",
+  "heroes": [
+   {
+    "art": "golden_ball",
+    "h": 0.62,
+    "cx": 0.76,
+    "by": 0.84
+   }
+  ],
+  "banner": true
+ },
+ "pvp_season": {
+  "kicker": "Arena",
+  "title": "Season|Results",
+  "bg": "bg_arena",
+  "heroes": [
+   {
+    "art": "kage_b",
+    "h": 0.9,
+    "cx": 0.66
+   },
+   {
+    "art": "boss_begal",
+    "h": 0.88,
+    "cx": 0.88,
+    "flip": true
+   }
+  ],
+  "banner": false
+ },
+ "topic.update": {
+  "kicker": "News",
+  "title": "Game Update",
+  "bg": "bg_dojo",
+  "heroes": [
+   {
+    "art": "tengu_goblin",
+    "h": 0.86,
+    "cx": 0.76
+   }
+  ],
+  "banner": false
+ },
+ "topic.welcome": {
+  "kicker": "Welcome",
+  "title": "Welcome to|Genjutsu",
+  "bg": "bg_village",
+  "heroes": [
+   {
+    "art": "kage_b",
+    "h": 0.92,
+    "cx": 0.68
+   },
+   {
+    "art": "kage_a",
+    "h": 0.9,
+    "cx": 0.88
+   }
+  ],
+  "banner": false
+ },
+ "topic.clan": {
+  "kicker": "Clans",
+  "title": "Clan News",
+  "bg": "bg_torii",
+  "heroes": [
+   {
+    "art": "rabbit_samurai",
+    "h": 0.86,
+    "cx": 0.7
+   },
+   {
+    "art": "skeleton_ninja",
+    "h": 0.8,
+    "cx": 0.88
+   }
+  ],
+  "banner": false
+ },
+ "topic.default": {
+  "kicker": "News",
+  "title": "Genjutsu|News",
+  "bg": "bg_village",
+  "heroes": [
+   {
+    "art": "kage_b",
+    "h": 0.92,
+    "cx": 0.76
+   }
+  ],
+  "banner": false
+ },
+ "offer.soccer_packages": {
+  "kicker": "Limited Offer",
+  "title": "Soccer Fever|Packages",
+  "bg": "bg_stadium",
+  "accent": "#3f9d3a",
+  "rim": "rgba(170,255,140,.5)",
+  "glow": "rgba(150,255,120,.32)",
+  "heroes": [
+   {
+    "art": "striker_wolf",
+    "h": 0.8,
+    "cx": 0.74,
+    "by": 0.95
+   },
+   {
+    "art": "golden_ball",
+    "h": 0.26,
+    "cx": 0.93,
+    "by": 0.97
+   }
+  ],
+  "banner": true
+ }
+}

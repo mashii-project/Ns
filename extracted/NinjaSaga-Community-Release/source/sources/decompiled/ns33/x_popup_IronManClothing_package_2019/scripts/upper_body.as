@@ -1,0 +1,15 @@
+package
+{
+   import flash.display.MovieClip;
+   
+   [Embed(source="/_assets/assets.swf", symbol="symbol29")]
+   public dynamic class upper_body extends MovieClip
+   {
+      
+      public function upper_body()
+      {
+         super();
+      }
+   }
+}
+

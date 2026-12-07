@@ -1,0 +1,2225 @@
+[
+ {
+  "swf": "gj/ns/ExoticPackage.swf",
+  "bitmap": 5,
+  "picture": "97d14f0205363060",
+  "size": [
+   406,
+   286
+  ],
+  "logos": [
+   {
+    "logo": "sage",
+    "x": 147,
+    "y": 149,
+    "width": 99,
+    "score": 0.871
+   }
+  ],
+  "file": "baked/97d14f0205363060.png"
+ },
+ {
+  "swf": "swf/icons/wf_100.swf",
+  "bitmap": 1,
+  "picture": "e413072f4e4a8a2c",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 61,
+    "y": 147,
+    "width": 57,
+    "score": 0.913
+   }
+  ],
+  "file": "baked/e413072f4e4a8a2c.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_101.swf",
+  "bitmap": 1,
+  "picture": "2de3c87ea1c12a7f",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 61,
+    "y": 148,
+    "width": 57,
+    "score": 0.931
+   }
+  ],
+  "file": "baked/2de3c87ea1c12a7f.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_102.swf",
+  "bitmap": 1,
+  "picture": "a9754ac287df84ce",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 61,
+    "y": 147,
+    "width": 57,
+    "score": 0.913
+   }
+  ],
+  "file": "baked/a9754ac287df84ce.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_27.swf",
+  "bitmap": 5,
+  "picture": "822f563cdb7288c7",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 52,
+    "y": 124,
+    "width": 94,
+    "score": 0.961
+   }
+  ],
+  "file": "baked/822f563cdb7288c7.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_30.swf",
+  "bitmap": 1,
+  "picture": "01f4b2f3bd363126",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 18,
+    "y": 148,
+    "width": 61,
+    "score": 0.822
+   }
+  ],
+  "file": "baked/01f4b2f3bd363126.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_31.swf",
+  "bitmap": 1,
+  "picture": "ace853524ce4c422",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 18,
+    "y": 148,
+    "width": 61,
+    "score": 0.822
+   }
+  ],
+  "file": "baked/ace853524ce4c422.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_34.swf",
+  "bitmap": 1,
+  "picture": "8b94a887ee8a244f",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 135,
+    "y": 150,
+    "width": 49,
+    "score": 0.931
+   }
+  ],
+  "file": "baked/8b94a887ee8a244f.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_35.swf",
+  "bitmap": 1,
+  "picture": "07ff3e137da4ca88",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 135,
+    "y": 150,
+    "width": 49,
+    "score": 0.931
+   }
+  ],
+  "file": "baked/07ff3e137da4ca88.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_36.swf",
+  "bitmap": 1,
+  "picture": "7e0ea5d71840eac6",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 135,
+    "y": 150,
+    "width": 49,
+    "score": 0.931
+   }
+  ],
+  "file": "baked/7e0ea5d71840eac6.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_37.swf",
+  "bitmap": 1,
+  "picture": "4e5d8c12e169fe53",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 135,
+    "y": 150,
+    "width": 49,
+    "score": 0.931
+   }
+  ],
+  "file": "baked/4e5d8c12e169fe53.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_38.swf",
+  "bitmap": 1,
+  "picture": "8a0b4a61fa67a7f0",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 135,
+    "y": 150,
+    "width": 49,
+    "score": 0.931
+   }
+  ],
+  "file": "baked/8a0b4a61fa67a7f0.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_39.swf",
+  "bitmap": 1,
+  "picture": "d97557929f0c5121",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 135,
+    "y": 150,
+    "width": 49,
+    "score": 0.931
+   }
+  ],
+  "file": "baked/d97557929f0c5121.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_40.swf",
+  "bitmap": 1,
+  "picture": "ff65c35a61840883",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 135,
+    "y": 150,
+    "width": 49,
+    "score": 0.931
+   }
+  ],
+  "file": "baked/ff65c35a61840883.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_41.swf",
+  "bitmap": 1,
+  "picture": "3d10a09a3f19dc94",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 135,
+    "y": 150,
+    "width": 49,
+    "score": 0.931
+   }
+  ],
+  "file": "baked/3d10a09a3f19dc94.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_70.swf",
+  "bitmap": 1,
+  "picture": "c82edabababdcf98",
+  "size": [
+   100,
+   100
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 65,
+    "y": 75,
+    "width": 33,
+    "score": 0.895
+   }
+  ],
+  "file": "baked/c82edabababdcf98.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_71.swf",
+  "bitmap": 1,
+  "picture": "430ab57d5faf8542",
+  "size": [
+   100,
+   100
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 65,
+    "y": 75,
+    "width": 33,
+    "score": 0.89
+   }
+  ],
+  "file": "baked/430ab57d5faf8542.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_72.swf",
+  "bitmap": 1,
+  "picture": "74b0f5c928af8e92",
+  "size": [
+   100,
+   100
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 65,
+    "y": 75,
+    "width": 33,
+    "score": 0.88
+   }
+  ],
+  "file": "baked/74b0f5c928af8e92.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_73.swf",
+  "bitmap": 1,
+  "picture": "73dc4c4a6517476f",
+  "size": [
+   100,
+   100
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 65,
+    "y": 75,
+    "width": 33,
+    "score": 0.904
+   }
+  ],
+  "file": "baked/73dc4c4a6517476f.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_74.swf",
+  "bitmap": 1,
+  "picture": "952ee9ef06b4c159",
+  "size": [
+   100,
+   100
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 65,
+    "y": 75,
+    "width": 33,
+    "score": 0.893
+   }
+  ],
+  "file": "baked/952ee9ef06b4c159.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_75.swf",
+  "bitmap": 1,
+  "picture": "b2b185bdb8733f35",
+  "size": [
+   100,
+   100
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 65,
+    "y": 75,
+    "width": 33,
+    "score": 0.887
+   }
+  ],
+  "file": "baked/b2b185bdb8733f35.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_76.swf",
+  "bitmap": 1,
+  "picture": "8962e1fd4a78d694",
+  "size": [
+   100,
+   100
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 65,
+    "y": 75,
+    "width": 33,
+    "score": 0.889
+   }
+  ],
+  "file": "baked/8962e1fd4a78d694.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_77.swf",
+  "bitmap": 1,
+  "picture": "6cd5066147341a69",
+  "size": [
+   100,
+   100
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 65,
+    "y": 75,
+    "width": 33,
+    "score": 0.914
+   }
+  ],
+  "file": "baked/6cd5066147341a69.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_79.swf",
+  "bitmap": 1,
+  "picture": "7ea5ea562791097e",
+  "size": [
+   100,
+   100
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 65,
+    "y": 75,
+    "width": 33,
+    "score": 0.89
+   }
+  ],
+  "file": "baked/7ea5ea562791097e.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_80.swf",
+  "bitmap": 1,
+  "picture": "9f12bdd0f4fb90f3",
+  "size": [
+   100,
+   100
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 65,
+    "y": 75,
+    "width": 33,
+    "score": 0.92
+   }
+  ],
+  "file": "baked/9f12bdd0f4fb90f3.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_81.swf",
+  "bitmap": 1,
+  "picture": "d183fbf4bf8caead",
+  "size": [
+   100,
+   100
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 65,
+    "y": 75,
+    "width": 33,
+    "score": 0.92
+   }
+  ],
+  "file": "baked/d183fbf4bf8caead.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_82.swf",
+  "bitmap": 1,
+  "picture": "417355e52dc1adb0",
+  "size": [
+   100,
+   100
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 65,
+    "y": 75,
+    "width": 33,
+    "score": 0.917
+   }
+  ],
+  "file": "baked/417355e52dc1adb0.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_83.swf",
+  "bitmap": 1,
+  "picture": "d9c02f0fa6fc5a0d",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 18,
+    "y": 155,
+    "width": 55,
+    "score": 0.956
+   }
+  ],
+  "file": "baked/d9c02f0fa6fc5a0d.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_84.swf",
+  "bitmap": 1,
+  "picture": "9c5c5eff43b6137b",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 125,
+    "y": 155,
+    "width": 55,
+    "score": 0.956
+   }
+  ],
+  "file": "baked/9c5c5eff43b6137b.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_92.swf",
+  "bitmap": 1,
+  "picture": "bf30cde2c83420ca",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 57,
+    "y": 127,
+    "width": 85,
+    "score": 0.956
+   }
+  ],
+  "file": "baked/bf30cde2c83420ca.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_93.swf",
+  "bitmap": 1,
+  "picture": "8367f531d684c424",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 57,
+    "y": 127,
+    "width": 85,
+    "score": 0.951
+   }
+  ],
+  "file": "baked/8367f531d684c424.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_94.swf",
+  "bitmap": 1,
+  "picture": "d29c1accd6856ff5",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 112,
+    "y": 143,
+    "width": 66,
+    "score": 0.942
+   }
+  ],
+  "file": "baked/d29c1accd6856ff5.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_95.swf",
+  "bitmap": 1,
+  "picture": "9f2c56e4ed37b01b",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 73,
+    "y": 139,
+    "width": 66,
+    "score": 0.942
+   }
+  ],
+  "file": "baked/9f2c56e4ed37b01b.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_97.swf",
+  "bitmap": 1,
+  "picture": "da8e665aee7c3fda",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 61,
+    "y": 148,
+    "width": 57,
+    "score": 0.931
+   }
+  ],
+  "file": "baked/da8e665aee7c3fda.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_98.swf",
+  "bitmap": 1,
+  "picture": "3f99dd70c19ee4ea",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 61,
+    "y": 148,
+    "width": 57,
+    "score": 0.931
+   }
+  ],
+  "file": "baked/3f99dd70c19ee4ea.jpg"
+ },
+ {
+  "swf": "swf/icons/wf_99.swf",
+  "bitmap": 1,
+  "picture": "ab9f021c608e6831",
+  "size": [
+   200,
+   200
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 61,
+    "y": 148,
+    "width": 57,
+    "score": 0.931
+   }
+  ],
+  "file": "baked/ab9f021c608e6831.jpg"
+ },
+ {
+  "swf": "swf/items/set_1140_0.swf",
+  "bitmap": 66,
+  "picture": "b1846ab2d4ece77e",
+  "size": [
+   1112,
+   1370
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 163,
+    "y": 8,
+    "width": 131,
+    "score": 0.912
+   }
+  ],
+  "file": "baked/b1846ab2d4ece77e.jpg"
+ },
+ {
+  "swf": "swf/items/set_1259_0.swf",
+  "bitmap": 65,
+  "picture": "e5c837dc26a7c1dc",
+  "size": [
+   1754,
+   948
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 14,
+    "y": 19,
+    "width": 228,
+    "score": 0.914
+   }
+  ],
+  "file": "baked/e5c837dc26a7c1dc.jpg"
+ },
+ {
+  "swf": "swf/library/library.swf",
+  "bitmap": 1568,
+  "picture": "bb0ad3c6c91d1e59",
+  "size": [
+   100,
+   100
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 9,
+    "y": 58,
+    "width": 49,
+    "score": 0.954
+   }
+  ],
+  "file": "baked/bb0ad3c6c91d1e59.png"
+ },
+ {
+  "swf": "swf/library/library.swf",
+  "bitmap": 1571,
+  "picture": "210965c1383e4e08",
+  "size": [
+   100,
+   100
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 33,
+    "y": 49,
+    "width": 35,
+    "score": 0.924
+   }
+  ],
+  "file": "baked/210965c1383e4e08.jpg"
+ },
+ {
+  "swf": "swf/library/library.swf",
+  "bitmap": 1574,
+  "picture": "5b6ec69326752778",
+  "size": [
+   100,
+   100
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 60,
+    "y": 69,
+    "width": 33,
+    "score": 0.829
+   }
+  ],
+  "file": "baked/5b6ec69326752778.png"
+ },
+ {
+  "swf": "swf/library/library.swf",
+  "bitmap": 1583,
+  "picture": "f4ed41575c2692bf",
+  "size": [
+   100,
+   100
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 44,
+    "y": 58,
+    "width": 50,
+    "score": 0.96
+   }
+  ],
+  "file": "baked/f4ed41575c2692bf.png"
+ },
+ {
+  "swf": "swf/library/library.swf",
+  "bitmap": 1589,
+  "picture": "b49bd944c6c772d2",
+  "size": [
+   100,
+   100
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 9,
+    "y": 58,
+    "width": 49,
+    "score": 0.955
+   }
+  ],
+  "file": "baked/b49bd944c6c772d2.png"
+ },
+ {
+  "swf": "swf/library/library.swf",
+  "bitmap": 1592,
+  "picture": "01c8d0860fe690e3",
+  "size": [
+   100,
+   100
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 44,
+    "y": 58,
+    "width": 50,
+    "score": 0.956
+   }
+  ],
+  "file": "baked/01c8d0860fe690e3.png"
+ },
+ {
+  "swf": "swf/library/library.swf",
+  "bitmap": 1601,
+  "picture": "b7f2b88a8f75d990",
+  "size": [
+   100,
+   100
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 44,
+    "y": 58,
+    "width": 50,
+    "score": 0.96
+   }
+  ],
+  "file": "baked/b7f2b88a8f75d990.png"
+ },
+ {
+  "swf": "swf/library/library.swf",
+  "bitmap": 1604,
+  "picture": "bccdccb839d02de7",
+  "size": [
+   417,
+   417
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 186,
+    "y": 242,
+    "width": 206,
+    "score": 0.98
+   }
+  ],
+  "file": "baked/bccdccb839d02de7.png"
+ },
+ {
+  "swf": "swf/library/library.swf",
+  "bitmap": 1619,
+  "picture": "7d97b36046d4af57",
+  "size": [
+   100,
+   100
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 57,
+    "y": 68,
+    "width": 42,
+    "score": 0.88
+   }
+  ],
+  "file": "baked/7d97b36046d4af57.jpg"
+ },
+ {
+  "swf": "swf/library/library.swf",
+  "bitmap": 4050,
+  "picture": "60322512355f2347",
+  "size": [
+   800,
+   600
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 259,
+    "y": 282,
+    "width": 282,
+    "score": 0.985
+   }
+  ],
+  "file": "baked/60322512355f2347.png"
+ },
+ {
+  "swf": "swf/mission/mission_155.swf",
+  "bitmap": 13,
+  "picture": "bf4af1d1984f4e18",
+  "size": [
+   700,
+   415
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 15,
+    "y": 349,
+    "width": 73,
+    "score": 0.845
+   }
+  ],
+  "file": "baked/bf4af1d1984f4e18.jpg"
+ },
+ {
+  "swf": "swf/mission/mission_155.swf",
+  "bitmap": 18,
+  "picture": "8257125ea05095e5",
+  "size": [
+   700,
+   415
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 15,
+    "y": 349,
+    "width": 73,
+    "score": 0.844
+   }
+  ],
+  "file": "baked/8257125ea05095e5.jpg"
+ },
+ {
+  "swf": "swf/mission/mission_155.swf",
+  "bitmap": 21,
+  "picture": "10d573f684dfbf40",
+  "size": [
+   550,
+   400
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 208,
+    "y": 76,
+    "width": 161,
+    "score": 0.888
+   }
+  ],
+  "file": "baked/10d573f684dfbf40.jpg"
+ },
+ {
+  "swf": "swf/mission/mission_155.swf",
+  "bitmap": 23,
+  "picture": "63cec0d2cfe8a1ab",
+  "size": [
+   1146,
+   833
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 433,
+    "y": 158,
+    "width": 335,
+    "score": 0.867
+   }
+  ],
+  "file": "baked/63cec0d2cfe8a1ab.jpg"
+ },
+ {
+  "swf": "swf/mission/mission_155.swf",
+  "bitmap": 26,
+  "picture": "220d41fb8acc95e9",
+  "size": [
+   694,
+   555
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 518,
+    "y": 64,
+    "width": 145,
+    "score": 0.894
+   }
+  ],
+  "file": "baked/220d41fb8acc95e9.jpg"
+ },
+ {
+  "swf": "swf/mission/mission_155.swf",
+  "bitmap": 28,
+  "picture": "e933ae52aff3bc0f",
+  "size": [
+   500,
+   400
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 373,
+    "y": 45,
+    "width": 106,
+    "score": 0.879
+   }
+  ],
+  "file": "baked/e933ae52aff3bc0f.jpg"
+ },
+ {
+  "swf": "swf/mission/mission_155.swf",
+  "bitmap": 31,
+  "picture": "60c5e7d8d1576378",
+  "size": [
+   550,
+   400
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 430,
+    "y": 5,
+    "width": 103,
+    "score": 0.906
+   }
+  ],
+  "file": "baked/60c5e7d8d1576378.jpg"
+ },
+ {
+  "swf": "swf/mission/mission_155.swf",
+  "bitmap": 33,
+  "picture": "85b77c7fcf6a223f",
+  "size": [
+   550,
+   400
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 430,
+    "y": 5,
+    "width": 103,
+    "score": 0.906
+   }
+  ],
+  "file": "baked/85b77c7fcf6a223f.jpg"
+ },
+ {
+  "swf": "swf/mission/mission_155.swf",
+  "bitmap": 36,
+  "picture": "6fabcc669e98e6df",
+  "size": [
+   550,
+   400
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 8,
+    "y": 315,
+    "width": 103,
+    "score": 0.969
+   }
+  ],
+  "file": "baked/6fabcc669e98e6df.jpg"
+ },
+ {
+  "swf": "swf/mission/mission_155.swf",
+  "bitmap": 38,
+  "picture": "55b4a17b556fac1b",
+  "size": [
+   550,
+   400
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 8,
+    "y": 315,
+    "width": 103,
+    "score": 0.969
+   }
+  ],
+  "file": "baked/55b4a17b556fac1b.jpg"
+ },
+ {
+  "swf": "swf/mission/mission_155.swf",
+  "bitmap": 41,
+  "picture": "030ab0c9da49ff9d",
+  "size": [
+   550,
+   400
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 431,
+    "y": 12,
+    "width": 102,
+    "score": 0.969
+   }
+  ],
+  "file": "baked/030ab0c9da49ff9d.jpg"
+ },
+ {
+  "swf": "swf/mission/mission_155.swf",
+  "bitmap": 43,
+  "picture": "030ab0c9da49ff9d",
+  "size": [
+   550,
+   400
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 431,
+    "y": 12,
+    "width": 102,
+    "score": 0.969
+   }
+  ],
+  "file": "baked/030ab0c9da49ff9d.jpg"
+ },
+ {
+  "swf": "swf/mission/mission_155.swf",
+  "bitmap": 46,
+  "picture": "0885f88c03f0e315",
+  "size": [
+   1024,
+   768
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 27,
+    "y": 22,
+    "width": 258,
+    "score": 0.87
+   }
+  ],
+  "file": "baked/0885f88c03f0e315.jpg"
+ },
+ {
+  "swf": "swf/mission/mission_155.swf",
+  "bitmap": 50,
+  "picture": "7c343c64404f6f8c",
+  "size": [
+   550,
+   400
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 425,
+    "y": 313,
+    "width": 107,
+    "score": 0.908
+   }
+  ],
+  "file": "baked/7c343c64404f6f8c.jpg"
+ },
+ {
+  "swf": "swf/mission/mission_155.swf",
+  "bitmap": 52,
+  "picture": "5232f56ee36b1774",
+  "size": [
+   550,
+   400
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 425,
+    "y": 313,
+    "width": 107,
+    "score": 0.907
+   }
+  ],
+  "file": "baked/5232f56ee36b1774.jpg"
+ },
+ {
+  "swf": "swf/mission/mission_155.swf",
+  "bitmap": 55,
+  "picture": "5694610ce1241d10",
+  "size": [
+   550,
+   400
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 431,
+    "y": 15,
+    "width": 102,
+    "score": 0.971
+   }
+  ],
+  "file": "baked/5694610ce1241d10.jpg"
+ },
+ {
+  "swf": "swf/mission/mission_155.swf",
+  "bitmap": 57,
+  "picture": "4b78a44bfe061ea0",
+  "size": [
+   550,
+   400
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 431,
+    "y": 15,
+    "width": 102,
+    "score": 0.97
+   }
+  ],
+  "file": "baked/4b78a44bfe061ea0.jpg"
+ },
+ {
+  "swf": "swf/mission/mission_155.swf",
+  "bitmap": 60,
+  "picture": "9969c60ac9a8f379",
+  "size": [
+   550,
+   400
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 6,
+    "y": 7,
+    "width": 124,
+    "score": 0.739
+   }
+  ],
+  "file": "baked/9969c60ac9a8f379.jpg"
+ },
+ {
+  "swf": "swf/mission/mission_249.swf",
+  "bitmap": 213,
+  "picture": "bef465ba9ba21367",
+  "size": [
+   950,
+   696
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 294,
+    "y": 618,
+    "width": 93,
+    "score": 0.965
+   },
+   {
+    "logo": "saga",
+    "x": 698,
+    "y": 618,
+    "width": 93,
+    "score": 0.965
+   },
+   {
+    "logo": "saga",
+    "x": 162,
+    "y": 618,
+    "width": 93,
+    "score": 0.965
+   },
+   {
+    "logo": "saga",
+    "x": 562,
+    "y": 618,
+    "width": 93,
+    "score": 0.965
+   },
+   {
+    "logo": "saga",
+    "x": 424,
+    "y": 618,
+    "width": 93,
+    "score": 0.965
+   }
+  ],
+  "file": "baked/bef465ba9ba21367.jpg"
+ },
+ {
+  "swf": "swf/mission/mission_249.swf",
+  "bitmap": 214,
+  "picture": "cf734b5ad2aa2269",
+  "size": [
+   606,
+   447
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 361,
+    "y": 389,
+    "width": 59,
+    "score": 0.912
+   },
+   {
+    "logo": "saga",
+    "x": 447,
+    "y": 389,
+    "width": 59,
+    "score": 0.912
+   },
+   {
+    "logo": "saga",
+    "x": 191,
+    "y": 389,
+    "width": 59,
+    "score": 0.912
+   },
+   {
+    "logo": "saga",
+    "x": 273,
+    "y": 389,
+    "width": 59,
+    "score": 0.912
+   },
+   {
+    "logo": "saga",
+    "x": 110,
+    "y": 389,
+    "width": 59,
+    "score": 0.911
+   }
+  ],
+  "file": "baked/cf734b5ad2aa2269.jpg"
+ },
+ {
+  "swf": "swf/mission/mission_267.swf",
+  "bitmap": 213,
+  "picture": "bef465ba9ba21367",
+  "size": [
+   950,
+   696
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 294,
+    "y": 618,
+    "width": 93,
+    "score": 0.965
+   },
+   {
+    "logo": "saga",
+    "x": 698,
+    "y": 618,
+    "width": 93,
+    "score": 0.965
+   },
+   {
+    "logo": "saga",
+    "x": 162,
+    "y": 618,
+    "width": 93,
+    "score": 0.965
+   },
+   {
+    "logo": "saga",
+    "x": 562,
+    "y": 618,
+    "width": 93,
+    "score": 0.965
+   },
+   {
+    "logo": "saga",
+    "x": 424,
+    "y": 618,
+    "width": 93,
+    "score": 0.965
+   }
+  ],
+  "file": "baked/bef465ba9ba21367.jpg"
+ },
+ {
+  "swf": "swf/mission/mission_267.swf",
+  "bitmap": 214,
+  "picture": "cf734b5ad2aa2269",
+  "size": [
+   606,
+   447
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 361,
+    "y": 389,
+    "width": 59,
+    "score": 0.912
+   },
+   {
+    "logo": "saga",
+    "x": 447,
+    "y": 389,
+    "width": 59,
+    "score": 0.912
+   },
+   {
+    "logo": "saga",
+    "x": 191,
+    "y": 389,
+    "width": 59,
+    "score": 0.912
+   },
+   {
+    "logo": "saga",
+    "x": 273,
+    "y": 389,
+    "width": 59,
+    "score": 0.912
+   },
+   {
+    "logo": "saga",
+    "x": 110,
+    "y": 389,
+    "width": 59,
+    "score": 0.911
+   }
+  ],
+  "file": "baked/cf734b5ad2aa2269.jpg"
+ },
+ {
+  "swf": "swf/panels/Panel_2015_Sage_Profile.swf",
+  "bitmap": 340,
+  "picture": "c777f84ae3655295",
+  "size": [
+   278,
+   278
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 16,
+    "y": 33,
+    "width": 100,
+    "score": 0.892
+   }
+  ],
+  "file": "baked/c777f84ae3655295.jpg"
+ },
+ {
+  "swf": "swf/panels/Panel_80level_mission_map.swf",
+  "bitmap": 142,
+  "picture": "3a16029ed32ee9ff",
+  "size": [
+   296,
+   175
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 8,
+    "y": 125,
+    "width": 67,
+    "score": 0.89
+   }
+  ],
+  "file": "baked/3a16029ed32ee9ff.jpg"
+ },
+ {
+  "swf": "swf/panels/Panel_lv80exam_battle.swf",
+  "bitmap": 148,
+  "picture": "f9e0759b1db594ca",
+  "size": [
+   420,
+   544
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 131,
+    "y": 222,
+    "width": 70,
+    "score": 0.967
+   },
+   {
+    "logo": "saga",
+    "x": 40,
+    "y": 222,
+    "width": 70,
+    "score": 0.967
+   },
+   {
+    "logo": "saga",
+    "x": 221,
+    "y": 222,
+    "width": 70,
+    "score": 0.845
+   }
+  ],
+  "file": "baked/f9e0759b1db594ca.png"
+ },
+ {
+  "swf": "swf/panels/jouninPanel_exam.swf",
+  "bitmap": 13,
+  "picture": "f9e0759b1db594ca",
+  "size": [
+   420,
+   544
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 131,
+    "y": 222,
+    "width": 70,
+    "score": 0.967
+   },
+   {
+    "logo": "saga",
+    "x": 40,
+    "y": 222,
+    "width": 70,
+    "score": 0.967
+   },
+   {
+    "logo": "saga",
+    "x": 221,
+    "y": 222,
+    "width": 70,
+    "score": 0.845
+   }
+  ],
+  "file": "baked/f9e0759b1db594ca.png"
+ },
+ {
+  "swf": "swf/panels/popup_4th_claim_code.swf",
+  "bitmap": 271,
+  "picture": "dd3f586a85850006",
+  "size": [
+   345,
+   345
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 156,
+    "y": 175,
+    "width": 33,
+    "score": 0.941
+   },
+   {
+    "logo": "saga",
+    "x": 300,
+    "y": 140,
+    "width": 37,
+    "score": 0.667
+   },
+   {
+    "logo": "saga",
+    "x": 181,
+    "y": 313,
+    "width": 36,
+    "score": 0.665
+   },
+   {
+    "logo": "saga",
+    "x": 7,
+    "y": 180,
+    "width": 36,
+    "score": 0.646
+   },
+   {
+    "logo": "saga",
+    "x": 128,
+    "y": 8,
+    "width": 36,
+    "score": 0.589
+   }
+  ],
+  "file": "baked/dd3f586a85850006.png"
+ },
+ {
+  "swf": "swf/panels/popup_4th_claim_code_p10.swf",
+  "bitmap": 272,
+  "picture": "dd3f586a85850006",
+  "size": [
+   345,
+   345
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 156,
+    "y": 175,
+    "width": 33,
+    "score": 0.941
+   },
+   {
+    "logo": "saga",
+    "x": 300,
+    "y": 140,
+    "width": 37,
+    "score": 0.667
+   },
+   {
+    "logo": "saga",
+    "x": 181,
+    "y": 313,
+    "width": 36,
+    "score": 0.665
+   },
+   {
+    "logo": "saga",
+    "x": 7,
+    "y": 180,
+    "width": 36,
+    "score": 0.646
+   },
+   {
+    "logo": "saga",
+    "x": 128,
+    "y": 8,
+    "width": 36,
+    "score": 0.589
+   }
+  ],
+  "file": "baked/dd3f586a85850006.png"
+ },
+ {
+  "swf": "swf/panels/popup_4th_claim_code_p11.swf",
+  "bitmap": 272,
+  "picture": "dd3f586a85850006",
+  "size": [
+   345,
+   345
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 156,
+    "y": 175,
+    "width": 33,
+    "score": 0.941
+   },
+   {
+    "logo": "saga",
+    "x": 300,
+    "y": 140,
+    "width": 37,
+    "score": 0.667
+   },
+   {
+    "logo": "saga",
+    "x": 181,
+    "y": 313,
+    "width": 36,
+    "score": 0.665
+   },
+   {
+    "logo": "saga",
+    "x": 7,
+    "y": 180,
+    "width": 36,
+    "score": 0.646
+   },
+   {
+    "logo": "saga",
+    "x": 128,
+    "y": 8,
+    "width": 36,
+    "score": 0.589
+   }
+  ],
+  "file": "baked/dd3f586a85850006.png"
+ },
+ {
+  "swf": "swf/panels/popup_4th_claim_code_p15.swf",
+  "bitmap": 272,
+  "picture": "dd3f586a85850006",
+  "size": [
+   345,
+   345
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 156,
+    "y": 175,
+    "width": 33,
+    "score": 0.941
+   },
+   {
+    "logo": "saga",
+    "x": 300,
+    "y": 140,
+    "width": 37,
+    "score": 0.667
+   },
+   {
+    "logo": "saga",
+    "x": 181,
+    "y": 313,
+    "width": 36,
+    "score": 0.665
+   },
+   {
+    "logo": "saga",
+    "x": 7,
+    "y": 180,
+    "width": 36,
+    "score": 0.646
+   },
+   {
+    "logo": "saga",
+    "x": 128,
+    "y": 8,
+    "width": 36,
+    "score": 0.589
+   }
+  ],
+  "file": "baked/dd3f586a85850006.png"
+ },
+ {
+  "swf": "swf/panels/popup_4th_claim_code_p16.swf",
+  "bitmap": 272,
+  "picture": "dd3f586a85850006",
+  "size": [
+   345,
+   345
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 156,
+    "y": 175,
+    "width": 33,
+    "score": 0.941
+   },
+   {
+    "logo": "saga",
+    "x": 300,
+    "y": 140,
+    "width": 37,
+    "score": 0.667
+   },
+   {
+    "logo": "saga",
+    "x": 181,
+    "y": 313,
+    "width": 36,
+    "score": 0.665
+   },
+   {
+    "logo": "saga",
+    "x": 7,
+    "y": 180,
+    "width": 36,
+    "score": 0.646
+   },
+   {
+    "logo": "saga",
+    "x": 128,
+    "y": 8,
+    "width": 36,
+    "score": 0.589
+   }
+  ],
+  "file": "baked/dd3f586a85850006.png"
+ },
+ {
+  "swf": "swf/panels/popup_4th_claim_code_p17.swf",
+  "bitmap": 272,
+  "picture": "dd3f586a85850006",
+  "size": [
+   345,
+   345
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 156,
+    "y": 175,
+    "width": 33,
+    "score": 0.941
+   },
+   {
+    "logo": "saga",
+    "x": 300,
+    "y": 140,
+    "width": 37,
+    "score": 0.667
+   },
+   {
+    "logo": "saga",
+    "x": 181,
+    "y": 313,
+    "width": 36,
+    "score": 0.665
+   },
+   {
+    "logo": "saga",
+    "x": 7,
+    "y": 180,
+    "width": 36,
+    "score": 0.646
+   },
+   {
+    "logo": "saga",
+    "x": 128,
+    "y": 8,
+    "width": 36,
+    "score": 0.589
+   }
+  ],
+  "file": "baked/dd3f586a85850006.png"
+ },
+ {
+  "swf": "swf/panels/popup_4th_claim_code_p2.swf",
+  "bitmap": 272,
+  "picture": "dd3f586a85850006",
+  "size": [
+   345,
+   345
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 156,
+    "y": 175,
+    "width": 33,
+    "score": 0.941
+   },
+   {
+    "logo": "saga",
+    "x": 300,
+    "y": 140,
+    "width": 37,
+    "score": 0.667
+   },
+   {
+    "logo": "saga",
+    "x": 181,
+    "y": 313,
+    "width": 36,
+    "score": 0.665
+   },
+   {
+    "logo": "saga",
+    "x": 7,
+    "y": 180,
+    "width": 36,
+    "score": 0.646
+   },
+   {
+    "logo": "saga",
+    "x": 128,
+    "y": 8,
+    "width": 36,
+    "score": 0.589
+   }
+  ],
+  "file": "baked/dd3f586a85850006.png"
+ },
+ {
+  "swf": "swf/panels/popup_4th_claim_code_p3.swf",
+  "bitmap": 272,
+  "picture": "dd3f586a85850006",
+  "size": [
+   345,
+   345
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 156,
+    "y": 175,
+    "width": 33,
+    "score": 0.941
+   },
+   {
+    "logo": "saga",
+    "x": 300,
+    "y": 140,
+    "width": 37,
+    "score": 0.667
+   },
+   {
+    "logo": "saga",
+    "x": 181,
+    "y": 313,
+    "width": 36,
+    "score": 0.665
+   },
+   {
+    "logo": "saga",
+    "x": 7,
+    "y": 180,
+    "width": 36,
+    "score": 0.646
+   },
+   {
+    "logo": "saga",
+    "x": 128,
+    "y": 8,
+    "width": 36,
+    "score": 0.589
+   }
+  ],
+  "file": "baked/dd3f586a85850006.png"
+ },
+ {
+  "swf": "swf/panels/popup_4th_claim_code_p4.swf",
+  "bitmap": 272,
+  "picture": "dd3f586a85850006",
+  "size": [
+   345,
+   345
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 156,
+    "y": 175,
+    "width": 33,
+    "score": 0.941
+   },
+   {
+    "logo": "saga",
+    "x": 300,
+    "y": 140,
+    "width": 37,
+    "score": 0.667
+   },
+   {
+    "logo": "saga",
+    "x": 181,
+    "y": 313,
+    "width": 36,
+    "score": 0.665
+   },
+   {
+    "logo": "saga",
+    "x": 7,
+    "y": 180,
+    "width": 36,
+    "score": 0.646
+   },
+   {
+    "logo": "saga",
+    "x": 128,
+    "y": 8,
+    "width": 36,
+    "score": 0.589
+   }
+  ],
+  "file": "baked/dd3f586a85850006.png"
+ },
+ {
+  "swf": "swf/panels/popup_4th_claim_code_p5.swf",
+  "bitmap": 272,
+  "picture": "dd3f586a85850006",
+  "size": [
+   345,
+   345
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 156,
+    "y": 175,
+    "width": 33,
+    "score": 0.941
+   },
+   {
+    "logo": "saga",
+    "x": 300,
+    "y": 140,
+    "width": 37,
+    "score": 0.667
+   },
+   {
+    "logo": "saga",
+    "x": 181,
+    "y": 313,
+    "width": 36,
+    "score": 0.665
+   },
+   {
+    "logo": "saga",
+    "x": 7,
+    "y": 180,
+    "width": 36,
+    "score": 0.646
+   },
+   {
+    "logo": "saga",
+    "x": 128,
+    "y": 8,
+    "width": 36,
+    "score": 0.589
+   }
+  ],
+  "file": "baked/dd3f586a85850006.png"
+ },
+ {
+  "swf": "swf/panels/popup_4th_claim_code_p6.swf",
+  "bitmap": 272,
+  "picture": "dd3f586a85850006",
+  "size": [
+   345,
+   345
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 156,
+    "y": 175,
+    "width": 33,
+    "score": 0.941
+   },
+   {
+    "logo": "saga",
+    "x": 300,
+    "y": 140,
+    "width": 37,
+    "score": 0.667
+   },
+   {
+    "logo": "saga",
+    "x": 181,
+    "y": 313,
+    "width": 36,
+    "score": 0.665
+   },
+   {
+    "logo": "saga",
+    "x": 7,
+    "y": 180,
+    "width": 36,
+    "score": 0.646
+   },
+   {
+    "logo": "saga",
+    "x": 128,
+    "y": 8,
+    "width": 36,
+    "score": 0.589
+   }
+  ],
+  "file": "baked/dd3f586a85850006.png"
+ },
+ {
+  "swf": "swf/panels/popup_4th_claim_code_p7.swf",
+  "bitmap": 272,
+  "picture": "dd3f586a85850006",
+  "size": [
+   345,
+   345
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 156,
+    "y": 175,
+    "width": 33,
+    "score": 0.941
+   },
+   {
+    "logo": "saga",
+    "x": 300,
+    "y": 140,
+    "width": 37,
+    "score": 0.667
+   },
+   {
+    "logo": "saga",
+    "x": 181,
+    "y": 313,
+    "width": 36,
+    "score": 0.665
+   },
+   {
+    "logo": "saga",
+    "x": 7,
+    "y": 180,
+    "width": 36,
+    "score": 0.646
+   },
+   {
+    "logo": "saga",
+    "x": 128,
+    "y": 8,
+    "width": 36,
+    "score": 0.589
+   }
+  ],
+  "file": "baked/dd3f586a85850006.png"
+ },
+ {
+  "swf": "swf/panels/popup_4th_claim_code_p8.swf",
+  "bitmap": 272,
+  "picture": "dd3f586a85850006",
+  "size": [
+   345,
+   345
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 156,
+    "y": 175,
+    "width": 33,
+    "score": 0.941
+   },
+   {
+    "logo": "saga",
+    "x": 300,
+    "y": 140,
+    "width": 37,
+    "score": 0.667
+   },
+   {
+    "logo": "saga",
+    "x": 181,
+    "y": 313,
+    "width": 36,
+    "score": 0.665
+   },
+   {
+    "logo": "saga",
+    "x": 7,
+    "y": 180,
+    "width": 36,
+    "score": 0.646
+   },
+   {
+    "logo": "saga",
+    "x": 128,
+    "y": 8,
+    "width": 36,
+    "score": 0.589
+   }
+  ],
+  "file": "baked/dd3f586a85850006.png"
+ },
+ {
+  "swf": "swf/panels/popup_4th_claim_code_p9.swf",
+  "bitmap": 272,
+  "picture": "dd3f586a85850006",
+  "size": [
+   345,
+   345
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 156,
+    "y": 175,
+    "width": 33,
+    "score": 0.941
+   },
+   {
+    "logo": "saga",
+    "x": 300,
+    "y": 140,
+    "width": 37,
+    "score": 0.667
+   },
+   {
+    "logo": "saga",
+    "x": 181,
+    "y": 313,
+    "width": 36,
+    "score": 0.665
+   },
+   {
+    "logo": "saga",
+    "x": 7,
+    "y": 180,
+    "width": 36,
+    "score": 0.646
+   },
+   {
+    "logo": "saga",
+    "x": 128,
+    "y": 8,
+    "width": 36,
+    "score": 0.589
+   }
+  ],
+  "file": "baked/dd3f586a85850006.png"
+ },
+ {
+  "swf": "swf/panels/special_exam.swf",
+  "bitmap": 178,
+  "picture": "9c9f6615363dd3e5",
+  "size": [
+   960,
+   780
+  ],
+  "logos": [
+   {
+    "logo": "saga",
+    "x": 776,
+    "y": 653,
+    "width": 160,
+    "score": 0.983
+   }
+  ],
+  "file": "baked/9c9f6615363dd3e5.jpg"
+ }
+]

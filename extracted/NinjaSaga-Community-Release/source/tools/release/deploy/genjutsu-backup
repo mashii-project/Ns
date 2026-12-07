@@ -1,0 +1,61 @@
+#!/bin/bash
+# Genjutsu backups: both databases (one consistent mysqldump each) and the files the server cannot
+# make again (.env files, the private keys, uploaded files), every 6 hours by genjutsu-backup.timer,
+# kept 14 days in /var/backups/genjutsu (root only). The website reads backup-status.json: System
+# status shows the last backup, and the watchdog opens a dead letter when none worked for 8 hours.
+#   install -m 700 deploy/genjutsu-backup /usr/local/sbin/genjutsu-backup
+#   MySQL login (read-only user): /root/.genjutsu-backup.cnf, see deploy/INSTALL.md.
+# A backup is a tar of genjutsu.sql.gz, genjutsu_classic.sql.gz and files.tar.gz. To bring one back:
+#   tar -xf genjutsu-<time>.tar && zcat genjutsu_classic.sql.gz | mysql genjutsu_classic   (same for genjutsu)
+set -Eeuo pipefail
+umask 077
+
+APP=/var/www/genjutsu
+DIR=/var/backups/genjutsu
+KEEP_DAYS=14
+LOGIN=/root/.genjutsu-backup.cnf
+STATUS="$APP/server/storage/app/backup-status.json"
+FILE="$DIR/genjutsu-$(date -u +%Y%m%d-%H%M).tar"
+WORK=""
+
+status() {   # ok(true|false) error(json) bytes
+  local tmp kept
+  tmp=$(mktemp)
+  kept=$(find "$DIR" -maxdepth 1 -name 'genjutsu-*.tar' 2>/dev/null | wc -l)
+  printf '{"ok":%s,"at":"%s","file":"%s","bytes":%s,"kept":%s,"error":%s}\n' \
+    "$1" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$(basename "$FILE")" "${3:-0}" "$kept" "$2" > "$tmp"
+  install -o www-data -g www-data -m 644 "$tmp" "$STATUS"
+  rm -f "$tmp"
+}
+
+fail() {
+  trap - ERR
+  [ -n "$WORK" ] && rm -rf "$WORK"
+  rm -f "$FILE.part"
+  status false "\"$(printf '%s' "$1" | tr -d '"\\\r\n' | head -c 200)\"" 0
+  echo "backup failed: $1" >&2
+  exit 1
+}
+trap 'fail "line $LINENO: $BASH_COMMAND"' ERR
+
+mkdir -p "$DIR"
+chmod 700 "$DIR"
+WORK=$(mktemp -d "$DIR/.work.XXXXXX")
+
+for DB in genjutsu genjutsu_classic; do
+  mysqldump --defaults-extra-file="$LOGIN" --single-transaction --quick --routines --triggers --events \
+    --no-tablespaces --hex-blob --default-character-set=utf8mb4 "$DB" | gzip -6 > "$WORK/$DB.sql.gz"
+  gzip -t "$WORK/$DB.sql.gz"
+  zcat "$WORK/$DB.sql.gz" | tail -n 1 | grep -q 'Dump completed' || fail "$DB: the dump did not finish"
+done
+
+tar -C "$APP" -czf "$WORK/files.tar.gz" server/.env server/storage/app/private server/storage/app/public \
+  pvp-server/.env socket-proxy/.env
+tar -C "$WORK" -cf "$FILE.part" .
+mv "$FILE.part" "$FILE"
+rm -rf "$WORK"
+WORK=""
+
+find "$DIR" -maxdepth 1 -name 'genjutsu-*.tar' -mtime +"$KEEP_DAYS" -delete
+status true null "$(stat -c %s "$FILE")"
+echo "backup ok: $(basename "$FILE") $(du -h "$FILE" | cut -f1)"

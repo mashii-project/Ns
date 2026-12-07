@@ -1,0 +1,21 @@
+# The browsers' socket tunnel to the Arena server. /etc/systemd/system/genjutsu-socket-proxy.service, then:
+#   systemctl daemon-reload && systemctl enable --now genjutsu-socket-proxy
+[Unit]
+Description=Genjutsu socket tunnel (socket-proxy)
+After=network.target genjutsu-pvp.service
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/genjutsu/socket-proxy
+ExecStart=/usr/bin/node index.js
+Restart=always
+RestartSec=3
+Environment=NODE_ENV=production
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+
+[Install]
+WantedBy=multi-user.target

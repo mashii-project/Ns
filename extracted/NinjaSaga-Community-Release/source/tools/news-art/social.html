@@ -1,0 +1,106 @@
+<!doctype html>
+<!-- One community picture (Discord, Facebook): social.mjs fills #stage from its list and screenshots it.
+     Same look as the news covers (template.html): game art, dark purple shade, Baloo 2, the logo. -->
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&display=swap">
+<style>
+  html, body { margin: 0; background: #0d0718; }
+  #stage { position: relative; overflow: hidden; background: #0d0718; font-family: 'Baloo 2', sans-serif; }
+  .bg { position: absolute; inset: -12px; background-size: cover; background-position: center; filter: saturate(1.08) brightness(.8); }
+  .tint { position: absolute; inset: 0; mix-blend-mode: soft-light; }
+  .shade { position: absolute; inset: 0; }
+  .left .shade { background: linear-gradient(90deg, rgba(13,7,24,.95) 0%, rgba(13,7,24,.84) 32%, rgba(13,7,24,.3) 56%, rgba(13,7,24,0) 70%),
+                             linear-gradient(0deg, rgba(13,7,24,.7) 0%, rgba(13,7,24,0) 30%); }
+  .center .shade { background: radial-gradient(ellipse at 50% 46%, rgba(13,7,24,.78) 0%, rgba(13,7,24,.5) 34%, rgba(13,7,24,.12) 70%),
+                               linear-gradient(0deg, rgba(13,7,24,.75) 0%, rgba(13,7,24,0) 34%); }
+  .splash .shade { background: radial-gradient(ellipse at 50% 50%, rgba(13,7,24,.92) 0%, rgba(13,7,24,.72) 26%, rgba(13,7,24,.15) 62%),
+                               linear-gradient(0deg, rgba(13,7,24,.6) 0%, rgba(13,7,24,0) 30%); }
+  .glow { position: absolute; border-radius: 50%; background: radial-gradient(circle, var(--glow) 0%, rgba(0,0,0,0) 68%); }
+  .hero { position: absolute; transform-origin: 50% 100%; }
+  .hero.front { filter: drop-shadow(0 0 2px rgba(255,255,255,.35)) drop-shadow(0 0 22px var(--rim)) drop-shadow(0 18px 22px rgba(0,0,0,.65)); }
+  .hero.back { filter: brightness(.62) saturate(.85) drop-shadow(0 0 16px var(--rim)); }
+  .block { position: absolute; display: flex; flex-direction: column; justify-content: center; }
+  .center .block { align-items: center; text-align: center; }
+  .kicker { align-self: flex-start; padding: .2em .75em .1em; border-radius: 999px; background: var(--accent); color: #fff;
+    font-weight: 800; letter-spacing: .14em; text-transform: uppercase; box-shadow: 0 4px 18px rgba(0,0,0,.45); }
+  .center .kicker { align-self: center; }
+  h1 { margin: .18em 0 0; font-weight: 800; line-height: .98; color: #fff;
+    text-shadow: 0 .04em 0 rgba(60,20,110,.9), 0 .1em .36em rgba(0,0,0,.75); }
+  .sub { margin-top: .5em; font-weight: 600; line-height: 1.2; color: #e6d6ff; text-shadow: 0 2px 10px rgba(0,0,0,.8); }
+  .url { margin-top: .7em; align-self: flex-start; padding: .25em .9em .15em; border-radius: 14px; font-weight: 800; color: #fff; letter-spacing: .04em;
+    background: linear-gradient(160deg, #a25cf0, #7a2bb8); border: 2px solid rgba(240,200,255,.7); box-shadow: 0 8px 26px rgba(0,0,0,.5); }
+  .center .url { align-self: center; }
+  .logo { display: block; }
+  .coin { position: absolute; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(circle at 38% 32%, #b8ffd8 0%, #3fdc8c 34%, #129a55 72%, #0b6b3a 100%);
+    border: .045em solid #e8fff2; color: #fff; font-weight: 800; line-height: 1;
+    box-shadow: inset 0 -.06em 0 rgba(0,60,30,.55), 0 .12em .3em rgba(0,0,0,.55), 0 0 .5em rgba(80,255,170,.45);
+    text-shadow: 0 .05em 0 #0b5a31; }
+  .coin span { transform: translateY(.06em); }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<script>
+  // spec: {layout: 'left' | 'center' | 'splash', bg, tint, accent, rim, glow, heroes: [{art, h, cx, by, flip}],
+  //        logo: {x, y, w} (fractions of the stage; x is the centre for 'center'), kicker, title, sub, url,
+  //        text: {x, y, w, size} (fractions; size = title px at this stage size), coins: [{x, y, d, label}]}
+  window.draw = async (spec, W, H) => {
+    const st = document.getElementById('stage');
+    st.className = spec.layout || 'left';
+    st.style.width = W + 'px'; st.style.height = H + 'px';
+    st.style.setProperty('--accent', spec.accent || '#8a3fd9');
+    st.style.setProperty('--rim', spec.rim || 'rgba(190,120,255,.6)');
+    st.style.setProperty('--glow', spec.glow || 'rgba(170,90,255,.45)');
+    let h = `<div class="bg" style="background-image:url(art/${spec.bg}.png);${spec.bgPos ? 'background-position:' + spec.bgPos : ''}"></div>`;
+    if (spec.tint) h += `<div class="tint" style="background:${spec.tint}"></div>`;
+    h += '<div class="shade"></div>';
+    const heroes = spec.heroes || [];
+    heroes.forEach((g) => {
+      if (!g.glow) return;
+      const r = H * g.glow;
+      h += `<div class="glow" style="left:${g.cx * W - r}px;top:${H * (g.gy ?? 0.5) - r}px;width:${2 * r}px;height:${2 * r}px"></div>`;
+    });
+    // back figures first: the list goes from front to back
+    [...heroes].reverse().forEach((o, i) => {
+      const cls = o.back ? 'back' : 'front';
+      h += `<img class="hero ${cls}" data-cx="${o.cx * W}" data-bottom="${(1 - (o.by ?? 1)) * H}" style="height:${o.h * H}px;${o.flip ? 'transform:scaleX(-1);' : ''}" src="art/${o.art}.png">`;
+    });
+    (spec.coins || []).forEach((c) => {
+      const d = c.d * H;
+      h += `<div class="coin" style="left:${c.x * W - d / 2}px;top:${c.y * H - d / 2}px;width:${d}px;height:${d}px;font-size:${d * 0.62}px"><span>${c.label}</span></div>`;
+    });
+    const t = spec.text;
+    if (t) {
+      const size = t.size;
+      const left = st.className === 'center' ? (t.x * W - t.w * W / 2) : t.x * W;
+      h += `<div class="block" style="left:${left}px;top:0;height:${H}px;width:${t.w * W}px;${t.y != null ? `justify-content:flex-start;padding-top:${t.y * H}px;height:auto;` : ''}">`;
+      if (spec.logo) h += `<img class="logo" style="width:${spec.logo.w * W}px;margin:0 0 ${size * 0.1}px ${st.className === 'center' ? 'auto' : '-' + size * 0.08 + 'px'};${st.className === 'center' ? 'margin-right:auto;' : ''}" src="logo.png">`;
+      if (spec.kicker) h += `<div class="kicker" style="font-size:${size * 0.3}px">${spec.kicker}</div>`;
+      if (spec.title) h += `<h1 style="font-size:${size}px">${spec.title.replace(/\|/g, '<br>')}</h1>`;
+      // (with "foot" the line under the title and the address sit in their own block at the bottom)
+      const foot = (s) => (spec.sub ? `<div class="sub" style="font-size:${s * 0.36}px">${spec.sub.replace(/\|/g, '<br>')}</div>` : '')
+        + (spec.url ? `<div class="url" style="font-size:${s * 0.34}px">${spec.url}</div>` : '');
+      if (!spec.foot) h += foot(size);
+      h += '</div>';
+      if (spec.foot) {
+        const f = spec.foot, fl = st.className === 'center' ? (f.x * W - f.w * W / 2) : f.x * W;
+        h += `<div class="block" style="left:${fl}px;bottom:${f.bottom * H}px;width:${f.w * W}px">${foot(f.size)}</div>`;
+      }
+    } else if (spec.logo) {
+      h += `<img class="logo" style="position:absolute;width:${spec.logo.w * W}px;left:${spec.logo.x * W - spec.logo.w * W / 2}px;top:${spec.logo.y * H}px" src="logo.png">`;
+    }
+    st.innerHTML = h;
+    await Promise.all([...st.querySelectorAll('img')].map((im) => im.complete ? 0 : new Promise((ok) => { im.onload = im.onerror = ok; })));
+    for (const im of st.querySelectorAll('.hero')) {
+      const w = im.getBoundingClientRect().width;
+      im.style.left = (Number(im.dataset.cx) - w / 2) + 'px';
+      im.style.bottom = im.dataset.bottom + 'px';
+    }
+    await document.fonts.ready;
+  };
+</script>
+</body>
+</html>

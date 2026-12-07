@@ -1,0 +1,39 @@
+/* The admin panel (Filament) shown inside the website: site banner, status bar and menu
+   above it (views/admin/site-*.blade.php), the panel itself in the site's content area. */
+
+body.fi-body { background: var(--bg) url("/img/bg-pattern.svg") repeat; background-size: 420px 300px; color: var(--ink); font-family: var(--body); }
+.gj-admin-page { max-width: 1180px; }
+.gj-admin-page .theme-btn { display: none; }   /* the panel is always dark */
+
+/* The panel sits in a site content box. */
+.gj-admin-content { padding: 26px clamp(10px, 2vw, 24px) 40px; }
+.gj-admin-content .fi-layout {
+  min-height: 0; overflow: visible;
+  background: linear-gradient(180deg, rgba(194,123,255,.05), transparent 30%), var(--box);
+  border: 2px solid #0e0716; border-radius: 12px; box-shadow: 0 0 0 1px var(--line), 0 12px 30px rgba(0,0,0,.35);
+}
+.gj-admin-content .fi-main-ctn { min-height: 0; opacity: 1; }
+.gj-admin-content .fi-main { padding-block: 22px 28px; }
+
+/* Its own top bar is replaced by the site menu (kept on small screens for the menu toggle). */
+@media (min-width: 64rem) {
+  .gj-admin-page .fi-topbar-ctn { display: none; }
+  .gj-admin-content .fi-sidebar {
+    position: sticky; top: 12px; height: auto; max-height: calc(100dvh - 24px); align-self: flex-start;
+    background: transparent; border-inline-end: 1px solid var(--line);
+  }
+  .gj-admin-content .fi-sidebar-header { display: none; }
+  .gj-admin-content .fi-main-ctn-sidebar-open { margin-inline-start: 0; padding-inline-start: 0; }
+}
+.gj-admin-page .fi-topbar { background: #120a1b; border-bottom: 1px solid var(--line); box-shadow: none; }
+
+/* Site colours on the panel's surfaces. */
+.gj-admin-content .fi-section, .gj-admin-content .fi-ta-ctn, .gj-admin-content .fi-wi-stats-overview-stat,
+.gj-admin-content .fi-fo-field-wrp .fi-input-wrp, .gj-admin-content .fi-modal-window {
+  background-color: var(--box-2);
+}
+.gj-admin-content .fi-header-heading { font-family: var(--title); color: var(--accent); text-shadow: 0 0 18px rgba(194,123,255,.35); }
+.gj-admin-content .fi-sidebar-group-label { font-family: var(--title); letter-spacing: .02em; color: var(--ink-3); }
+.gj-admin-content .fi-sidebar-item-btn.fi-active, .gj-admin-content .fi-sidebar-item.fi-active > .fi-sidebar-item-btn {
+  background: linear-gradient(180deg, rgba(162,76,240,.35), rgba(82,22,143,.35)); box-shadow: inset 0 0 0 1px rgba(215,156,255,.35);
+}

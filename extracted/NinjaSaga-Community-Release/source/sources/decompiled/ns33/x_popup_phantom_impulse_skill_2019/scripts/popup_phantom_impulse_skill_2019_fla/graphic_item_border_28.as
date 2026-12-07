@@ -1,0 +1,26 @@
+package popup_phantom_impulse_skill_2019_fla
+{
+   import flash.display.MovieClip;
+   
+   [Embed(source="/_assets/assets.swf", symbol="symbol55")]
+   public dynamic class graphic_item_border_28 extends MovieClip
+   {
+      
+      public function graphic_item_border_28()
+      {
+         addFrameScript(0,this.frame1,5,this.frame6);
+         super();
+      }
+      
+      internal function frame1() : *
+      {
+         stop();
+      }
+      
+      internal function frame6() : *
+      {
+         stop();
+      }
+   }
+}
+

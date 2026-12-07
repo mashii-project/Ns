@@ -1,0 +1,21 @@
+# The Arena and chat server. /etc/systemd/system/genjutsu-pvp.service, then:
+#   systemctl daemon-reload && systemctl enable --now genjutsu-pvp
+[Unit]
+Description=Genjutsu Arena and chat server (pvp-server)
+After=network.target mysql.service
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/genjutsu/pvp-server
+ExecStart=/usr/bin/node index.js
+Restart=always
+RestartSec=3
+Environment=NODE_ENV=production
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+
+[Install]
+WantedBy=multi-user.target

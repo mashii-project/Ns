@@ -1,0 +1,9 @@
+{
+  "name": "genjutsu-pvp-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Arena (live PvP) server for the classic Ninja Saga 3.3 client: socket.io 0.9 over the client WebSocket.",
+  "main": "index.js",
+  "scripts": { "start": "node index.js" }
+}

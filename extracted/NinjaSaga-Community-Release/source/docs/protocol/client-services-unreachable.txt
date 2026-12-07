@@ -1,0 +1,23 @@
+# Client AMF calls this server never receives (other platforms or missing panels).
+# Format: Service.method  reason   (read by tools/amf/coverage.mjs)
+SocialNetwork.getFriends              RenRen only (AppData.RR)
+SocialNetwork.saveRecruitRecord       RenRen only (AppData.RR)
+SpecialReward.minikGift               Minik platform promotion (AppData.YM)
+SpecialReward.molPromotionGift        MOL payment promotion (Ninja Association, Asia)
+CharacterDAO.addTrialEmblemThirdSkillType      login never sends isTrialEmblem: the free trial (EmblemTrial) is a plain Emblem with an end date
+CharacterDAO.deleteCharactersOnRemoveTrialEmblem  the same; an ended trial deletes nothing (extra ninjas wait locked)
+RouletteService.getNewReward          only named in TrackingSystem, never called
+SpecialReward.claimPaymentPet         payment-package pets (extraData.reaming_pet) are not used; Bijuu pets are sold for tokens
+RouletteService.getReward             old Roulette (ninja_saga Roulette): FEATURE_ROULETTE is on only for the YM/RR platforms
+SakuraEvent.skillClickButton          sakura2014skillPromote2 (in Popup_FatherDay_Event_2015_Menu.swf) is never opened by the client
+AnniReward.claimOlympusDailyLogin     medal popup (ConfirmationDoc.showMedal) is never opened by the client
+Gashapon.claimDailyLogin              event daily login gift: Main.isDisplayDailyLogin is never set true
+Anni4th.cakehair                      event daily login gift variant (x_special_exam), never shown
+Anni4th.cancelcakehair                event daily login gift variant (x_special_exam), never shown
+ChristmasEvent2014.claimNewYear2015SpecialReward  Popup_NewYear_2015 panel is not in the client
+Anni6th.recodeGreenTicket             in-game notice board (Popup_IngameNotice_Menu_2014) stays off while extraData has no popup_arr
+HalloweenEvent2015.finishBattle       msn284 is only started by a Halloween 2015 panel that is not in the client
+Anni7th.finishBattle                  msn285-289 are only started by 7th anniversary panels that are not in the client
+ValentinesDay2017.finishHunting       Main.isVDay2017 is never set true
+CrewWar.finishLandHunt                Main.isNewClanWar is never set true
+CrewManagement.acceptCrewInvite       crew invite mails (type 10) come only from the crew system, which this server keeps closed (CrewService.getCrewOpen)

@@ -1,0 +1,20 @@
+{
+  "name": "Genjutsu",
+  "short_name": "Genjutsu",
+  "description": "Ninja RPG with live PvP, clans and seasonal events. Play in your browser.",
+  "id": "/",
+  "start_url": "/play?source=app",
+  "scope": "/",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#0b0612",
+  "theme_color": "#1a0f26",
+  "categories": ["games"],
+  "icons": [
+    { "src": "/img/app/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/img/app/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/img/app/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/img/app/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

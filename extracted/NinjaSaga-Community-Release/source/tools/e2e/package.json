@@ -1,0 +1,9 @@
+{
+  "name": "genjutsu-e2e",
+  "private": true,
+  "description": "Drives the game client (Ruffle) in headless Edge for end-to-end tests.",
+  "type": "module",
+  "dependencies": {
+    "puppeteer-core": "25.12.0"
+  }
+}

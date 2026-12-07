@@ -1,0 +1,1 @@
+<p class="note muted center">One entry per player; accounts that break the rules are removed, anti-abuse checks decide who can win, and staff decisions are final.<br>Times are server time ({{ $clock['label'] }}) and UTC.</p>

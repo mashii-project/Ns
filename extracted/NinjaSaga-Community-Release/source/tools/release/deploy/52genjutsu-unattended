@@ -1,0 +1,18 @@
+// Genjutsu: security fixes from the third-party repositories too (PHP, MySQL, nginx, Node.js, cloudflared)
+Unattended-Upgrade::Origins-Pattern {
+        "origin=LP-PPA-ondrej-php,codename=${distro_codename}";
+        "origin=nginx,codename=${distro_codename}";
+        "origin=MySQL,codename=${distro_codename}";
+        "origin=. nodistro";
+        "origin=cloudflared";
+};
+
+// Genjutsu: Ubuntu regular updates too (kernel, systemd). Installed at 04:40 UTC (apt-daily-upgrade.timer,
+// after the OVH backup at 04:00); when one needs a restart the server restarts at 05:00 UTC, the quietest
+// hour (every service starts by itself, the game is back in 1-2 minutes).
+Unattended-Upgrade::Allowed-Origins {
+        "${distro_id}:${distro_codename}-updates";
+};
+Unattended-Upgrade::Automatic-Reboot "true";
+Unattended-Upgrade::Automatic-Reboot-WithUsers "true";
+Unattended-Upgrade::Automatic-Reboot-Time "05:00";
