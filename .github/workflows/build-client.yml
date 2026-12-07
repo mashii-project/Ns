@@ -32,12 +32,38 @@ jobs:
       - name: Install FFDec
         shell: pwsh
         run: |
+          java -version
           $rel = Invoke-RestMethod https://api.github.com/repos/jindrapetrik/jpexs-decompiler/releases/latest
           $asset = $rel.assets | Where-Object { $_.name -match '^ffdec.*\.zip$' } | Select-Object -First 1
           Invoke-WebRequest $asset.browser_download_url -OutFile ffdec.zip
-          Expand-Archive ffdec.zip -DestinationPath $env:RUNNER_TEMP\ffdec
-          $cli = Get-ChildItem $env:RUNNER_TEMP\ffdec -Recurse -Filter ffdec-cli.exe | Select-Object -First 1
-          "FFDEC=$($cli.FullName -replace '\\','/')" >> $env:GITHUB_ENV
+          $dir = Join-Path $env:RUNNER_TEMP 'ffdec'
+          Expand-Archive ffdec.zip -DestinationPath $dir
+          $jar = (Get-ChildItem $dir -Recurse -Filter ffdec.jar | Select-Object -First 1).FullName
+          if (-not $jar) { throw 'ffdec.jar not found' }
+          $src = @'
+          using System;
+          using System.Diagnostics;
+          using System.Text;
+          class P {
+            static int Main(string[] a) {
+              StringBuilder sb = new StringBuilder("-Xmx6g -jar \"__JAR__\"");
+              foreach (string x in a) { sb.Append(" \"" + x.Replace("\"", "\\\"") + "\""); }
+              ProcessStartInfo psi = new ProcessStartInfo("java", sb.ToString());
+              psi.UseShellExecute = false;
+              Process p = Process.Start(psi);
+              p.WaitForExit();
+              return p.ExitCode;
+            }
+          }
+          '@
+          $src = $src.Replace('__JAR__', ($jar -replace '\\','/'))
+          $cs = Join-Path $env:RUNNER_TEMP 'wrap.cs'
+          $out = Join-Path $env:RUNNER_TEMP 'ffdec-java.exe'
+          Set-Content -Path $cs -Value $src
+          $csc = Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
+          & $csc /nologo "/out:$out" $cs
+          if (-not (Test-Path $out)) { throw 'wrapper build failed' }
+          "FFDEC=$($out -replace '\\','/')" >> $env:GITHUB_ENV
 
       - name: Build client
         run: node tools/client-build/build.mjs --base http://genjutsu.test --links off
