@@ -110,6 +110,25 @@ jobs:
           git diff --cached --quiet || git commit -m "Add return to BattleProcessor.checkDodge"
           git push
 
+      - name: Add checkDodge returnvoid hook
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p = Path("tools/client-build/build.mjs")
+          s = p.read_text(encoding="utf-8")
+          needle = "const abcHooks = {\n  'swf/library/code_library.swf': [\n"
+          hook = "    { class: 'ninjasaga.battle.BattleProcessor', method: 'checkDodge', isStatic: false, maxStack: 1, code: [['returnvoid']] },\n"
+          if "method: 'checkDodge'" in s:
+              print("checkDodge hook already present")
+          else:
+              if needle not in s:
+                  raise SystemExit("abcHooks block not found")
+              s = s.replace(needle, needle + hook, 1)
+              p.write_text(s, encoding="utf-8")
+              print("added checkDodge returnvoid hook")
+          PY
+
       - name: Build client
         run: node tools/client-build/build.mjs --base http://genjutsu.test --links off
 
