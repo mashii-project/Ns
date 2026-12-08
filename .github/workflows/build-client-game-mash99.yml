@@ -1,4 +1,4 @@
-name: Build client (game-mash99.my.id)
+name: Build client (game.mash99.my.id)
 
 on:
   workflow_dispatch:
@@ -66,7 +66,7 @@ jobs:
           "FFDEC=$($out -replace '\\','/')" >> $env:GITHUB_ENV
 
       - name: Build client
-        run: node tools/client-build/build.mjs --base https://game-mash99.my.id --links off
+        run: node tools/client-build/build.mjs --base https://game.mash99.my.id --links off
 
       - uses: actions/upload-artifact@v4
         with:
