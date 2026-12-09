@@ -7,12 +7,14 @@ import android.graphics.Color;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
+import android.util.Log;
 import android.view.View;
 import android.view.ViewGroup;
 import android.view.WindowInsets;
 import android.view.WindowInsetsController;
 import android.view.WindowManager;
 import android.webkit.CookieManager;
+import android.webkit.RenderProcessGoneDetail;
 import android.webkit.ValueCallback;
 import android.webkit.WebChromeClient;
 import android.webkit.WebResourceError;
@@ -23,12 +25,14 @@ import android.webkit.WebViewClient;
 import android.widget.FrameLayout;
 
 /**
- * Genjutsu for Android: the live website in a full-screen WebView, landscape, the screen kept on.
+ * NinjaSaga for Android: the live website in a full-screen WebView, landscape, the screen kept on.
  * Only the official site (and Discord's sign-in, for linking an account) opens inside; payment pages
  * and every other link open in the browser.
  * The game files never live in the app, so the site's own protections stay in force.
+ * If Android kills the WebView's renderer (memory), the WebView is rebuilt and the game reloads.
  */
 public class MainActivity extends Activity {
+    private static final String TAG = "NinjaSaga";
     private static final int PICK_FILE = 7;
     private static final int MATCH = ViewGroup.LayoutParams.MATCH_PARENT;
 
@@ -50,11 +54,29 @@ public class MainActivity extends Activity {
         }
         root = new FrameLayout(this);
         root.setBackgroundColor(Color.BLACK);
-        web = new WebView(this);
-        web.setBackgroundColor(Color.BLACK);
-        root.addView(web, new FrameLayout.LayoutParams(MATCH, MATCH));
         setContentView(root);
         immersive();
+
+        // the website knows the app and its version (outdated apps get the update page); the cookie
+        // too, because the pages the site's service worker fetches carry the phone's own User-Agent
+        CookieManager cookies = CookieManager.getInstance();
+        cookies.setAcceptCookie(true);
+        cookies.setCookie(Config.BASE, "gj_shell=android/" + Config.VERSION + "; Path=/; Max-Age=31536000; SameSite=Lax"
+                + (Config.BASE.startsWith("https:") ? "; Secure" : ""));
+        cookies.flush();
+
+        setupWeb();
+        if (state == null || web.restoreState(state) == null) {
+            web.loadUrl(Config.BASE + "/play");
+        }
+        new UpdateCheck(this).start();
+    }
+
+    /** A new WebView with the app's settings (also used to recover from a dead renderer). */
+    private void setupWeb() {
+        web = new WebView(this);
+        web.setBackgroundColor(Color.BLACK);
+        root.addView(web, 0, new FrameLayout.LayoutParams(MATCH, MATCH));
 
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
@@ -67,24 +89,13 @@ public class MainActivity extends Activity {
         s.setDisplayZoomControls(false);
         s.setAllowFileAccess(false);
         s.setAllowContentAccess(false);
-        // the website knows the app and its version (outdated apps get the update page); the cookie
-        // too, because the pages the site's service worker fetches carry the phone's own User-Agent
+        s.setCacheMode(WebSettings.LOAD_DEFAULT);
         s.setUserAgentString(s.getUserAgentString() + " GenjutsuShell/android/" + Config.VERSION);
-        CookieManager cookies = CookieManager.getInstance();
-        cookies.setAcceptCookie(true);
-        cookies.setCookie(Config.BASE, "gj_shell=android/" + Config.VERSION + "; Path=/; Max-Age=31536000; SameSite=Lax"
-                + (Config.BASE.startsWith("https:") ? "; Secure" : ""));
-        cookies.flush();
 
         web.setWebViewClient(new Client());
         chrome = new Chrome();
         web.setWebChromeClient(chrome);
         web.setDownloadListener((url, agent, disposition, mime, length) -> openOutside(url));
-
-        if (state == null || web.restoreState(state) == null) {
-            web.loadUrl(Config.BASE + "/play");
-        }
-        new UpdateCheck(this).start();
     }
 
     /** Status and navigation bars hidden; a swipe shows them for a moment. */
@@ -144,6 +155,25 @@ public class MainActivity extends Activity {
             if (request.isForMainFrame()) {
                 view.loadDataWithBaseURL(Config.BASE, Offline.page(), "text/html", "utf-8", null);
             }
+        }
+
+        // Android killed or crashed the renderer (usually memory): build a new WebView and reload
+        @Override
+        public boolean onRenderProcessGone(WebView view, RenderProcessGoneDetail detail) {
+            Log.w(TAG, "WebView renderer gone, crashed=" + detail.didCrash());
+            if (view != web) {
+                return true;
+            }
+            if (fullView != null) {
+                root.removeView(fullView);
+                fullView = null;
+                fullCallback = null;
+            }
+            root.removeView(web);
+            web.destroy();
+            setupWeb();
+            web.loadUrl(Config.BASE + "/play");
+            return true;
         }
     }
 
