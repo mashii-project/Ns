@@ -1,0 +1,95 @@
+name: Build NinjaSaga APK
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: App version (x.y.z)
+        default: '1.0.0'
+  push:
+    paths:
+      - '.github/workflows/build-genjutsu-apk.yml'
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    env:
+      SRC: extracted/NinjaSaga-Community-Release/source
+      VERSION: ${{ inputs.version || '1.0.0' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Pillow
+        run: python -m pip install pillow
+
+      - name: Icon, name and memory settings
+        run: |
+          python - <<'PY'
+          import os, re
+          from PIL import Image
+          app = os.environ['SRC'] + '/tools/app-shells/android'
+          res = app + '/res'
+          icon = Image.open('android/Icon.png').convert('RGB')
+          for d, px in {'mdpi': 48, 'hdpi': 72, 'xhdpi': 96, 'xxhdpi': 144, 'xxxhdpi': 192}.items():
+              icon.resize((px, px), Image.LANCZOS).save(f'{res}/mipmap-{d}/ic_launcher.png', optimize=True)
+          fg = Image.new('RGBA', (432, 432), (0, 0, 0, 0))
+          fg.paste(icon.resize((288, 288), Image.LANCZOS).convert('RGBA'), (72, 72))
+          fg.save(f'{res}/mipmap-xxxhdpi/ic_launcher_fg.png', optimize=True)
+          hexbg = '#%02X%02X%02X' % icon.getpixel((4, 4))
+          p = f'{res}/values/themes.xml'
+          s = open(p, encoding='utf-8').read()
+          s = re.sub(r'(<color name="launcher_bg">)[^<]*(</color>)', r'\g<1>' + hexbg + r'\g<2>', s)
+          open(p, 'w', encoding='utf-8').write(s)
+          p = f'{res}/values/strings.xml'
+          s = open(p, encoding='utf-8').read()
+          s = re.sub(r'(<string name="app_name">)[^<]*(</string>)', r'\g<1>NinjaSaga\g<2>', s)
+          open(p, 'w', encoding='utf-8').write(s)
+          p = app + '/AndroidManifest.xml'
+          s = open(p, encoding='utf-8').read()
+          if 'largeHeap' not in s:
+              s = s.replace('android:hardwareAccelerated="true"', 'android:hardwareAccelerated="true"\n        android:largeHeap="true"', 1)
+          open(p, 'w', encoding='utf-8').write(s)
+          print('launcher background', hexbg)
+          PY
+
+      - name: Signing key
+        env:
+          KS_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          KS_PASS: ${{ secrets.ANDROID_KEYSTORE_PASS }}
+        run: |
+          mkdir -p "$SRC/devenv/secrets"
+          if [ -n "$KS_B64" ] && [ -n "$KS_PASS" ]; then
+            echo "$KS_B64" | base64 -d > "$SRC/devenv/secrets/android-release.jks"
+            printf 'keystore: android-release.jks\nalias: genjutsu\npassword: %s\n' "$KS_PASS" > "$SRC/devenv/secrets/android-release.txt"
+            echo "Using the saved signing key"
+          else
+            echo "No saved signing key: this APK is signed with a temporary key (a later build will not update it)"
+          fi
+
+      - name: Build APK
+        run: node "$SRC/tools/app-shells/android/build.mjs" --base https://genjutsu.mash99.my.id --version "$VERSION"
+
+      - name: Name the APK
+        run: |
+          mkdir -p dist
+          cp "$SRC"/tools/app-shells/out/Genjutsu-android-"$VERSION".apk "dist/NinjaSaga-$VERSION.apk"
+          ls -l dist
+          sha256sum dist/*.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NinjaSaga-apk-${{ env.VERSION }}
+          path: dist/*.apk
