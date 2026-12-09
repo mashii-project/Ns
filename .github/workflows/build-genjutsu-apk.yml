@@ -5,7 +5,7 @@ on:
     inputs:
       version:
         description: App version (x.y.z)
-        default: '1.0.0'
+        default: '1.1.0'
   push:
     paths:
       - '.github/workflows/build-genjutsu-apk.yml'
@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       SRC: extracted/NinjaSaga-Community-Release/source
-      VERSION: ${{ inputs.version || '1.0.0' }}
+      VERSION: ${{ inputs.version || '1.1.0' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -65,6 +65,147 @@ jobs:
           print('launcher background', hexbg)
           PY
 
+      - name: Package name and diagnostic log
+        run: |
+          python - <<'PY'
+          import os
+          app = os.environ['SRC'] + '/tools/app-shells/android'
+
+          def rep(path, old, new):
+              s = open(path, encoding='utf-8').read()
+              assert old in s, 'not found in ' + path + ': ' + old[:60]
+              open(path, 'w', encoding='utf-8').write(s.replace(old, new, 1))
+
+          rep(app + '/build.mjs', "'--min-sdk-version', '24'",
+              "'--rename-manifest-package', 'com.mash99.ninjasaga', '--custom-package', 'cc.genjutsu.app', '--min-sdk-version', '24'")
+
+          diag = r'''package cc.genjutsu.app;
+
+          import android.app.Activity;
+          import android.app.ActivityManager;
+          import android.content.Context;
+          import android.os.Build;
+          import android.os.Debug;
+          import android.os.Handler;
+          import android.os.Looper;
+          import android.util.Log;
+          import java.io.File;
+          import java.io.FileWriter;
+          import java.io.PrintWriter;
+          import java.io.StringWriter;
+          import java.text.SimpleDateFormat;
+          import java.util.Date;
+          import java.util.Locale;
+
+          /** Diagnostic log: logcat tag NinjaSaga and the file ninjasaga.log in the app's external files folder. */
+          final class Diag {
+              private static File file;
+              private static final Handler H = new Handler(Looper.getMainLooper());
+
+              private Diag() {
+              }
+
+              static void init(final Activity a) {
+                  File d = a.getExternalFilesDir(null);
+                  if (d == null) {
+                      d = a.getFilesDir();
+                  }
+                  file = new File(d, "ninjasaga.log");
+                  if (file.length() > 2000000) {
+                      file.delete();
+                  }
+                  log("start", "version=" + Config.VERSION + " sdk=" + Build.VERSION.SDK_INT + " model=" + Build.MODEL + " file=" + file.getAbsolutePath());
+                  final Thread.UncaughtExceptionHandler old = Thread.getDefaultUncaughtExceptionHandler();
+                  Thread.setDefaultUncaughtExceptionHandler((t, e) -> {
+                      StringWriter sw = new StringWriter();
+                      e.printStackTrace(new PrintWriter(sw));
+                      log("CRASH", "thread=" + t.getName() + "\n" + sw);
+                      mem(a, "crash");
+                      if (old != null) {
+                          old.uncaughtException(t, e);
+                      }
+                  });
+                  tick(a);
+              }
+
+              static synchronized void log(String tag, String msg) {
+                  String line = new SimpleDateFormat("HH:mm:ss.SSS", Locale.US).format(new Date()) + " [" + tag + "] " + msg;
+                  Log.i("NinjaSaga", line);
+                  if (file == null) {
+                      return;
+                  }
+                  try (FileWriter w = new FileWriter(file, true)) {
+                      w.write(line + "\n");
+                  } catch (Exception ignored) {
+                      // the log must never break the game
+                  }
+              }
+
+              static void mem(Activity a, String why) {
+                  try {
+                      ActivityManager am = (ActivityManager) a.getSystemService(Context.ACTIVITY_SERVICE);
+                      ActivityManager.MemoryInfo mi = new ActivityManager.MemoryInfo();
+                      am.getMemoryInfo(mi);
+                      Debug.MemoryInfo pm = new Debug.MemoryInfo();
+                      Debug.getMemoryInfo(pm);
+                      Runtime r = Runtime.getRuntime();
+                      log("mem", why + " appPssMB=" + pm.getTotalPss() / 1024
+                              + " javaUsedMB=" + (r.totalMemory() - r.freeMemory()) / 1048576
+                              + " javaMaxMB=" + r.maxMemory() / 1048576
+                              + " phoneFreeMB=" + mi.availMem / 1048576
+                              + " lowMemory=" + mi.lowMemory
+                              + " thresholdMB=" + mi.threshold / 1048576);
+                  } catch (Exception e) {
+                      log("mem", "failed: " + e);
+                  }
+              }
+
+              private static void tick(final Activity a) {
+                  H.postDelayed(() -> {
+                      mem(a, "tick");
+                      tick(a);
+                  }, 10000);
+              }
+          }
+          '''
+          open(app + '/src/cc/genjutsu/app/Diag.java', 'w', encoding='utf-8').write(diag)
+
+          m = app + '/src/cc/genjutsu/app/MainActivity.java'
+          rep(m, '        setupWeb();\n        if (state == null', '        Diag.init(this);\n        setupWeb();\n        if (state == null')
+          rep(m, 'Log.w(TAG, "WebView renderer gone, crashed=" + detail.didCrash());',
+              'Log.w(TAG, "WebView renderer gone, crashed=" + detail.didCrash());\n            Diag.log("renderer", "gone crashed=" + detail.didCrash());\n            Diag.mem(MainActivity.this, "renderer-gone");')
+          rep(m, '    private final class Chrome extends WebChromeClient {\n',
+              '''    private final class Chrome extends WebChromeClient {
+              @Override
+              public boolean onConsoleMessage(android.webkit.ConsoleMessage m) {
+                  if (m.messageLevel() == android.webkit.ConsoleMessage.MessageLevel.ERROR
+                          || m.messageLevel() == android.webkit.ConsoleMessage.MessageLevel.WARNING) {
+                      Diag.log("js", m.messageLevel() + " " + m.message() + " @" + m.sourceId() + ":" + m.lineNumber());
+                  }
+                  return false;
+              }
+
+          ''')
+          rep(m, '    @Override\n    public void onBackPressed()',
+              '''    @Override
+              public void onTrimMemory(int level) {
+                  super.onTrimMemory(level);
+                  Diag.log("trim", "level=" + level);
+                  Diag.mem(this, "trim");
+              }
+
+              @Override
+              public void onLowMemory() {
+                  super.onLowMemory();
+                  Diag.log("lowmemory", "onLowMemory");
+                  Diag.mem(this, "low");
+              }
+
+              @Override
+              public void onBackPressed()''')
+          print('patched')
+          PY
+
       - name: Signing key
         env:
           KS_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
@@ -88,6 +229,11 @@ jobs:
           cp "$SRC"/tools/app-shells/out/Genjutsu-android-"$VERSION".apk "dist/NinjaSaga-$VERSION.apk"
           ls -l dist
           sha256sum dist/*.apk
+
+      - name: Check package name
+        run: |
+          AAPT2="$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)/aapt2"
+          "$AAPT2" dump badging dist/*.apk | grep -E "^package:|application-label:|launchable-activity" || true
 
       - uses: actions/upload-artifact@v4
         with:
