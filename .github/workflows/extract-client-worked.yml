@@ -1,0 +1,56 @@
+name: Extract client worked
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag that holds client-build-cdn.zip
+        required: false
+        default: Genjutsuclientwork
+  push:
+    paths:
+      - '.github/workflows/extract-client-worked.yml'
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ inputs.tag || 'Genjutsuclientwork' }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Download client-build-cdn.zip
+        run: |
+          rm -rf download
+          mkdir -p download
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern "client-build-cdn.zip" --dir download
+          ls -l download
+
+      - name: Extract ZIP into client-worked
+        run: |
+          rm -rf client-worked
+          mkdir -p client-worked
+          unzip -q -o download/client-build-cdn.zip -d client-worked
+          rm -rf download
+          echo "files: $(find client-worked -type f | wc -l)"
+          du -sh client-worked
+          find client-worked -maxdepth 3 -type d | head -20
+
+      - name: Skip files over 95 MB (GitHub limit is 100 MB)
+        run: |
+          find client-worked -type f -size +95M -print -delete || true
+
+      - name: Commit client-worked
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config http.postBuffer 1048576000
+          git add -A client-worked
+          git commit -m "Extract client-build-cdn.zip from $TAG into client-worked" || echo "No changes"
+          git push
