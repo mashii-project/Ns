@@ -6,7 +6,7 @@
   <name>NinjaSaga</name>
 
   <initialWindow>
-    <content>NinjaSage.swf</content>
+    <content>ninja_saga.swf</content>
     <visible>true</visible>
     <width>800</width>
     <height>480</height>

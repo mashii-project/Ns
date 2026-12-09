@@ -41,32 +41,26 @@ jobs:
       - name: Prepare Android client files
         shell: pwsh
         run: |
-          $src = "${{ github.workspace }}\extracted\Ninja-Saga-Private-Server-main\Custom Client\NS Custom Client V1"
+          $src = "${{ github.workspace }}\client-worked\build\cdn\swf\3.3.00810"
           $dst = "${{ github.workspace }}\staging"
 
           New-Item -ItemType Directory -Force -Path $dst | Out-Null
 
-          if (!(Test-Path "$src\NinjaSage.swf")) {
-            Write-Error "NinjaSage.swf tidak ditemukan di: $src"
+          if (!(Test-Path "$src\ninja_saga.swf")) {
+            Write-Error "ninja_saga.swf tidak ditemukan di: $src"
           }
 
-          Copy-Item -Path "$src\NinjaSage.swf" -Destination $dst -Force
+          Copy-Item -Path "$src\ninja_saga.swf" -Destination $dst -Force
 
-          foreach ($folder in @(
-            "consumables",
-            "enemy",
-            "essentials",
-            "items",
-            "materials",
-            "mission",
-            "npcs",
-            "pets",
-            "skills",
-            "sounds",
-            "swfpanels"
-          )) {
+          foreach ($folder in @("gj", "swf")) {
             if (Test-Path "$src\$folder") {
-              Copy-Item -Path "$src\$folder" -Destination "$dst\$folder" -Recurse -Force
+              $mb = ((Get-ChildItem "$src\$folder" -Recurse -File | Measure-Object Length -Sum).Sum / 1MB)
+              Write-Host "$folder = $([math]::Round($mb, 1)) MB"
+              if ($mb -lt 150) {
+                Copy-Item -Path "$src\$folder" -Destination "$dst\$folder" -Recurse -Force
+              } else {
+                Write-Host "$folder dilewati: terlalu besar untuk APK"
+              }
             }
           }
 
