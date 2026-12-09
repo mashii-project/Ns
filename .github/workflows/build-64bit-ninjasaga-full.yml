@@ -1,0 +1,124 @@
+name: Build NinjaSaga APK 64-bit FULL
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/build-64bit-ninjasaga-full.yml'
+      - 'android/NinjaSaga-full-app.xml'
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download AIR SDK 51
+        shell: pwsh
+        run: |
+          $sdk = "${{ github.workspace }}\AIRSDK"
+          $zip = "${{ github.workspace }}\AIRSDK.zip"
+
+          Invoke-WebRequest `
+            -Uri "https://github.com/mashii-project/Ns/releases/download/airsdk/AIRSDK_51.1.2.zip" `
+            -OutFile $zip
+
+          Expand-Archive -Path $zip -DestinationPath $sdk -Force
+
+          $adt = Get-ChildItem -Path $sdk -Recurse -Filter "adt.bat" |
+            Select-Object -First 1
+
+          if (!$adt) {
+            Write-Error "AIR SDK tidak valid: adt.bat tidak ditemukan."
+          }
+
+          $sdkRoot = Split-Path -Parent (Split-Path -Parent $adt.FullName)
+          Write-Host "AIR SDK root: $sdkRoot"
+          echo "AIR_SDK=$sdkRoot" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+
+      - name: Prepare full client files
+        shell: pwsh
+        run: |
+          $src = "${{ github.workspace }}\client-worked\build\cdn"
+          $dst = "${{ github.workspace }}\staging"
+
+          if (!(Test-Path "$src\swf\3.3.00810\ninja_saga.swf")) {
+            Write-Error "ninja_saga.swf tidak ditemukan di: $src\swf\3.3.00810"
+          }
+
+          New-Item -ItemType Directory -Force -Path "$dst\cdn" | Out-Null
+          robocopy $src "$dst\cdn" /E /NFL /NDL /NJH /NJS /NP | Out-Null
+          $global:LASTEXITCODE = 0
+
+          $mb = ((Get-ChildItem "$dst\cdn" -Recurse -File | Measure-Object Length -Sum).Sum / 1MB)
+          $n = (Get-ChildItem "$dst\cdn" -Recurse -File).Count
+          Write-Host "Full client: $n files, $([math]::Round($mb, 1)) MB"
+
+          New-Item -ItemType Directory -Force -Path "$dst\icons" | Out-Null
+
+          Add-Type -AssemblyName System.Drawing
+
+          $iconSrc = "${{ github.workspace }}\android\Icon.png"
+
+          if (!(Test-Path $iconSrc)) {
+            Write-Error "Icon tidak ditemukan: $iconSrc"
+          }
+
+          $source = [System.Drawing.Image]::FromFile($iconSrc)
+
+          foreach ($size in @(36, 48, 72, 96, 144, 192)) {
+            $bitmap = New-Object System.Drawing.Bitmap($size, $size)
+            $graphics = [System.Drawing.Graphics]::FromImage($bitmap)
+
+            $graphics.InterpolationMode = [System.Drawing.Drawing2D.InterpolationMode]::HighQualityBicubic
+            $graphics.SmoothingMode = [System.Drawing.Drawing2D.SmoothingMode]::HighQuality
+            $graphics.PixelOffsetMode = [System.Drawing.Drawing2D.PixelOffsetMode]::HighQuality
+            $graphics.Clear([System.Drawing.Color]::Transparent)
+            $graphics.DrawImage($source, 0, 0, $size, $size)
+
+            $bitmap.Save(
+              "$dst\icons\$size.png",
+              [System.Drawing.Imaging.ImageFormat]::Png
+            )
+
+            $graphics.Dispose()
+            $bitmap.Dispose()
+          }
+
+          $source.Dispose()
+
+      - name: Create signing certificate
+        shell: pwsh
+        run: |
+          & "$env:AIR_SDK\bin\adt.bat" -certificate `
+            -cn "NinjaSaga" `
+            -ou "Personal" `
+            -o "Mash99" `
+            -c "ID" `
+            -validityPeriod 20 `
+            2048-RSA `
+            ninja.p12 `
+            ninja123
+
+      - name: Build 64-bit APK
+        shell: pwsh
+        run: |
+          & "$env:AIR_SDK\bin\adt.bat" -package `
+            -target apk `
+            -arch armv8 `
+            -storetype pkcs12 `
+            -keystore ninja.p12 `
+            -storepass ninja123 `
+            NinjaSaga-64bit-full.apk `
+            android\NinjaSaga-full-app.xml `
+            -C staging .
+          Get-Item NinjaSaga-64bit-full.apk | Select-Object Name, @{n='MB';e={[math]::Round($_.Length/1MB,1)}}
+
+      - name: Upload full APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: NinjaSaga-apk-64bit-full
+          path: NinjaSaga-64bit-full.apk
+          compression-level: 0
