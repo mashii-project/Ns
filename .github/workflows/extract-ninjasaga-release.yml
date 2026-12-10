@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   extract:
-    if: github.event_name != 'release' || github.event.release.tag_name != 'Genjutsuclientwork'
+    if: github.event_name != 'release' || (github.event.release.tag_name != 'Genjutsuclientwork' && github.event.release.tag_name != 'Mcworld')
     runs-on: ubuntu-latest
 
     steps:
